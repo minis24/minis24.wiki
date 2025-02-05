@@ -1,9 +1,16 @@
-# "MicroServer" 개발 가이드 
+## "MicroServer" 개발 가이드 
 
-"MicroServer" 는 스프링부트로 만드는 MSA(MicroServiceArchitecture) 기반의 프레임워크 입니다.   
-백엔드 RestApi를 효율적으로 생성하고, Thymeleaf로 템플릿 레이아웃을 통해 화면을 개발 할 수 있습니다.
+> [!tip]
+>"MicroServer" 는 스프링부트로 만드는 MSA(MicroServiceArchitecture) 기반의 프레임워크 입니다.   
+>백엔드 RestApi를 효율적으로 생성하고, Thymeleaf로 템플릿 레이아웃을 통해 화면을 개발 할 수 있습니다.
 
-<img width="500" alt="Screenshot 2025-02-05 at 9 43 54 PM" src="https://github.com/user-attachments/assets/8ded15c6-7c92-4464-96c4-cbfbbec97c70" />
+#### Restful API 예시
+<img width="400" alt="Screenshot 2025-02-05 at 9 43 54 PM" src="https://github.com/user-attachments/assets/8ded15c6-7c92-4464-96c4-cbfbbec97c70" />
+
+
+#### Thymeleaf 예시 (부트스트랩)
+<img width="400" alt="Screenshot 2025-02-05 at 10 04 02 PM" src="https://github.com/user-attachments/assets/5779b446-52a2-4087-be66-29bc06317f72" />
+
 
 
 
