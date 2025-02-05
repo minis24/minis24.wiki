@@ -1,4 +1,13 @@
-# Microserver 프레임워크 개발 가이드 
+# "MicroServer" 개발 가이드 
+
+"MicroServer" 는 스프링부트로 만드는 MSA(MicroServiceArchitecture) 기반의 프레임워크 입니다.   
+백엔드 RestApi를 효율적으로 생성하고, Thymeleaf로 템플릿 레이아웃을 통해 화면을 개발 할 수 있습니다.
+
+<img width="1253" alt="Screenshot 2025-02-05 at 9 43 54 PM" src="https://github.com/user-attachments/assets/8ded15c6-7c92-4464-96c4-cbfbbec97c70" />
+
+
+
+
 
 스프링부트 백엔드 API 서버를 효율적으로 개발하기 위한 프레임워크를 제공하고, 
 그에 대한 가이드를 제공하는 것이 목적입니다.
