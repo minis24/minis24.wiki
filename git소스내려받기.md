@@ -3,23 +3,41 @@
 
 개발자별로 git 리파지토리를 fork 뜬 후 PR(Pull Request) 하는 방식입니다.
 
-####  Git fork 순서
+#### 팀원으로 초대 요청/수락.  
 > (1) 개발자 git 계정을 제출하고, 관리자는 개발자를 팀원으로 초대 합니다.   
 > (2) 개발자는 초대 이메일을 수신하면, "Accept Invitation" 버튼을 눌러 초대를 수락합니다.   
-> > <kbd> <img width="300" alt="Screenshot 2025-02-06 at 4 38 50 PM" src="https://github.com/user-attachments/assets/a23dc37c-5ce7-47cd-9b8c-dfd130b85fe7" style ="border: 1px solid black;" /></kbd>.  
-
-> (3) git Repository 접속
-> > <kbd> <img width="500" alt="Screenshot 2025-02-06 at 4 41 52 PM" src="https://github.com/user-attachments/assets/cc963c37-d201-4bb0-ab86-fccb48f8e759"  style ="border: 1px solid black;" /></kbd>.   
+> <kbd> <img width="300" alt="Screenshot 2025-02-06 at 4 38 50 PM" src="https://github.com/user-attachments/assets/a23dc37c-5ce7-47cd-9b8c-dfd130b85fe7" style ="border: 1px solid black;" /></kbd>.  
 
 
 
+&nbsp;  
+&nbsp; 
 
-####  Git Repository 정보 확인.  
-> [!important]
-> git주소 :  https://github.com/minis24/001_microserver       
+
+#### 팀의 git Repository 접속.  
+아래의 git 주소에 접속을 시도한다. 404 등, 접속이 안되는 경우 관리자에 문의하세요.   
+> [!important]    
+> git주소 :  https://github.com/Team-Qry/001_microserver.git.     
+> <kbd> <img width="500" alt="Screenshot 2025-02-06 at 4 41 52 PM" src="https://github.com/user-attachments/assets/cc963c37-d201-4bb0-ab86-fccb48f8e759"  style ="border: 1px solid black;" /></kbd>.   
+
+
+
+&nbsp;  
+&nbsp; 
+
+
+#### repository fork 뜨기.       
+
+> repository에 접속 했으면, "fork" 버튼 > "+ Create new fork" 클릭
+> <kbd><img width="442" alt="Screenshot 2025-02-06 at 4 55 38 PM" src="https://github.com/user-attachments/assets/8af65542-b1b1-40e7-b78d-2f27f8baa8ff" style ="border: 1px solid black;" /></kbd>. 
+> 
+  
 
 &nbsp;  
 &nbsp;  
+
+
+
 
 git Repository에 접속한 후 "Code" 탭을 눌러 git 원격 주소를 확인합니다.
 &nbsp;   
