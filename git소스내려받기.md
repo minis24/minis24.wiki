@@ -37,42 +37,44 @@
 >
 > &nbsp;  
 > &nbsp;   
-> fork가 완료 되면, 개발자 계정의 repsitory에 추가가 됩니다.    
-> <img width="500" alt="Screenshot 2025-02-06 at 5 03 29 PM" src="https://github.com/user-attachments/assets/c4e79f56-9874-4378-a83f-faf02c5401e6" />
+> fork가 완료 되면, 개발자 계정의 repsitory에 추가가 됩니다.   
+> git Repository에 접속한 후 "Code" 탭을 눌러 git 원격 주소를 확인합니다.
+> 이제 부터는 이 git repository가 개발자 repository 입니다.  
+> <img width="300" alt="Screenshot 2025-02-06 at 5 03 29 PM" src="https://github.com/user-attachments/assets/c4e79f56-9874-4378-a83f-faf02c5401e6" />
 
-&nbsp;  
-&nbsp;  
-
-
-
-
-git Repository에 접속한 후 "Code" 탭을 눌러 git 원격 주소를 확인합니다.
-이제 부터는 이 git repository가 개발자 repository 입니다.    
-&nbsp;   
-    
-<kbd>  
-   <img width="500" alt="스크린샷 2025-02-06 14 32 36" src="https://github.com/user-attachments/assets/21bea8e9-6458-48a1-851c-3463cbc4dfb8"
- style ="border: 1px solid black;"/>
-</kbd>.  
-
- 
 
 
 &nbsp;
-&nbsp;   
+&nbsp;
+
+   
 #### git clone 하기  
 프로젝트 코드를 내려받기 위해 git clone명령어로 로컬 저장소를 생성 합니다.
-> [!tip]
-> fork 로 생성된 repository 주소 확인.  
-> <kbd> <img width="300" alt="Screenshot 2025-02-06 at 5 12 04 PM" src="https://github.com/user-attachments/assets/60d3967e-927b-420b-8ca0-00e6fc1e759d" style ="border: 1px solid black;"/>
 
-#### 프로젝트 소스를 저장할 디렉토리를 생성한다.   
-> 가이드를 위해 임시 디렉토리를 생성하였음.  
-> 디렉토리 생성 후 디렉토리로 이동.  
+&nbsp;   
+&nbsp;     
+가이드를 위해 임시 디렉토리를 생성하였음.  
+디렉토리 생성 후 디렉토리로 이동.  
 <img width="300" alt="스크린샷 2025-02-06 14 13 16" src="https://github.com/user-attachments/assets/e4a3c9ca-0c7a-48ea-a8fa-1fb833313f81" />
 
 &nbsp;   
+&nbsp;
 
-#### git clone 으로 소스 내려받기 
+
+> [!tip]
+> fork 로 생성된 repository 주소 확인.  
+> <kbd> <img width="300" alt="Screenshot 2025-02-06 at 5 12 04 PM" src="https://github.com/user-attachments/assets/60d3967e-927b-420b-8ca0-00e6fc1e759d" style ="border: 1px solid black;"/></kbd>.  
+
+
+&nbsp;   
+&nbsp;    
+
+
+git clone 명령어 실행    
+&nbsp;   
+<img width="300" alt="Screenshot 2025-02-06 at 5 21 35 PM" src="https://github.com/user-attachments/assets/2cb9f4be-c121-4683-bc0e-2510e041380d" />.  
+
+&nbsp;
+&nbsp;
 
 
