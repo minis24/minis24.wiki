@@ -72,7 +72,7 @@
 
 git clone 명령어 실행    
 &nbsp;   
-<img width="300" alt="Screenshot 2025-02-06 at 5 21 35 PM" src="https://github.com/user-attachments/assets/2cb9f4be-c121-4683-bc0e-2510e041380d" />.  
+<img width="500" alt="Screenshot 2025-02-06 at 5 21 35 PM" src="https://github.com/user-attachments/assets/2cb9f4be-c121-4683-bc0e-2510e041380d" />.  
 
 &nbsp;
 &nbsp;
