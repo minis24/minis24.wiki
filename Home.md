@@ -15,7 +15,7 @@
 > Domain 모듈과 공통 모듈로 분리개발되어 주요 기능을 은낙하여 라이브러리로 제공하여 업무개발에 집중 할 수 있도록 설계 되었습니다.
 
 ### 개발환경
-- *JDK 11* <a href="https://adoptium.net/temurin/releases/?os=any&package=jdk&version=11" > ( 다운로드 :: temurin adoptium )</a>
+- *JDK 17* <a href="https://adoptium.net/temurin/releases/?os=any&package=jdk&version=11" > ( 다운로드 :: temurin adoptium )</a>
 - *Oracle*
 - *Spring boot 2.7.8*
 - *myBatis 2.3.0*
