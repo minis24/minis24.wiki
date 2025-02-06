@@ -3,6 +3,11 @@
 
 개발자별로 git 리파지토리를 fork 뜬 후 PR(Pull Request) 하는 방식입니다.
 
+####  Git fork 순서
+> (1) 개발자 git 계정을 제출하고, 관리자는 개발자를 팀원으로 초대 합니다.   
+> (2) 개발자는 초대 이메일을 수신하면, "Accept Invitation" 버튼을 눌러 초대를 수락합니다.   
+
+
 
 ####  Git Repository 정보 확인.  
 > [!important]
