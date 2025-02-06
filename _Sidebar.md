@@ -2,11 +2,10 @@
 <h1>🚐 로컬개발환경</h1>
 
 <ul>
- <!-- <li><a href="./로컬개발환경" >💻 로컬개발환경이란? </a></li> -->
+ <li><a href="./로컬개발환경" >💻 로컬개발환경이란? </a></li>
   <li>
-    💾 로컬개발환경 세팅 순서
-    <details open>
-      <summary>순서</summary>
+      <details open>
+      <summary>💾 로컬개발환경 세팅 순서</summary>
       <ul>
         <li> <a href="./git소스내려받기" >☕️ git 소스 내려받기 </a> </li>
       </ul>
