@@ -3,6 +3,19 @@
 
 개발자별로 git 리파지토리를 fork 뜬 후 PR(Pull Request) 하는 방식입니다.
 
+&nbsp;  
+&nbsp; 
+
+순서는 다음과 같습니다.   
+> (1) 팀원으로 초대.  
+> (2) 팀 repository 접속    
+> (3) 팀 repository fork.  
+> (3) 로컬 저장소 생성(clone).  
+
+ 
+&nbsp;  
+&nbsp; 
+
 #### 팀원으로 초대 요청/수락.  
 > (1) 개발자 git 계정을 제출하고, 관리자는 개발자를 팀원으로 초대 합니다.   
 > (2) 개발자는 초대 이메일을 수신하면, "Accept Invitation" 버튼을 눌러 초대를 수락합니다.   
