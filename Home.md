@@ -22,6 +22,8 @@
 - *springdoc-openapi-ui 1.7.0*  
 
 
+&nbsp;
+&nbsp;
 
 #### Restful API 예시
 <img width="500" alt="Screenshot 2025-02-05 at 9 43 54 PM" src="https://github.com/user-attachments/assets/8ded15c6-7c92-4464-96c4-cbfbbec97c70" />
