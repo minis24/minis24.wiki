@@ -7,7 +7,8 @@
       <summary>💾 로컬개발환경 세팅 순서</summary>
       <ul>
         <li> <a href="./git포크" >☕️ (1) git fork </a> </li>
-        <li> <a href="./git소스내려받기" >☕️ (2) git 소스 내려받기 </a> </li>      
+        <li> <a href="./git소스내려받기" >☕️ (2) git 소스 내려받기 </a> </li>
+        <li> <a href="./STS설치하기" >☕️ (3) STS 설치하기 </a> </li>        
       </ul>
     </details>
   </li>
