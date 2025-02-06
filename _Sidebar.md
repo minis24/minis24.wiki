@@ -8,8 +8,9 @@
       <ul>
         <li> <a href="./git포크" >☕️ (1) git fork </a> </li>
         <li> <a href="./git소스내려받기" >☕️ (2) git 소스 내려받기 </a> </li>
-        <li> <a href="./STS설치하기" >☕️ (3) STS 설치 및 설정 </a> </li>    
-        <li> <a href="./프로젝트import" >☕️ (4) 프로젝트 import 하기 </a> </li>    
+        <li> <a href="./STS설치하기" >☕️ (3) STS 설치하기 </a> </li>    
+        <li> <a href="./프로젝트import" >☕️ (4) 프로젝트 import 하기 </a> </li>
+        <li> <a href="./프로젝트세팅" >☕️ (5) 프로젝트 세팅하기 </a> </li>    
       </ul>
     </details>
   </li>
