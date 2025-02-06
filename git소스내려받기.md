@@ -8,7 +8,16 @@
 > [!important]
 > git주소 :  https://github.com/minis24/001_microserver       
 
+&nbsp;  
+&nbsp;  
+
 git Repository에 접속한 후 "Code" 탭을 눌러 git 원격 주소를 확인합니다.
+&nbsp;   
+    
+<kbd>  
+   <img width="500" alt="스크린샷 2025-02-06 14 32 36" src="https://github.com/user-attachments/assets/21bea8e9-6458-48a1-851c-3463cbc4dfb8"
+ style ="border: 1px solid black;"/>
+</kbd>.  
 
  
 
