@@ -6,6 +6,11 @@
 ####  Git fork 순서
 > (1) 개발자 git 계정을 제출하고, 관리자는 개발자를 팀원으로 초대 합니다.   
 > (2) 개발자는 초대 이메일을 수신하면, "Accept Invitation" 버튼을 눌러 초대를 수락합니다.   
+> > <kbd> <img width="300" alt="Screenshot 2025-02-06 at 4 38 50 PM" src="https://github.com/user-attachments/assets/a23dc37c-5ce7-47cd-9b8c-dfd130b85fe7" style ="border: 1px solid black;" /></kbd>.  
+
+> (3) git Repository 접속
+> > <kbd> <img width="500" alt="Screenshot 2025-02-06 at 4 41 52 PM" src="https://github.com/user-attachments/assets/cc963c37-d201-4bb0-ab86-fccb48f8e759"  style ="border: 1px solid black;" /></kbd>.   
+
 
 
 
