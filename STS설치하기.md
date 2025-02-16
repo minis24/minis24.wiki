@@ -13,7 +13,13 @@
 &nbsp;   
 &nbsp;   
 
+
+
 ### 아래부터는 프로젝트를 임포트 한 후 시도해야합니다.   
+> [!important]    
+> 오른쪽 메뉴구조에서 "project import"를 먼저 진행하세요.   
+
+
 
 &nbsp;   
 &nbsp;   
