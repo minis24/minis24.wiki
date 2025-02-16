@@ -3,7 +3,7 @@
 
 
 #### STS 다운로드 및 설치.  
-
+https://spring.io/tools
 
 #### JRE 설정    
 
