@@ -9,16 +9,18 @@
  
 > + Projects from Folder or Archive 선택 > "Next >".  
 > <kbd><img width="500" alt="Screenshot 2025-02-16 at 10 14 07 PM" src="https://github.com/user-attachments/assets/7aa9191f-13c2-4eb5-8b15-6a4322e2c443" style ="border: 1px solid black;" /></kbd>. 
+
+
 &nbsp;   
 &nbsp; 
+
+
 > + Directory 선택 후 git clone 한 경로 선택.  
-> <kbd><img width="878" alt="Screenshot 2025-02-16 at 10 16 59 PM" src="https://github.com/user-attachments/assets/486f0fc8-be04-4d14-83c1-1156d120fdb1"" style ="border: 1px solid black;" /></kbd>. 
+> <kbd><img width="500" alt="Screenshot 2025-02-16 at 10 19 09 PM" src="https://github.com/user-attachments/assets/f9cb004c-c7f4-4bca-bab5-febc5e1ea9ea" style ="border: 1px solid black;" /></kbd>. 
  
 
 &nbsp;   
-&nbsp;   
+&nbsp; 
 
 
-#### maven 설정.   
-> + STS 설정 열기.  
-> maven > UserSettings 클릭.  
+
