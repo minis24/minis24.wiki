@@ -17,7 +17,7 @@
 
 ### 아래부터는 프로젝트를 임포트 한 후 시도해야합니다.   
 > [!important]    
-> 오른쪽 메뉴구조에서 <a href="https://github.com/minis24/minis24/wiki/STS%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8import" > *[4) 프로젝트 import 하기]* 를 먼저 하세요.
+> 오른쪽 메뉴구조에서 *<a href="./프로젝트import" >☕️ (4) 프로젝트 import 하기 </a>* 를 먼저 하세요.
 
 
 
