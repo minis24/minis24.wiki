@@ -3,7 +3,7 @@
 
 
 #### STS 다운로드 및 설치.  
-* 다운로드 받기 : <a href="https://spring.io/tools" > ( 최신버전 받기 )</a>*
+* 다운로드 받기 : <a href="https://spring.io/tools" > ( 최신버전 받기 )</a> *
 
 
 #### JRE 설정    
