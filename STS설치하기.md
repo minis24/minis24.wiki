@@ -49,7 +49,8 @@
 
 > + settings_microserver.xml 파일에 구동되는 환경 별로 경로를 설정해주는데
 > + 가이드에서는 local 개발환경을 설정하고 있으므로, 로컬 프로파일의 하위에 "local-resource > lib" 경로를 설정해줍니다.
-> + 파일에서 <profile> 위치를 찾아서 이동하세요.   
+> + 파일에서 <profile> 위치를 찾아서 이동한 후.  
+> + "/Volumes/data/projects/001_microserver/local-resource/lib"부분을 *(위의 모듈경로를 참조해서)*맞게 고치세ㅇ요.   
 > <kbd><img width="800" alt="Screenshot 2025-02-16 at 9 54 20 PM" src="https://github.com/user-attachments/assets/dfec1357-9faa-46d7-a18b-1fe70c7cbc6e" style ="border: 1px solid black;" /></kbd>. 
 
 
