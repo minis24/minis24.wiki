@@ -34,12 +34,24 @@
 > + 디폴트는 홈경로에 설정됩니다.
 > + *가이드는 Mac환경이라서 아래와 같이 설정되어 있습니다.*.  
 <kbd><img width="1013" alt="Screenshot 2025-02-16 at 9 29 02 PM" src="https://github.com/user-attachments/assets/ea8d9b59-d6d2-4e79-91de-601f04c50773" style ="border: 1px solid black;" /></kbd>. 
-> 
-<kbd><img width="397" alt="Screenshot 2025-02-16 at 9 36 26 PM" src="https://github.com/user-attachments/assets/2dd6464c-8aca-4a4d-8f38-a4da6388acd9"  style ="border: 1px solid black;" /></kbd>. 
+> <kbd><img width="439" alt="Screenshot 2025-02-16 at 9 41 51 PM" src="https://github.com/user-attachments/assets/1b9ea19c-6141-4212-8308-2fdd9d31e751"  style ="border: 1px solid black;" /></kbd>. 
 
 
 &nbsp;   
 &nbsp;   
+
+
+
+> + 멀티모듈 Dependency 경로 설정
+> + 어플리케이션 구동에 필요한 공통 라이브러리 모듈의 경로설정입니다.*아래 경로를 참조하세요*.  
+> <kbd><img width="263" alt="Screenshot 2025-02-16 at 9 46 48 PM" src="https://github.com/user-attachments/assets/680e7e2c-3d4d-4429-989e-648e6b405f70"  style ="border: 1px solid black;" /></kbd>. 
+> <kbd><img width="378" alt="Screenshot 2025-02-16 at 9 47 36 PM" src="https://github.com/user-attachments/assets/db343586-c582-4630-9faa-332f587fe2ee" style ="border: 1px solid black;" /></kbd>. 
+
+> + settings_microserver.xml 파일에 구동되는 환경 별로 경로를 설정해주는데
+> + 가이드에서는 local 개발환경을 설정하고 있으므로, 로컬 프로파일의 하위에 "local-resource > lib" 경로를 설정해줍니다.
+> + 파일에서 <profile> 위치를 찾아서 이동하세요.   
+> <kbd><img width="800" alt="Screenshot 2025-02-16 at 9 54 20 PM" src="https://github.com/user-attachments/assets/dfec1357-9faa-46d7-a18b-1fe70c7cbc6e" style ="border: 1px solid black;" /></kbd>. 
+
 
 
 
