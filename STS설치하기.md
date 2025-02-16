@@ -28,8 +28,19 @@
 &nbsp;   
 &nbsp;   
 
+
 > + localRepository 경로 설정 (*메이븐 로컬 리파지토리 경로*)
 > + pom.xml 에 설정된  dependency 들이 저장될 로컬 경로를 설정합니다.
 > + 디폴트는 홈경로에 설정됩니다.
-> + 
+> + *가이드는 Mac환경이라서 아래와 같이 설정되어 있습니다.*.  
 <kbd><img width="1013" alt="Screenshot 2025-02-16 at 9 29 02 PM" src="https://github.com/user-attachments/assets/ea8d9b59-d6d2-4e79-91de-601f04c50773" style ="border: 1px solid black;" /></kbd>. 
+
+<kbd><img width="397" alt="Screenshot 2025-02-16 at 9 36 26 PM" src="https://github.com/user-attachments/assets/2dd6464c-8aca-4a4d-8f38-a4da6388acd9"  style ="border: 1px solid black;" /></kbd>. 
+
+
+&nbsp;   
+&nbsp;   
+
+
+
+
