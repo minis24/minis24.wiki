@@ -20,5 +20,6 @@
 <kbd><img width="500" alt="Screenshot 2025-02-16 at 9 10 50 PM" src="https://github.com/user-attachments/assets/360800ed-7aef-4833-a28f-630de7653476" style ="border: 1px solid black;" /></kbd>. 
  
 > + Global Setings 클릭.  
-> + git clone 한 프로젝트에서 파일 선택 (폴더경로/local-resource/config/maven/settings_microserver.xml)
+> + git clone 한 프로젝트에서 파일 선택 ("clone 경로"/local-resource/config/maven/settings_microserver.xml)
+> + open > Apply 클릭.  
 <kbd><img width="500" alt="Screenshot 2025-02-16 at 9 16 30 PM" src="https://github.com/user-attachments/assets/e71c942f-1158-448e-9e30-9ff1e5817722" style ="border: 1px solid black;" /></kbd>. 
