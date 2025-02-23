@@ -15,7 +15,7 @@
                 <details open>
                     <summary>💾 프로젝트 기동 준비하기 </summary>
                     <ul>
-                       <li> <a href="./프로젝트import" >☕️ (1) VM변수설정(실행기 정보) </a> </li>         
+                       <li> <a href="./프로젝트세팅" >☕️ (1) VM변수설정(실행기 정보) </a> </li>         
                     </ul>
                 </details>
             </li>
