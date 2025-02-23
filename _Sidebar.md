@@ -4,22 +4,24 @@
  <li><a href="./로컬개발환경" >💻 로컬개발환경이란? </a></li>
  <li>
       <details open>
-      <summary>💾 로컬개발환경 세팅 순서</summary>
-      <ul>
-        <li> <a href="./git포크" >☕️ (1) git fork </a> </li>
-        <li> <a href="./git소스내려받기" >☕️ (2) git 소스 내려받기 </a> </li>
-        <li> <a href="./STS설치하기" >☕️ (3) STS 설치하기 </a> </li>    
-        <li> <a href="./프로젝트import" >☕️ (4) 프로젝트 import 하기 </a> </li>
-        <li>
-            <details open>
-                <summary>💾 프로젝트 기동 준비 하기</summary>
-               
-            </details>
-        </li>
-         
-      </ul>
-    </details>
-  </li>
+          <summary>💾 로컬개발환경 세팅 순서</summary>
+          <ul>
+            <li> <a href="./git포크" >☕️ (1) git fork </a> </li>
+            <li> <a href="./git소스내려받기" >☕️ (2) git 소스 내려받기 </a> </li>
+            <li> <a href="./STS설치하기" >☕️ (3) STS 설치하기 </a> </li>    
+            <li> <a href="./프로젝트import" >☕️ (4) 프로젝트 import 하기 </a> </li>
+            <li> <a href="./프로젝트import" >☕️ (4) 프로젝트 설정 하기 </a> </li> 
+            <li>
+                <details open>
+                    <summary>💾 프로젝트 기동 준비하기 </summary>
+                    <ul>
+                       <li> <a href="./프로젝트import" >☕️ (1) VM변수설정(실행기 정보) </a> </li>         
+                    </ul>
+                </details>
+            </li>
+          </ul>
+      </details>
+ </li>
 
   <li>
     <a href="./이클립스-글로벌-환경설정" >💾 이클립스 글로벌 환경설정 </a>
