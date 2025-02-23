@@ -27,7 +27,6 @@
     -DRUNNING.MODE=LOCAL 
     -DSERVER.INSTANCE.ID=01 
     -Dproject-dir=/Volumes/data/projects/001_microserver
-    #로그백 config파일 경로설정
     -Dlogging.config=file:/Volumes/data/projects/001_microserver/local-resource/config/logback/logback-config.xml
     -Dbase-dir=/Volumes/data/0001_dev/localDevMicroServer
  ```  
@@ -37,7 +36,7 @@
 |---|:---|:---|  
 |SERVER.PORT|8443|어플리케이션 실행 포트 설정.|
 |RUNNING.MODE|LOCAL|실행환경을설정[LOCAL,DEV,PROD].|
-|logging.config|file:/[프로젝트경로][/local-resource/config/logback]/logback-config.xml |로그백 설정파일의 경로 설정 |
+|logging.config|file:/[프로젝트경로][/local-resource/config/logback]/logback-config.xml |설정파일위치 : local-resource/config/logback/  |
 |spring.profiles.active|환경 프로파일 입력 |스프링부트 실행환경 프로파일 설정.[local,dev,loca2(mac인경우)...]|
 |base-dir|[이클립스 실행 디렉토리 경로 설정]| 라이브러리등 경로 설정에 사용.|
 |project-dir|[프로젝트 어플리케이션의 디렉토리 경로 설정]|git 프로젝트 경로 기반에 사용|
