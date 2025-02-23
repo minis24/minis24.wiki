@@ -3,6 +3,15 @@
 > 오른쪽 메뉴구조에서 *<a href="./프로젝트import" >☕️ (4) 프로젝트 import 하기 </a>* 를 먼저 하세요.
 
 &nbsp;   
+&nbsp;
+
+
+이번 설정을 통해 앱 기동시 필요한 정보를 VM Argument로 전달한다.
+> 스프링 실행환경(active-profile).  
+> 로그백 경로.  
+> 실행인스턴스 정보.  
+
+&nbsp;   
 &nbsp; 
 
 - 어플리케이션 환경변수(VM Argument) 설정 시작하기 
