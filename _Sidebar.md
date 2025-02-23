@@ -2,7 +2,7 @@
 <h1>🚐 로컬개발환경</h1>
 <ul>
  <li><a href="./로컬개발환경" >💻 로컬개발환경이란? </a></li>
-  <li>
+ <li>
       <details open>
       <summary>💾 로컬개발환경 세팅 순서</summary>
       <ul>
@@ -10,7 +10,13 @@
         <li> <a href="./git소스내려받기" >☕️ (2) git 소스 내려받기 </a> </li>
         <li> <a href="./STS설치하기" >☕️ (3) STS 설치하기 </a> </li>    
         <li> <a href="./프로젝트import" >☕️ (4) 프로젝트 import 하기 </a> </li>
-        <li> <a href="./프로젝트세팅" >☕️ (5) 프로젝트 세팅하기 </a> </li>    
+        <li>
+            <details open>
+                <summary>💾 프로젝트 기동 준비 하기</summary>
+               
+            </details>
+        </li>
+         
       </ul>
     </details>
   </li>
