@@ -57,3 +57,43 @@
 > + 파일에서 <profile> 위치를 찾아서 이동한 후.     
 > + "/Volumes/data/projects/001_microserver/local-resource/lib"부분을 *(위의 모듈경로를 참조해서)* 맞게 고치세요.   
 > <kbd><img width="800" alt="Screenshot 2025-02-16 at 9 54 20 PM" src="https://github.com/user-attachments/assets/dfec1357-9faa-46d7-a18b-1fe70c7cbc6e" style ="border: 1px solid black;" /></kbd>. 
+
+
+```xml
+		<profile>
+			<id>local</id>
+			<activation></activation>
+			<properties>
+				<environment>local</environment>
+				<!--===================-->
+				<!-- 윈도우에서 설정-->
+				<!--===================-->
+				<project.resourcepath>C:/projects/001_microserver/local-resource</project.resourcepath>
+				
+				
+				<!--===================-->
+				<!--Mac OS 에서 설정-->
+				<!--===================-->
+				<!--<project.resourcepath>Volumes/data/projects/001_microserver/local-resource</project.resourcepath>-->
+			</properties>
+
+			<repositories>
+				<repository>
+					<id>local-repository</id>
+					<name>Repository for local repository</name>
+					<!--===================-->
+					<!--윈도우에서 설정-->
+					<!--===================-->
+					<url>file://C:\projects\001_microserver\local-resource\lib</url>
+					
+					<!--===================-->
+					<!-- mac os 에서 설정-->
+					<!--===================-->
+					<!--<url>file:///Volumes/data/projects/microserver/local-resource/lib</url> -->
+					<!--<url>file:///Volumes/data/projects/001_microserver/local-resource/lib</url>-->
+					<layout>default</layout>
+					<!--<snapshotPolicy>always</snapshotPolicy> -->
+				</repository>
+			</repositories>
+		</profile>
+```
