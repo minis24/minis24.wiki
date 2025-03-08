@@ -4,7 +4,14 @@
 &nbsp;   
 &nbsp;   
 
+윈도우에서는 C:/드라이브에 "localDevMicroServer" 이름으로 디렉토리를 만드세요.   
+(가능하면 경로 및 디렉토리 이름은 맞쳐주세요.)   
+&nbsp;   
+&nbsp; 
+  
+
 #### STS 다운로드 및 설치.  
+아래 경로에서 STS를 다운로드 받은 후 설치하세요.   
 + *다운로드 받기 : <a href="https://spring.io/tools" > ( 최신버전 받기 )</a>*
 
 
