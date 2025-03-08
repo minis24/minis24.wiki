@@ -28,7 +28,7 @@
 > + "Argments Tab" 선택 후 "VM Argments: " 항목에 아래 값 붙여넣기.     
 <img width="500" alt="Screenshot 2025-02-16 at 10 29 35 PM" src="https://github.com/user-attachments/assets/a3dba184-3ae5-4e80-add0-ee73b21cc986" />
 
-
+> *MAC OS 에서 VM 환경변수*
 ```java
     -Dspring.profiles.active=local
     -DPROJECT_NAME=m-admin
@@ -42,6 +42,21 @@
 
  ```  
 
+&nbsp;   
+&nbsp;  
+> *윈도우 에서 VM 환경변수*
+```java
+    -Dspring.profiles.active=local
+    -DPROJECT_NAME=m-admin
+    -DSERVER.PORT=8443 
+    -DRUNNING.MODE=LOCAL 
+    -DSERVER.INSTANCE.ID=01 
+    -Dproject-dir=C:\projects\001_microserver
+    -Dlogging.config=file:C:/projects/001_microserver/local-resource/config/logback/logback-config.xml
+    -Dbase-dir=C:\localDevMicroServer
+    -Djasypt.encryptor.password=비밀번호를 설정함.   
+
+ ```   
 
 |Argument 이름|Argument 값 |설명|
 |---|:---|:---|  
