@@ -32,7 +32,8 @@ JDK 경로 선택
 ( bin 디렉토리의 상위 디렉토리를 설정한다.)    
 <img width="500" alt="JDK경로입력 창" src="https://github.com/Team-Qry/.github/assets/8400461/dd954b4c-4029-4843-930e-c99a8454ad3a">        
 
-윈도우에서는 "C:/localDevMicroServer/jdk/jdk-17.0.14+7" 경로로 설정한다.
+윈도우에서는 "C:/localDevMicroServer/jdk/jdk-17.0.14+7" 경로로 설정한다.  
+*JDK를 다운받아서 설치했던 경로를 설정하면 되는데..우리는 temurin 17 ZIP버전을 받아서 저 위치에 설치하였다.*   
 <kbd><img width="500" alt="STS설치" src="https://github.com/user-attachments/assets/7c32da53-de44-41e8-97d5-079a7186c7cd" style ="border: 1px solid black;"/></kbd>   
 
 
