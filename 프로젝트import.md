@@ -69,10 +69,21 @@ Maven > update project 수행
 > (2) 모두 선택 후 OK 버튼 클릭.   
 <kbd><img width="300" alt="프로젝트임포트" src="https://github.com/user-attachments/assets/2e4f9660-aa51-4971-94ce-b100cdb7b945" style ="border: 1px solid black;" /></kbd>.
 
+&nbsp;   
+&nbsp;  
 
+Maven 인스톨 수행
+> (1) microserver-module 프로젝트 인스톨 
+> 아래 스샷처럼 module-common 프로젝트를 오른쪽 클릭 > Run As.. > Maven install 을 수행한다.    
+<kbd><img width="500" alt="프로젝트임포트" src="https://github.com/user-attachments/assets/c802af43-f62a-4c35-8dfc-6da2b6f0fb00" style ="border: 1px solid black;" /></kbd>.   
+     
 
+&nbsp;   
+&nbsp;  
 
-
+> (2) microserver-admin 프로젝트 인스톨 
+> 아래 스샷처럼 m-admin 프로젝트를 오른쪽 클릭 > Run As.. > Maven install 을 수행한다.    
+<kbd><img width="500" alt="프로젝트임포트" src="https://github.com/user-attachments/assets/f69ff170-f78a-4235-b3c9-712a19636562" style ="border: 1px solid black;" /></kbd>.  
 
 
 
