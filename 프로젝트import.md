@@ -16,11 +16,19 @@
 
 
 > + Directory 선택 후 git clone 한 경로 선택.  
-> <kbd><img width="500" alt="Screenshot 2025-02-16 at 10 19 09 PM" src="https://github.com/user-attachments/assets/f9cb004c-c7f4-4bca-bab5-febc5e1ea9ea" style ="border: 1px solid black;" /></kbd>. 
- 
+> <kbd><img width="500" alt="Screenshot 2025-02-16 at 10 19 09 PM" src="https://github.com/user-attachments/assets/f9cb004c-c7f4-4bca-bab5-febc5e1ea9ea" style ="border: 1px solid black;" /></kbd>.    
+> 아래와 같이 모두 선택한 후 완료.      
+> <kbd><img width="500" alt="프로젝트임포트" src="https://github.com/user-attachments/assets/829edf36-dcfc-404c-813e-490b11791584" style ="border: 1px solid black;" /></kbd>.    
+
 
 &nbsp;   
 &nbsp; 
 
+#### Project Explorer 로 변경하기    
+<kbd><img width="300" alt="프로젝트임포트" src="https://github.com/user-attachments/assets/e6e5b90c-6bc7-4c37-9970-1e3c55e68bb8" style ="border: 1px solid black;" /></kbd>.  
 
+&nbsp;   
+&nbsp; 
+ProjectExplorer 로 변경한 모습   
+<kbd><img width="300" alt="프로젝트임포트" src="https://github.com/user-attachments/assets/10f5efa9-a0a2-4cb8-b2cc-7ff3697e1e6c" style ="border: 1px solid black;" /></kbd>. 
 
