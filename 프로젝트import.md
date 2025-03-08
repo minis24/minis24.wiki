@@ -42,6 +42,13 @@ ProjectExplorer 로 변경한 모습
 #### 빨간색 Problem 해결하기 
 &nbsp;   
 &nbsp; 
+이클립스 롬복 설치하기 (꼭해야함..우선적으로)    
+> [!important]    
+> + 자세한 방법은 여기 링크 <a href="./maven설정" >☕️ (6) Maven 설정하기 </a> 를 진행한다.  
+
+
+
+
 Maven setting.xml 경로를 설정한다.   
 
 > [!important]    
