@@ -5,7 +5,10 @@
 &nbsp;   
 
 윈도우에서는 C:/드라이브에 "localDevMicroServer" 이름으로 디렉토리를 만드세요.   
+workspace를 이 디렉토리에 "workspace" 이름으로 설정합니다.   
 (가능하면 경로 및 디렉토리 이름은 맞쳐주세요.)   
+![image](https://github.com/user-attachments/assets/9bc929bd-2119-48ec-8e27-3791f709d59b)
+
 &nbsp;   
 &nbsp; 
   
