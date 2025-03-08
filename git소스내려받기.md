@@ -10,6 +10,15 @@
 
 &nbsp;  
 &nbsp; 
+
+
+(1) 디렉토리 생성 및 이동 
+> 아래와 같이 윈도우즈 C:/ 드라이브에 "projects" 이름으로 디렉토리를 만드세요.  
+> (가능하면 동일한 경로, 동일한 디렉토리 이름으로 설정하세요.) 
+> <kbd><img width="500" alt="디렉토리 생성" src="https://github.com/user-attachments/assets/b5b11edd-2e35-4b9d-9500-6fe20eab50bb" style ="border: 1px solid black;"/></kbd>    
+> 터미널에서 해당 디렉토리로 이동하세요.
+
+
   
 #### git clone 하기  
 프로젝트 코드를 내려받기 위해 git clone명령어로 로컬 저장소를 생성 합니다.
