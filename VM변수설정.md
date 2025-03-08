@@ -28,7 +28,8 @@
 > + "Argments Tab" 선택 후 "VM Argments: " 항목에 아래 값 붙여넣기.     
 <img width="500" alt="Screenshot 2025-02-16 at 10 29 35 PM" src="https://github.com/user-attachments/assets/a3dba184-3ae5-4e80-add0-ee73b21cc986" />
 &nbsp;   
-&nbsp;
+&nbsp;   
+
 > *MAC OS 에서 VM 환경변수*
 ```java
     -Dspring.profiles.active=local
