@@ -14,7 +14,28 @@ workspace를 이 디렉토리에 "workspace" 이름으로 설정합니다.
 
 #### STS 다운로드 및 설치.  
 아래 경로에서 STS를 다운로드 받은 후 설치하세요.   
-+ *다운로드 받기 : <a href="https://spring.io/tools" > ( 최신버전 받기 )</a>*
++ *다운로드 받기 : <a href="https://spring.io/tools" > ( 최신버전 받기 )</a>*   
+아래와 같이 STS가 설치됩니다.      
+<kbd><img width="500" alt="STS설치" src="https://github.com/user-attachments/assets/5188e286-95c5-4973-9160-87356c5c000b" style ="border: 1px solid black;"/></kbd>
+
+&nbsp;   
+&nbsp;  
+
+sts-4.28.1.RELEASE 디렉토리로 들어가면 STS실행파일이 있습니다.   
+(바로가기아이콘 생성해서 편한 곳에 놓고 실행하세요.)   
+<kbd><img width="500" alt="STS설치" src="https://github.com/user-attachments/assets/3ccec569-4c01-4da6-9e4f-62807c291896" style ="border: 1px solid black;"/></kbd>
+
+&nbsp;   
+&nbsp;   
+
+STS를 실행합니다. 
+> (1) workspace를 설정합니다.   
+> <kbd><img width="500" alt="STS설치" src="https://github.com/user-attachments/assets/60bf6d4a-2754-4310-8118-cff466d5a6a2" style ="border: 1px solid black;"/></kbd>
+> (2) workspace경로는 C:/localDevMicroServer/workspace로 선택합니다.   
+> <kbd><img width="500" alt="STS설치" src="https://github.com/user-attachments/assets/96d0972e-bd84-49ae-8929-f202eff9f79c" style ="border: 1px solid black;"/></kbd>
+
+
+
 
 
 #### JRE 설정    
