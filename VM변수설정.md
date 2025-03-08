@@ -46,7 +46,9 @@
 
 &nbsp;   
 &nbsp;  
-> *윈도우 에서 VM 환경변수*
+> *윈도우 에서 VM 환경변수*  
+> 이전 단계에서 STS 설치 경로와 Projects (git clone) 경로를 가이드 대로 했을 경우
+> 아래 경로를 그대로 복붙 하면 된다.   
 ```java
     -Dspring.profiles.active=local
     -DPROJECT_NAME=m-admin
