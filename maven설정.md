@@ -58,6 +58,11 @@
 > + "/Volumes/data/projects/001_microserver/local-resource/lib"부분을 *(위의 모듈경로를 참조해서)* 맞게 고치세요.   
 > <kbd><img width="800" alt="Screenshot 2025-02-16 at 9 54 20 PM" src="https://github.com/user-attachments/assets/dfec1357-9faa-46d7-a18b-1fe70c7cbc6e" style ="border: 1px solid black;" /></kbd>. 
 
+&nbsp;
+&nbsp;
+> [!important]    
+> + 아래와 같이 윈도우/Mac os에 따라 설정.   
+> *(경로를 가이드대로 설정하였다면...그대로 복붙하면 됨.)*    
 
 ```xml
 		<profile>
