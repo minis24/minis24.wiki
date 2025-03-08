@@ -37,6 +37,7 @@ STS를 실행합니다.
 > <kbd><img width="500" alt="STS설치" src="https://github.com/user-attachments/assets/96d0972e-bd84-49ae-8929-f202eff9f79c" style ="border: 1px solid black;"/></kbd>   
 &nbsp;   
 &nbsp;   
+> 런치(Launch) 버튼을 눌러 STS실행   
 > <kbd><img width="500" alt="STS설치" src="https://github.com/user-attachments/assets/ba9a9af8-a7d8-4334-8b3c-92d6e07fdf5e" style ="border: 1px solid black;"/></kbd>   
 &nbsp;   
 &nbsp; 
