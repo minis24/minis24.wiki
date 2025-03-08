@@ -31,8 +31,20 @@ sts-4.28.1.RELEASE 디렉토리로 들어가면 STS실행파일이 있습니다.
 STS를 실행합니다. 
 > (1) workspace를 설정합니다.   
 > <kbd><img width="500" alt="STS설치" src="https://github.com/user-attachments/assets/60bf6d4a-2754-4310-8118-cff466d5a6a2" style ="border: 1px solid black;"/></kbd>
+&nbsp;   
+&nbsp;   
 > (2) workspace경로는 C:/localDevMicroServer/workspace로 선택합니다.   
-> <kbd><img width="500" alt="STS설치" src="https://github.com/user-attachments/assets/96d0972e-bd84-49ae-8929-f202eff9f79c" style ="border: 1px solid black;"/></kbd>
+> <kbd><img width="500" alt="STS설치" src="https://github.com/user-attachments/assets/96d0972e-bd84-49ae-8929-f202eff9f79c" style ="border: 1px solid black;"/></kbd>   
+&nbsp;   
+&nbsp;   
+> <kbd><img width="500" alt="STS설치" src="https://github.com/user-attachments/assets/ba9a9af8-a7d8-4334-8b3c-92d6e07fdf5e" style ="border: 1px solid black;"/></kbd>   
+&nbsp;   
+&nbsp; 
+> (3) 실행화면   
+> <kbd><img width="500" alt="STS설치" src="https://github.com/user-attachments/assets/4cc89ee8-1a98-436e-b98f-3ef56f0241fc" style ="border: 1px solid black;"/></kbd>   
+
+
+
 
 
 
