@@ -32,3 +32,19 @@
 ProjectExplorer 로 변경한 모습   
 <kbd><img width="300" alt="프로젝트임포트" src="https://github.com/user-attachments/assets/10f5efa9-a0a2-4cb8-b2cc-7ff3697e1e6c" style ="border: 1px solid black;" /></kbd>. 
 
+
+#### 빨간색 Problem 해결하기 
+Maven > update project 수행   
+> (1) Maven > Updata Project 수행
+<kbd><img width="300" alt="프로젝트임포트" src="https://github.com/user-attachments/assets/18a92857-fb19-4890-9594-747878e45d3e" style ="border: 1px solid black;" /></kbd>.   
+> (2) 모두 선택 후 OK 버튼 클릭.   
+<kbd><img width="300" alt="프로젝트임포트" src="https://github.com/user-attachments/assets/2e4f9660-aa51-4971-94ce-b100cdb7b945" style ="border: 1px solid black;" /></kbd>.
+
+
+
+
+
+
+
+
+  
