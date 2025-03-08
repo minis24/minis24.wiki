@@ -56,6 +56,28 @@ STS를 실행합니다.
 &nbsp;   
 &nbsp;   
 
+이클립스 설정에서 JRE 설정창을 오픈한다.      
+(설정 > Java > Installed JREs)      
+
+Add. 버튼을 클릭.    
+<img width="500" alt="Installed JREs 설정창" src="https://github.com/Team-Qry/.github/assets/8400461/0c550970-39ca-4072-aa69-ac3c1433a0f8">   
+
+
+     
+Standard VM 선택 후 Next 버튼 클릭.     
+<img width="500" alt="JDK 타입선택" src="https://github.com/Team-Qry/.github/assets/8400461/05f1a618-3413-4f13-9b4f-89cb14518f28">     
+
+  
+JDK 경로 선택   
+( bin 디렉토리의 상위 디렉토리를 설정한다.)    
+<img width="500" alt="JDK경로입력 창" src="https://github.com/Team-Qry/.github/assets/8400461/dd954b4c-4029-4843-930e-c99a8454ad3a">     
+
+
+JRE 이름을 Adoption temurin JDK11로 설정해주었습니다(선택사항).  
+<img width="500" alt="JRE 이름설정창" src="https://github.com/Team-Qry/.github/assets/8400461/bcab5648-1831-4583-9b08-9240366c9efb">
+
+체크한 후 Apply and Close 버튼 클릭하여 완료.   
+<img width="500" alt="JRE 설정완료" src="https://github.com/Team-Qry/.github/assets/8400461/54b08104-6809-4bce-9625-1479dfcd87b7">.  
 
 
 
