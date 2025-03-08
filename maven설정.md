@@ -28,6 +28,18 @@
 > + *가이드는 Mac환경이라서 아래와 같이 설정되어 있습니다.*.  
 <kbd><img width="1013" alt="Screenshot 2025-02-16 at 9 29 02 PM" src="https://github.com/user-attachments/assets/ea8d9b59-d6d2-4e79-91de-601f04c50773" style ="border: 1px solid black;" /></kbd>. 
 > <kbd><img width="439" alt="Screenshot 2025-02-16 at 9 41 51 PM" src="https://github.com/user-attachments/assets/1b9ea19c-6141-4212-8308-2fdd9d31e751"  style ="border: 1px solid black;" /></kbd>. 
+&nbsp;   
+&nbsp;   
+
+> + *윈도우에서는 아래와 같이 설정하세요.*    
+> <kbd><img width="600" alt="Screenshot 2025-02-16 at 9 41 51 PM" src="https://github.com/user-attachments/assets/137e1484-8826-4290-97f7-47a5cae374ef"  style ="border: 1px solid black;" /></kbd>.   
+
+&nbsp;   
+&nbsp; 
+
+> maven 인스톨 하게 되면 이 경로에 jar 파일이 다운로드 됩니다.   
+> <kbd><img width="600" alt="Screenshot 2025-02-16 at 9 41 51 PM" src="https://github.com/user-attachments/assets/72362c20-8b77-4d9a-9753-8c930f2aec3f"  style ="border: 1px solid black;" /></kbd>.   
+
 
 
 &nbsp;   
