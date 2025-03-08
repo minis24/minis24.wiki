@@ -42,6 +42,12 @@ ProjectExplorer 로 변경한 모습
 #### 빨간색 Problem 해결하기 
 &nbsp;   
 &nbsp; 
+Maven setting.xml 경로를 설정한다.   
+
+> [!important]    
+> + 자세한 방법은 여기 링크 <a href="./maven설정" >☕️ (6) Maven 설정하기 </a> 를 진행한다.     
+&nbsp;   
+&nbsp; 
 Maven > update project 수행     
 > (1) Maven > Updata Project 수행
 &nbsp;   
