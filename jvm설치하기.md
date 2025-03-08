@@ -16,6 +16,11 @@ M1 맥에서는 OpenJDK11U-jdk_aarch64_mac_hotspot_11.0.22_7.tar.zip 파일인�
 아래의 스샷은 zip파일이 자동으로 압축이 해제된 상태이다.       
 <img width="500" alt="다운로드받은 JDK 파일" src="https://github.com/Team-Qry/.github/assets/8400461/1e2b2812-763a-4b05-94e3-6e1208b29279">    
 
+윈도우에서는 C:/localDevMicroServer 에 "jdk" 이름으로 디렉토리를 생성한 후 하위에 복사합니다. 
+![image](https://github.com/user-attachments/assets/c098a2c2-50e5-4b53-98fe-a5de3a29f40d)
+
+
+
 
 이클립스 설정에서 JRE 설정창을 오픈한다.      
 (설정 > Java > Installed JREs)      
