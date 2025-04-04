@@ -31,33 +31,54 @@ MicroServer는 스프링부트 maven 멀티모듈 프로젝트 입니다.
 >  - 스프링시큐리티 인증(ID/PW, JWT, oAuth2) 기능 
 >  - 공통코드 전체목록 캐싱 기능   
 >  - 업무메뉴 전체목록 캐싱 기능   
->  - 전문레이아웃 전체목록 캐싱처리   
+>  - 전문레이아웃 전체목록 캐싱처리  
+>  - 전문 Message Builder 기능
+>  - 전문 Message Parser 기능 
 >  - id generate 기능
 >  - Thymeleaf 템플릿 관리 
 >  - logback 로깅 처리.    
->  - 멀티 DaraSource 관리     
+>  - 멀티 DaraSource 관리 
+>  - 환경설정 민감정보(데이타베이스 암호등.) 암/복호화 기능.      
 >  - spring-doc swagger    
 >  - Response 응답메시지 포맷.       
 >  - Filter 등록기능 : Request Wrapper 로 RequestBody 로깅 필터, MDC 필터등
 >  - AOP 인터셉터로 preProcess & postProcess 처리
 >  - ExceptionHandler 처리  
->  - BizUtils
->   
-> 2. ***module-relayclient.jar***   
-> 3. ***module-relay server.jar***   
+>  - BizUtils    
 
+&nbsp;    
+
+
+> 2. ***module-relayclient.jar***   
+> - 전문 Message 송신(클라이언트) 기능   
+
+
+&nbsp;  
+
+
+> 3. ***module-relay server.jar***   
+> - NonBlocking 소켓 스트림 중계서비스 생성 기능
+> - NonBlocking Object 스트림 중계서비스 생성 기능
 
 &nbsp;
 
-#### microserver-amin프로젝트   
-> 1. ***m-admin.jar ***  
-
+#### microserver-amin프로젝트    
+> 1. ***m-admin.jar***  
+> - 공통코드 관리기능
+> - 메뉴관리기능
+> - 관리자 관리기능
+> - 전문 Message 관리기능
+> - 중계서비스 관리기능 
+> - 게시판 관리기능
 
 &nbsp;
 
 
 #### microserver-runtime프로젝트   
-> 1. ***m-runtime.jar ***  
+> 1. ***m-runtime.jar***  
+> - 비지니스 업무기능   
+
+
 
 &nbsp;
 &nbsp;
