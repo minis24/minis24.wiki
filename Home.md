@@ -63,21 +63,22 @@
 
 ---
 
-### 📁 프로젝트 구성
+### 📁 MicroServer 모듈 구성
 
-**MicroServer**는 Maven 기반의 멀티모듈 구조로 구성되며, 다음과 같은 모듈을 포함합니다:
+MicroServer는 Maven 기반의 멀티모듈 구조로 구성되며, 다음과 같은 모듈을 포함합니다:
 
+```
 microserver-module/
-├─ module-common.jar
-├─ module-relayclient.jar
-├─ module-relayserver.jar
+├── module-common.jar         공통 기능 라이브러리
+├── module-relayclient.jar    전문 송신 클라이언트
+├── module-relayserver.jar    전문 중계 서버
 
 microserver-admin/
-├─ m-admin.jar
+└── m-admin.jar               관리자 기능 (코드/메뉴/사용자 관리 등)
 
 microserver-runtime/
-├─ m-runtime.jar
-
+└── m-runtime.jar             비즈니스 업무 처리
+```
 
 ---
 
@@ -144,77 +145,6 @@ microserver-runtime/
 
 
 
-
-&nbsp;   
-&nbsp;
-
-> [!NOTE]
-> "MicroServer" 는 스프링부트로 만드는 MSA(MicroServiceArchitecture) 기반의 프레임워크 입니다.   
-> 백엔드 RestApi를 효율적으로 생성하고, Thymeleaf로 템플릿 레이아웃을 통해 화면을 개발 할 수 있습니다.  
-> Domain 모듈과 공통 모듈로 분리개발되어 주요 기능을 은닉하여 라이브러리로 제공하여 업무개발에 집중 할 수 있도록 설계 되었습니다.
-
-
-&nbsp;
-&nbsp;
-
-### 구성   
-MicroServer는 스프링부트 maven 멀티모듈 프로젝트 입니다.
-아래의 모듈로 구성되어 있습니다.  
-<kbd><img width="426" alt="스크린샷 2025-04-04 13 04 35" src="https://github.com/user-attachments/assets/e0f73755-8bfc-4b8f-9fb4-1dc0729b8939" style ="border: 1px solid black;" /></kbd>
-
-&nbsp;
-&nbsp;
-
-#### microserver-module프로젝트   
-프로젝트에서 공통으로 제공되어야 하는 기능이나 공통으로 설정이 필요한 기능을 제공하는 모듈생성 프로젝트이다.   
-jar 로 배포하여 runtime 프로젝트에 라이브러리로 포함한다.
-> 1. ***module-common.jar***   
->  - 스프링시큐리티 인증(ID/PW, JWT, oAuth2) 기능 
->  - 공통코드 전체목록 캐싱 기능   
->  - 업무메뉴 전체목록 캐싱 기능   
->  - 전문레이아웃 전체목록 캐싱처리  
->  - 전문 Message Builder 기능
->  - 전문 Message Parser 기능 
->  - id generate 기능
->  - Thymeleaf 템플릿 관리 
->  - logback 로깅 처리.    
->  - 멀티 DaraSource 관리 
->  - 환경설정 민감정보(데이타베이스 암호등.) 암/복호화 기능.      
->  - spring-doc swagger    
->  - Response 응답메시지 포맷.       
->  - Filter 등록기능 : Request Wrapper 로 RequestBody 로깅 필터, MDC 필터등
->  - AOP 인터셉터로 preProcess & postProcess 처리
->  - ExceptionHandler 처리  
->  - BizUtils    
->   &nbsp;
->   &nbsp;
->
-> 2. ***module-relayclient.jar***   
-> - 전문 Message 송신(클라이언트) 기능   
->   &nbsp;
->   &nbsp;
->    
-> 3. ***module-relay server.jar***   
-> - NonBlocking 소켓 스트림 중계서비스 생성 기능
-> - NonBlocking Object 스트림 중계서비스 생성 기능
-   
-&nbsp;
-
-#### microserver-amin프로젝트    
-> 1. ***m-admin.jar***  
-> - 공통코드 관리기능
-> - 메뉴관리기능
-> - 관리자 관리기능
-> - 전문 Message 관리기능
-> - 중계서비스 관리기능 
-> - 게시판 관리기능
-
-&nbsp;
-
-
-#### microserver-runtime프로젝트   
-> 1. ***m-runtime.jar***  
-> - 비지니스 업무기능   
 
 
 
