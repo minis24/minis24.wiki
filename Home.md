@@ -14,14 +14,6 @@
 > 백엔드 RestApi를 효율적으로 생성하고, Thymeleaf로 템플릿 레이아웃을 통해 화면을 개발 할 수 있습니다.  
 > Domain 모듈과 공통 모듈로 분리개발되어 주요 기능을 은낙하여 라이브러리로 제공하여 업무개발에 집중 할 수 있도록 설계 되었습니다.
 
-### 개발환경
-- *JDK 17* <a href="https://adoptium.net/temurin/releases/?os=any&package=jdk&version=11" > ( 다운로드 :: temurin adoptium )</a>
-- *Oracle 12c*
-- *Spring boot 3.3.6*
-- *myBatis 2.3.0*
-- *JPA*
-- *springdoc-openapi-ui 1.7.0*  
-
 
 &nbsp;
 &nbsp;
@@ -31,34 +23,41 @@ MicroServer는 스프링부트 maven 멀티모듈 프로젝트 입니다.
 아래의 모듈로 구성되어 있습니다.  
 <kbd><img width="426" alt="스크린샷 2025-04-04 13 04 35" src="https://github.com/user-attachments/assets/e0f73755-8bfc-4b8f-9fb4-1dc0729b8939" style ="border: 1px solid black;" /></kbd>
 
+&nbsp;
+&nbsp;
 
 #### microserver-module프로젝트   
 > 1. ***module-common.jar***   
 >  - 스프링시큐리티 인증(ID/PW, JWT, oAuth2) 기능 
->  - 공통코드 기능 및 캐싱처리
->  - 업무메뉴 기능 및 캐싱처리
->  - 전문레이아웃 기능 및 캐싱처리
+>  - 공통코드 전체목록 캐싱 기능   
+>  - 업무메뉴 전체목록 캐싱 기능   
+>  - 전문레이아웃 전체목록 캐싱처리   
 >  - id generate 기능
 >  - Thymeleaf 템플릿 관리 
 >  - logback 로깅 처리.    
->  - DaraSource  
+>  - 멀티 DaraSource 관리     
 >  - spring-doc swagger    
 >  - Response 응답메시지 포맷.       
->  - Filter 처리.  
->  - ExceptionHandler 
+>  - Filter 등록기능 : Request Wrapper 로 RequestBody 로깅 필터, MDC 필터등
+>  - AOP 인터셉터로 preProcess & postProcess 처리
+>  - ExceptionHandler 처리  
 >  - BizUtils
+>   
+> 2. ***module-relayclient.jar***   
+> 3. ***module-relay server.jar***   
 
-> - module-relayclient.jar
-> - module-relay server.jar
+
+&nbsp;
+&nbsp;
 
 
- - ㅇㅇ     
-- *Spring boot.2.7.8*.  
+### 개발환경
+- *JDK 17* <a href="https://adoptium.net/temurin/releases/?os=any&package=jdk&version=11" > ( 다운로드 :: temurin adoptium )</a>
+- *Oracle 12c*
+- *Spring boot 3.3.6*
 - *myBatis 2.3.0*
+- *JPA*
 - *springdoc-openapi-ui 1.7.0*  
-
-
-
 
 #### Restful API 예시
 <img width="500" alt="Screenshot 2025-02-05 at 9 43 54 PM" src="https://github.com/user-attachments/assets/8ded15c6-7c92-4464-96c4-cbfbbec97c70" />
