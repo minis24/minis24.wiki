@@ -159,30 +159,33 @@ microserver-runtime/
 
 
 
-
-
-
-
-
 &nbsp;
 &nbsp;
 
 
-### 개발환경
-- *JDK 17* <a href="https://adoptium.net/temurin/releases/?os=any&package=jdk&version=11" > ( 다운로드 :: temurin adoptium )</a>
-- *Oracle 12c*
-- *Spring boot 3.3.6*
-- *myBatis 2.3.0*
-- *JPA*
-- *springdoc-openapi-ui 1.7.0*  
+---
 
-#### Restful API 예시
+### ⚙️ 개발 환경
+
+| 항목                    | 버전 / 설명                                  |
+|------------------------|-----------------------------------------------|
+| ☕ JDK                 | 17 (Temurin - [Adoptium 다운로드](https://adoptium.net/)) |
+| 🐬 Database           | Oracle 12c                                     |
+| 🌱 Spring Boot        | 3.3.6                                          |
+| 🧩 ORM / Mapper        | MyBatis 2.3.0, JPA                             |
+| 📘 OpenAPI 문서        | springdoc-openapi-ui 1.7.0                     |
+| 🌐 API 통신 방식       | RESTful API                                    |
+| 🎨 View Template       | Thymeleaf + Bootstrap                          |
+
+---
+
+### 📸 예시 화면
+
+#### ✅ Restful API 예시  
 <img width="500" alt="Screenshot 2025-02-05 at 9 43 54 PM" src="https://github.com/user-attachments/assets/8ded15c6-7c92-4464-96c4-cbfbbec97c70" />
 
-
-#### Thymeleaf 예시 (부트스트랩)
+#### ✅ Thymeleaf 화면 예시 (Bootstrap 기반)  
 <img width="800" alt="Screenshot 2025-02-05 at 10 04 02 PM" src="https://github.com/user-attachments/assets/5779b446-52a2-4087-be66-29bc06317f72" />
-
 
 
 
