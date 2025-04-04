@@ -27,6 +27,8 @@ MicroServer는 스프링부트 maven 멀티모듈 프로젝트 입니다.
 &nbsp;
 
 #### microserver-module프로젝트   
+프로젝트에서 공통으로 제공되어야 하는 기능이나 공통으로 설정이 필요한 기능을 제공하는 모듈생성 프로젝트이다.   
+jar 로 배포하여 runtime 프로젝트에 라이브러리로 포함한다.
 > 1. ***module-common.jar***   
 >  - 스프링시큐리티 인증(ID/PW, JWT, oAuth2) 기능 
 >  - 공통코드 전체목록 캐싱 기능   
@@ -45,17 +47,12 @@ MicroServer는 스프링부트 maven 멀티모듈 프로젝트 입니다.
 >  - AOP 인터셉터로 preProcess & postProcess 처리
 >  - ExceptionHandler 처리  
 >  - BizUtils    
-
-&nbsp;    
-
-
+>
+>
 > 2. ***module-relayclient.jar***   
 > - 전문 Message 송신(클라이언트) 기능   
-
-
-&nbsp;  
-
-
+>
+>
 > 3. ***module-relay server.jar***   
 > - NonBlocking 소켓 스트림 중계서비스 생성 기능
 > - NonBlocking Object 스트림 중계서비스 생성 기능
