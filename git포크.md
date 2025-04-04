@@ -1,3 +1,76 @@
+
+# 🛠️ GitHub 포크(Fork) 및 개발 가이드
+
+## 📌 Git 용어 정리
+
+| 용어       | 설명 |
+|------------|------|
+| **Fork**   | 다른 사용자의 저장소를 내 GitHub 계정으로 복사해 오는 작업입니다. 복사된 저장소는 독립적으로 개발 가능합니다. |
+| **Clone**  | GitHub에 있는 원격 저장소를 내 로컬 컴퓨터로 복제하는 작업입니다. |
+| **Commit** | 변경 사항을 저장소에 저장하는 작업입니다. 주석을 남겨 변경 이유를 설명합니다. |
+| **Push**   | 로컬에서 변경한 내용을 원격 저장소(GitHub)에 반영하는 작업입니다. |
+| **Pull Request (PR)** | 변경 내용을 원본 저장소에 반영해달라고 요청하는 작업입니다. 협업 시 리뷰를 통해 병합됩니다. |
+
+---
+
+## 🔁 Fork를 이용한 개발 흐름
+
+1. **GitHub 팀 저장소 접속**  
+   - 예시: [https://github.com/minis24/minis24](https://github.com/minis24/minis24)
+
+2. **우측 상단의 Fork 버튼 클릭**
+
+   ![Fork 버튼 예시](https://github.com/minis24/minis24/assets/109492899/6e2e93e4-b958-4d45-84a0-4d935a5290e4)
+
+3. **자신의 계정으로 복사된 저장소 확인**
+   - 예: `https://github.com/your-username/minis24`
+
+4. **저장소를 로컬로 Clone**
+   ```bash
+   git clone https://github.com/your-username/minis24.git
+   ```
+
+5. **개발 진행 및 커밋, 푸시**
+   ```bash
+   git add .
+   git commit -m "새로운 기능 추가"
+   git push origin main
+   ```
+
+6. **원본 저장소에 Pull Request 생성**
+   - "New Pull Request" 클릭 후, 변경 내용을 작성하여 PR 제출
+
+---
+
+## 💡 참고 이미지
+
+**PR 생성 위치**
+![PR 예시](https://github.com/minis24/minis24/assets/109492899/18578df7-b7b5-4d3d-918a-f9f260bf7776)
+
+---
+
+## ✅ 권장 브랜치 전략
+
+- `main`: 안정된 배포 브랜치
+- `dev`: 개발 브랜치
+- `feature/*`: 기능 단위 브랜치 (예: `feature/login-api`)
+
+---
+
+## 🙋‍♀️ 협업 시 주의사항
+
+- 항상 최신 코드를 받아오기 위해 Pull을 자주 수행하세요.
+- PR 전에는 반드시 커밋 내용을 정리하고 리뷰를 요청하세요.
+- 커밋 메시지는 명확하게 작성하세요. (예: `fix: 로그인 오류 수정`)
+
+---
+
+
+
+
+
+
+
 본인소유 GitHub 계정이 필요합니다,
 계정이 없는 경우 계정을 먼저 생성 한 후 다시 시도하세요.   
 
