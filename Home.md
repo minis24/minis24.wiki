@@ -52,6 +52,98 @@
  
 
 
+## 🏗️ 아키텍처 상세 설명
+
+**MicroServer**는 Spring Boot 기반의 **MSA(Microservice Architecture)** 프레임워크입니다.  
+백엔드에서는 효율적인 REST API 생성을 지원하고, 프론트엔드는 **Thymeleaf 템플릿**으로 레이아웃 기반의 화면 개발이 가능합니다.
+
+- 도메인 모듈과 공통 모듈을 분리하여 핵심 기능을 은닉하고
+- 라이브러리 형태로 제공함으로써
+- 개발자가 **업무 로직에만 집중**할 수 있도록 설계되었습니다.
+
+---
+
+### 📁 프로젝트 구성
+
+**MicroServer**는 Maven 기반의 멀티모듈 구조로 구성되며, 다음과 같은 모듈을 포함합니다:
+
+microserver-module/
+├─ module-common.jar
+├─ module-relayclient.jar
+├─ module-relayserver.jar
+
+microserver-admin/
+├─ m-admin.jar
+
+microserver-runtime/
+├─ m-runtime.jar
+
+
+---
+
+### 📦 모듈별 설명
+
+#### ✅ microserver-module 프로젝트
+
+공통 기능 및 설정을 라이브러리(JAR)로 제공
+
+##### module-common.jar
+
+- Spring Security 기반 인증 (ID/PW, JWT, OAuth2)
+- 공통 코드 / 업무 메뉴 / 전문 레이아웃 캐싱
+- 전문 Message Builder & Parser
+- ID Generator
+- Thymeleaf 템플릿 관리
+- Logback 로깅, Multi DataSource 관리
+- 민감정보 암복호화 처리
+- SpringDoc Swagger 연동
+- 응답 메시지 포맷 정의
+- RequestBody / MDC Logging 필터
+- AOP 기반 Pre/Post 인터셉터
+- 전역 ExceptionHandler
+- BizUtils 유틸
+
+##### module-relayclient.jar
+
+- 전문(Message) 송신 클라이언트 기능
+
+##### module-relayserver.jar
+
+- Non-blocking 소켓/객체 스트림 중계 기능
+
+---
+
+#### 🛠 microserver-admin 프로젝트
+
+##### m-admin.jar
+
+- 공통 코드 관리
+- 메뉴 관리
+- 관리자 계정 관리
+- 전문 메시지 관리
+- 중계 서비스 관리
+- 게시판 관리
+
+---
+
+#### 🚀 microserver-runtime 프로젝트
+
+##### m-runtime.jar
+
+- 실제 **비즈니스 업무 기능** 구현 영역
+
+---
+
+## ✅ 기대 효과
+
+- 공통/인프라 코드의 재사용으로 **생산성 향상**
+- 표준화된 환경 제공으로 **학습 및 유지보수 용이**
+- 개발자가 **핵심 업무 기능 개발에 집중** 가능
+
+
+
+
+
 
 &nbsp;   
 &nbsp;
