@@ -1,4 +1,4 @@
-# JRE 설치 및 Eclipse 설정 가이드
+# 🔧 JVM 설치 및 환경 설정 가이드
 
 이 문서는 **MicroServer 프로젝트**에서 사용할 JDK 설치 및 Eclipse에서의 JRE 설정 방법을 안내합니다.  
 해당 프로젝트는 Spring Boot 2.7.x 버전을 기반으로 하므로 **JDK 11**을 사용합니다.  
