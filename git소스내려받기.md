@@ -1,5 +1,5 @@
 
-# 🖥️ 로컬 개발 환경 구성 가이드
+# MicroServer 소스코드 수신 절차
 
 MicroServer 프로젝트를 개발하려면, GitHub에서 Fork한 리포지토리를 **로컬 저장소(Local Repository)** 로 복제(clone)해야 합니다.  
 이 문서는 Windows와 macOS 환경에서 로컬 저장소를 구성하는 방법을 안내합니다.
