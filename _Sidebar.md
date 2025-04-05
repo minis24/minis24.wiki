@@ -12,7 +12,7 @@
             <li> <a href="./STS설치하기" >🛠️ (4) STS 설치 및 설정 가이드 </a> </li>    
             <li> <a href="./프로젝트import" >☕️ (5) 프로젝트 import 하기 </a> </li>      
             <li> <a href="./maven설정" >☕️ (6) Maven 설정하기 </a> </li>       
-            <li> <a href="./롬복설정" >☕️ (7) 롬복 설정하기 </a> </li>       
+            <li> <a href="./롬복설정" >⚙️ (7) 롬복 설정하기 </a> </li>       
             <li>
                 <details open>
                     <summary>💾 프로젝트 기동 준비하기 </summary>
