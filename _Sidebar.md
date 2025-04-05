@@ -6,7 +6,7 @@
       <details open>
           <summary>💾 로컬개발환경 세팅 순서</summary>
           <ul>
-            <li> <a href="./git포크" >🛠️ (1) [Git] 팀 Repository 포크 및 소스 관리 가이드 </a> </li>
+            <li> <a href="./git포크" >🛠️ (1) Git 포크(Fork) 및 협업 절차 </a> </li>
             <li> <a href="./git소스내려받기" >📥 (2) MicroServer 소스코드 수신 절차 </a> </li>
             <li> <a href="./jvm설치하기" >☕️ (3) JDK(temurin Adoptium Ver 17)설치하기 </a> </li>
             <li> <a href="./STS설치하기" >☕️ (4) STS 설치하기 </a> </li>    
