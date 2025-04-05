@@ -1,5 +1,5 @@
 
-# 🛠️ [Git] 팀 Repository 포크 및 소스 관리 가이드
+# 🛠️ Git 포크(Fork) 및 협업 절차
 
 MicroServer 프로젝트를 로컬개발하기 위해서 소스를 내려받으려면 GitHub 계정과 기본적인 Git 사용법이 필요합니다.
 ---
