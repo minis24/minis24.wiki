@@ -10,7 +10,7 @@
             <li> <a href="./git소스내려받기" >📥 (2) MicroServer 소스코드 수신 절차 </a> </li>
             <li> <a href="./jvm설치하기" >🔧 (3) JVM 설치 및 환경 설정 가이드 </a> </li>
             <li> <a href="./STS설치하기" >🛠️ (4) STS 설치 및 설정 가이드 </a> </li>    
-            <li> <a href="./프로젝트import" >☕️ (5) 프로젝트 import 하기 </a> </li>      
+            <li> <a href="./프로젝트import" >⏰ (5) 프로젝트 import 하기 </a> </li>      
             <li> <a href="./maven설정" >☕️ (6) Maven 설정 가이드 </a> </li>       
             <li> <a href="./롬복설정" >⚙️ (7) Lombok 설정 가이드  </a> </li>       
             <li>
@@ -49,7 +49,7 @@
 <details>
   <summary>🎞️ 요약.</summary>
     <ul>
-      <li><a href="" >⏰ 요약1 </a></li>
+      <li><a href="./전문송신" > 📦 MicroServer 전문 송수신 프로세스</a></li>
       <li><a href="" >🏨 요약2 </a></li>
     </ul>
 </details>
