@@ -46,7 +46,7 @@
 </ul>
 
 <h1>📱코딩가이드</h1>
-<details>
+<details open>
   <summary>🎞️ 요약.</summary>
     <ul>
       <li><a href="./전문송신" > 📦 MicroServer 전문 송수신 프로세스</a></li>
