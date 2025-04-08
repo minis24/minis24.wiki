@@ -13,7 +13,7 @@
             <li> <a href="./프로젝트import" >⏰ (5) 프로젝트 import 하기 </a> </li>      
             <li> <a href="./maven설정" >☕️ (6) Maven 설정 가이드 </a> </li>       
             <li> <a href="./롬복설정" >⚙️ (7) Lombok 설정 가이드  </a> </li> 
-            <li> <a href="./vscode설정" >⚙️ 참고) vscode에서 설정 가이드  </a> </li>       
+            <li> <a href="./vscode설정" >⚙️ VSCode에서 Java 프로젝트 실행 설정 가이드  </a> </li>       
             <li>
                 <details open>
                     <summary>💾 프로젝트 기동 준비하기 </summary>
