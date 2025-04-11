@@ -255,3 +255,52 @@
 ```
 - **설명**: 사용할 Lombok 버전 명시적 설정
 - **중요성**: JDK 버전과 호환되는 Lombok 버전 사용 보장
+
+
+## 6. Maven 컴파일러 플러그인 설정 (pom.xml)
+
+Maven 프로젝트에서 Lombok을 올바르게 활성화하려면 `pom.xml`에 컴파일러 플러그인 설정이 필요합니다:
+
+```xml
+<plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-compiler-plugin</artifactId>
+    <version>3.11.0</version>
+    <configuration>
+        <source>17</source>
+        <target>17</target>
+        <annotationProcessorPaths>
+            <path>
+                <groupId>org.projectlombok</groupId>
+                <artifactId>lombok</artifactId>
+                <version>1.18.30</version>
+            </path>
+        </annotationProcessorPaths>
+    </configuration>
+</plugin>
+```
+
+> **💡 중요**: 이 설정은 Maven 빌드 시 Lombok 어노테이션 처리를 활성화하는 핵심 설정입니다. IDE 설정과 별개로 빌드 시스템에서도 Lombok이 작동하도록 합니다.
+
+## 7. 트러블슈팅
+
+### 7.1 Lombok 관련 문제
+
+- **"cannot find symbol" 에러**: 
+  - Lombok 설정 확인 (`java.jdt.ls.lombokSupport.enabled`, `java.jdt.ls.lombokSupport.agent`)
+  - Maven 컴파일러 플러그인의 어노테이션 프로세서 설정 확인
+  - Lombok 확장 프로그램 설치 확인
+
+- **Hot reload 문제**: 
+  - 프로젝트 정리: `mvn clean`
+  - Java Language Server 재시작: Command Palette → "Java: Clean Language Server Workspace"
+
+### 7.2 Maven 관련 문제
+
+- **의존성 해결 실패**: 
+  - Maven 캐시 정리: `mvn dependency:purge-local-repository`
+  - 강제 업데이트: `mvn -U clean install`
+
+- **빌드 실패**: 
+  - 오류 로그 확인: "Output" 패널 → "Maven"
+  - Maven 설정 확인: `settings.xml` 검토
