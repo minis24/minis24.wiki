@@ -22,6 +22,7 @@
                         <li> <a href="./vscode설정" >⚙️ VSCode에서 Java 프로젝트 실행 설정 가이드  </a> </li>     
                         <li> <a href="./vscode메이븐가이드" >⚙️ VSCode에서 Maven 설정 가이드  </a> </li>
                         <li> <a href="./vscode단축키" >⚙️ VSCode 커스텀 키 바인딩 설정 가이드  </a> </li>
+                        <li> <a href="./vscodePreviewMode" >⚙️ VSCode Preview Mode 설정 해제 및 설명  </a> </li>
                     </ul>
                  </details>
             </li>
