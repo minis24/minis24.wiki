@@ -66,6 +66,7 @@
       <li><a href="./Controller개발가이드" >🏨 백엔드 API Controller 개발 가이드 </a></li>
       <li><a href="./스프링시큐리티설정" >🏨 스프링 시큐리티 설정 가이드 </a></li>
       <li><a href="./데이터소스설정" >🏨 DataSource 및 myBatis 설정 가이드 </a></li>
+      <li><a href="./예외처리방법" >🏨 스프링부트 예외처리(Exception Handling) 가이드 </a></li>
     </ul>
 </details>
 <ul>
