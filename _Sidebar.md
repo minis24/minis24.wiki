@@ -60,7 +60,7 @@
 
 <h1>📱코딩가이드</h1>
 <details open>
-  <summary>🎞️ 요약.</summary>
+  <summary>🎞️ 개발자용 개발가이드.</summary>
     <ul>
       <li><a href="./전문송신" > 📦 MicroServer 전문 송수신 프로세스</a></li>
       <li><a href="./Controller개발가이드" >🏨 백엔드 API Controller 개발 가이드 </a></li>
