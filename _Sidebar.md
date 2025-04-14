@@ -47,7 +47,7 @@
       <summary>서브메뉴</summary>
       <ul>
         <li> <a href="./이클립스-JRE-설정" >☕️ 이클립스 JRE 설정 </a> </li>
-        <li> <a href="./이클립스-롬복-설정" >🎞️ 롬복 설정 </a> </li>
+  
         <li> <a href="./Maven-UserSettings-설정" >⏰ Maven 설정 </a> </li>
         <li> <a href="./이클립스-git-설정" >🎁 이클립스 git 설정 </a> </li>
         <li> <a href="./git-브랜치전략" >🔄 git브랜치전략 </a> </li>
