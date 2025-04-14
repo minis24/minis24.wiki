@@ -84,6 +84,6 @@
     </ul>
 </details>
 <ul>
-  <li><a href="" >⏰ 가이드1 </a></li>
+  <li><a href="tsm개요" >⏰ TSM 개요 </a></li>
   <li><a href="" >🏨 가이드2 </a></li>
 </ul>
