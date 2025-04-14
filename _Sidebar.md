@@ -60,7 +60,7 @@
 
 <h1>📱마이크로서버 업무개발 가이드</h1>
 <details open>
-  <summary>🎞️ 개발가이드 </summary>
+  <summary>🎞️ 공통 개발가이드 </summary>
     <ul>
       <li><a href="./전문송신" > 📦 MicroServer 전문 송수신 프로세스</a></li>
       <li><a href="./Controller개발가이드" >🏨 백엔드 API Controller 개발 가이드 </a></li>
@@ -71,7 +71,14 @@
     </ul>
 </details>
 <ul>
-  <li><a href="" >⏰ 가이드1 </a></li>
+  <li>
+     <details open>
+       <summary>🎞️ 어드민 개발가이드 </summary>
+       <ul>
+          <li><a href="./전문필드순서변경" > 📦 전문의 필드순서 변경프로세스</a></li>
+       </ul>
+     </details>
+  </li>
   <li><a href="" >🏨 가이드2 </a></li>
 </ul>
 
