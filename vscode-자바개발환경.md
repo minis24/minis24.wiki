@@ -68,9 +68,8 @@
 ### 3.1 필수 항목 [롬복 & 메이븐]
 ```json
 {
-    "window.zoomLevel": 2,
-    "git.openRepositoryInParentFolders": "never",
-    "java.jdt.ls.lombokSupport.enabled": true,
+
+    "java.jdt.ls.lombokSupport.enabled": true
     "java.jdt.ls.lombokSupport.agent": true,
 
 
