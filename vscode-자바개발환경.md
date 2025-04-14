@@ -65,6 +65,24 @@
 }
 ```
 
+### 3.1 필수 항목 [롬복 & 메이븐]
+```json
+{
+    "window.zoomLevel": 2,
+    "git.openRepositoryInParentFolders": "never",
+    "java.jdt.ls.lombokSupport.enabled": true,
+    "java.jdt.ls.lombokSupport.agent": true,
+
+
+    "maven.settingsFile": "/Volumes/data/projects/001_microserver/local-resource/config/maven/settings_microserver.xml",
+    "java.configuration.maven.userSettings": "/Volumes/data/projects/001_microserver/local-resource/config/maven/settings_microserver.xml"
+
+
+}
+```
+
+
+
 ## 4. 주요 설정 항목 설명
 
 ### 4.1 JDK 관련 설정
