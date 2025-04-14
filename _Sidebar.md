@@ -70,17 +70,17 @@
       <li><a href="./타임리프가이드" >🏨 Thymeleafe 설정 및 개발 가이드 </a></li>
     </ul>
 </details>
-<ul>
-  <li>
-     <details open>
-       <summary>🎞️ 어드민 개발가이드 </summary>
-       <ul>
-          <li><a href="./전문필드순서변경" > 📦 전문의 필드순서 변경프로세스</a></li>
-       </ul>
-     </details>
-  </li>
-  <li><a href="" >🏨 가이드2 </a></li>
-</ul>
+
+<details open>
+  <summary>🎞️ 어드민 개발가이드 </summary>
+    <ul>
+      <li><a href="./전문필드순서변경" > 📦 전문의 필드순서 변경프로세스</a></li>
+
+    </ul>
+</details>
+
+
+
 
 <h1>📱데브옵스 구축 가이드</h1>
 <details>
