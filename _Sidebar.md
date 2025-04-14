@@ -41,17 +41,6 @@
       </details>
  </li>
 
-  <li>
-    <a href="./이클립스-글로벌-환경설정" >💾 이클립스 글로벌 환경설정 </a>
-    <details open>
-      <summary>서브메뉴</summary>
-      <ul> 
-        <li> <a href="./git-브랜치전략" >🔄 git브랜치전략 </a> </li>
-      </ul>
-    </details>
-  </li>
-
-
 </ul>
 
 <h1>📱마이크로서버 업무개발 가이드</h1>
