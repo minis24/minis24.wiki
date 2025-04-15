@@ -31,7 +31,6 @@
                     <summary>💾 프로젝트 기동 준비하기 </summary>
                     <ul>
                        <li> <a href="./VM변수설정" >☕️ (1) VM변수설정(실행기 정보) </a> </li>   
-                       <li> <a href="./JDK버전설정" >☕️ (3)JDK 설정하기</a> </li>  
                        <li> <a href="./어플리케이션기동" >☕️ (4)어플리케이션 기동하기</a> </li>              
                     </ul>
                 </details>
