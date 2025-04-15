@@ -31,7 +31,6 @@
                     <summary>💾 프로젝트 기동 준비하기 </summary>
                     <ul>
                        <li> <a href="./VM변수설정" >☕️ (1) VM변수설정(실행기 정보) </a> </li>   
-                       <li> <a href="./로그백설정" >☕️ (2)로그백 설정 </a> </li>   
                        <li> <a href="./JDK버전설정" >☕️ (3)JDK 설정하기</a> </li>  
                        <li> <a href="./어플리케이션기동" >☕️ (4)어플리케이션 기동하기</a> </li>              
                     </ul>
@@ -53,6 +52,7 @@
       <li><a href="./데이터소스설정" >🏨 DataSource 및 myBatis 설정 가이드 </a></li>
       <li><a href="./예외처리방법" >🏨 스프링부트 예외처리(Exception Handling) 가이드 </a></li>
       <li><a href="./타임리프가이드" >🏨 Thymeleafe 설정 및 개발 가이드 </a></li>
+      <li> <a href="./로그백설정" >☕️ Logback 설정 가이드 </a> </li>   
     </ul>
 </details>
 
