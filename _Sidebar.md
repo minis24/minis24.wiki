@@ -22,7 +22,7 @@
                         <li> <a href="./vscode설정" >⚙️ Java 프로젝트 실행 설정 가이드  </a> </li>     
                         <li> <a href="./vscode메이븐가이드" >⚙️ Maven 설정 가이드  </a> </li>
                         <li> <a href="./vscode단축키" >⚙️ 커스텀 키 바인딩 설정 가이드  </a> </li>
-                        <li> <a href="./vscodePreviewMode" >⚙️ VSCode Preview Mode   </a> </li>
+                        <li> <a href="./vscodePreviewMode" >⚙️ VSCode Preview Mode </a> </li>
                     </ul>
                  </details>
             </li>
@@ -89,4 +89,5 @@
   <li><a href="쿠버네티스Admission Webhook" >쿠버네티스 Admission Webhook </a></li>
   <li><a href="OIDC도입개요" >OIDC 도입 개요 </a></li>
   <li><a href="유저인증Federation" >Federation (페더레이션) 가이드 </a></li>
+  <li><a href="현재상황정리" > ASIS현황 분석 </a></li>
 </ul>
