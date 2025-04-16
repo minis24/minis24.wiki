@@ -95,3 +95,12 @@
   <li><a href="스프링클라우드게이트웨이" >스프링 클라우드 게이트웨이 </a></li>
   <li><a href="삼성전자AD계정" >삼성전자 AD 계정 안내 </a></li>
 </ul>
+
+
+<h1>제안서 작성 진행</h1>
+<details open>
+  <summary>🎞️ Backend API Gateway </summary>
+    <ul>
+      <li><a href="./1단계_개요" >1단계 장표별 내용구성 초안</a></li>
+    </ul>
+</details>
