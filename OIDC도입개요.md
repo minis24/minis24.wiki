@@ -4,7 +4,7 @@
 
 ## ✅ OIDC란?
 
-**OIDC(OpenID Connect)**는 OAuth 2.0을 기반으로 사용자 인증을 처리하는 표준 프로토콜입니다.  
+**OIDC(OpenID Connect)** 는 OAuth 2.0을 기반으로 사용자 인증을 처리하는 표준 프로토콜입니다.  
 하나의 인증 시스템(Identity Provider, IdP)을 통해 여러 애플리케이션에서 인증을 받을 수 있으며,  
 JWT 기반 토큰을 통해 **사용자 정보(ID 토큰)**를 안전하게 전달합니다.
 
