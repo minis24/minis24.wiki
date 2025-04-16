@@ -18,7 +18,7 @@
                  <details open>
                      <summary>(참고)vscode 설정 가이드 </summary> 
                      <ul>
-                        <li> <a href="./vscode 자바개발환경" >✅ Java 개발환경 설정 (Maven & Lombok)  </a> </li> 
+                        <li> <a href="./vscode 자바개발환경" >✅ Maven & Lombok 설정 가이드  </a> </li> 
                         <li> <a href="./vscode설정" >⚙️ Java 프로젝트 실행 설정 가이드  </a> </li>     
                         <li> <a href="./vscode메이븐가이드" >⚙️ Maven 설정 가이드  </a> </li>
                         <li> <a href="./vscode단축키" >⚙️ 커스텀 키 바인딩 설정 가이드  </a> </li>
