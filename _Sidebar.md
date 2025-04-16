@@ -93,6 +93,7 @@
   <summary>🎞️ Backend API Gateway </summary>
     <ul>
       <li><a href="./1단계_개요" >1단계 장표별 내용구성 초안</a></li>
+      <li><a href="./2단계_7_1" >2단계 7.1 Kubernetes Platform API 서비스 표준</a></li>
     </ul>
 </details>
 <details>
