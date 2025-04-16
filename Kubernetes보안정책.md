@@ -1,7 +1,7 @@
 
 # 🛡️ Kubernetes 보안 정책: PSS & PSA 가이드
 
-Kubernetes 1.25부터 `PodSecurityPolicy(PSP)`가 deprecated 되었고, 이후 버전에서는 완전히 제거되었습니다. 이에 따라 **Pod Security Standards(PSS)**와 **Pod Security Admission(PSA)**이 새로운 보안 기준으로 도입되었습니다.
+Kubernetes 1.25부터 `PodSecurityPolicy(PSP)`가 deprecated 되었고, 이후 버전에서는 완전히 제거되었습니다. 이에 따라 **Pod Security Standards(PSS)**와 **Pod Security Admission(PSA)** 이 새로운 보안 기준으로 도입되었습니다.
 
 ---
 
