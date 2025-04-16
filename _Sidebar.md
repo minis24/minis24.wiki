@@ -91,4 +91,5 @@
   <li><a href="OIDC도입개요" >OIDC 도입 개요 </a></li>
   <li><a href="유저인증Federation" >Federation (페더레이션) 가이드 </a></li>
   <li><a href="Kubernetes정책관리도구" >Kubernetes 정책 관리 도구 </a></li>
+  <li><a href="Kubernetes보안정책" >Kubernetes보안정책(PSS&PSA) </a></li>
 </ul>
