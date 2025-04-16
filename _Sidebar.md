@@ -93,4 +93,5 @@
   <li><a href="Kubernetes정책관리도구" >Kubernetes 정책 관리 도구 </a></li>
   <li><a href="Kubernetes보안정책" >Kubernetes보안정책(PSS&PSA) </a></li>
   <li><a href="스프링클라우드게이트웨이" >스프링 클라우드 게이트웨이 </a></li>
+  <li><a href="삼성전자AD계정" >삼성전자 AD 계정 안내 </a></li>
 </ul>
