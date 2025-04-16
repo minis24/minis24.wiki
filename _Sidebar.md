@@ -95,6 +95,13 @@
       <li><a href="./1단계_개요" >1단계 장표별 내용구성 초안</a></li>
       <li><a href="./2단계_7_1" >7.1 Kubernetes Platform API 서비스 표준</a></li>
       <li><a href="./2단계_7_2" >7.2 Istio Gateway 구성</a></li>
+      <li><a href="./2단계_7_3" >7.3 </a></li>
+      <li><a href="./2단계_7_4" >7.4 </a></li>
+      <li><a href="./2단계_7_5" >7.5 </a></li>
+      <li><a href="./2단계_7_6" >7.6 </a></li>
+      <li><a href="./2단계_7_7" >7.7 </a></li>
+      <li><a href="./2단계_7_8" >7.8 </a></li>
+      <li><a href="./2단계_7_9" >7.9 </a></li>
     </ul>
 </details>
 <details>
