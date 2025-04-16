@@ -85,15 +85,6 @@
     </ul>
 </details>
 <ul>
-  <li><a href="tsm개요" >⏰ TSM 개요 </a></li>
-  <li><a href="현재상황정리" > ASIS현황 분석 </a></li>
-  <li><a href="쿠버네티스Admission Webhook" >쿠버네티스 Admission Webhook </a></li>
-  <li><a href="OIDC도입개요" >OIDC 도입 개요 </a></li>
-  <li><a href="유저인증Federation" >Federation (페더레이션) 가이드 </a></li>
-  <li><a href="Kubernetes정책관리도구" >Kubernetes 정책 관리 도구 </a></li>
-  <li><a href="Kubernetes보안정책" >Kubernetes보안정책(PSS&PSA) </a></li>
-  <li><a href="스프링클라우드게이트웨이" >스프링 클라우드 게이트웨이 </a></li>
-  <li><a href="삼성전자AD계정" >삼성전자 AD 계정 안내 </a></li>
 </ul>
 
 
@@ -104,3 +95,21 @@
       <li><a href="./1단계_개요" >1단계 장표별 내용구성 초안</a></li>
     </ul>
 </details>
+<details>
+  <summary>🎞️ 용어정리</summary>
+    <ul>
+      <li><a href="" >⏰ 요약1 </a></li>
+      <li><a href="" >🏨 요약2 </a></li>
+    </ul>
+</details>
+<ul>
+  <li><a href="tsm개요" >⏰ TSM 개요 </a></li>
+  <li><a href="현재상황정리" > ASIS현황 분석 </a></li>
+  <li><a href="쿠버네티스Admission Webhook" >쿠버네티스 Admission Webhook </a></li>
+  <li><a href="OIDC도입개요" >OIDC 도입 개요 </a></li>
+  <li><a href="유저인증Federation" >Federation (페더레이션) 가이드 </a></li>
+  <li><a href="Kubernetes정책관리도구" >Kubernetes 정책 관리 도구 </a></li>
+  <li><a href="Kubernetes보안정책" >Kubernetes보안정책(PSS&PSA) </a></li>
+  <li><a href="스프링클라우드게이트웨이" >스프링 클라우드 게이트웨이 </a></li>
+  <li><a href="삼성전자AD계정" >삼성전자 AD 계정 안내 </a></li>
+</ul>
