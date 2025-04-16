@@ -120,5 +120,5 @@
   <li><a href="Kubernetes보안정책" >Kubernetes보안정책(PSS&PSA) </a></li>
   <li><a href="스프링클라우드게이트웨이" >스프링 클라우드 게이트웨이 </a></li>
   <li><a href="삼성전자AD계정" >삼성전자 AD 계정 안내 </a></li>
-  <li><a href="DKS_컴포넌트설명>참고자료-DKS컴포넌트 분석 </a></li>
+  <li><a href="DKS_컴포넌트설명">참고자료-DKS컴포넌트 분석 </a></li>
 </ul>
