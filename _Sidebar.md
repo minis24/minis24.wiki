@@ -49,6 +49,7 @@
       <li><a href="./Controller개발가이드" >🏨 백엔드 API Controller 개발 가이드 </a></li>
       <li><a href="./스프링시큐리티설정" >🏨 스프링 시큐리티 설정 가이드 </a></li>
       <li><a href="./스프링필터가이드" >🏨 스프링부트 필터 사용 가이드 </a></li>
+      <li><a href="./스프링부트jasypt" >🏨 스프링부트 설정암호화(Jasypt)가이드 </a></li>
       <li><a href="./데이터소스설정" >🏨 DataSource 및 myBatis 설정 가이드 </a></li>
       <li><a href="./예외처리방법" >🏨 스프링부트 예외처리(Exception Handling) 가이드 </a></li>
       <li><a href="./타임리프가이드" >🏨 Thymeleafe 설정 및 개발 가이드 </a></li>
