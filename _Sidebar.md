@@ -122,4 +122,5 @@
   <li><a href="삼성전자AD계정" >삼성전자 AD 계정 안내 </a></li>
   <li><a href="DKS_컴포넌트설명">참고자료-DKS컴포넌트 분석 </a></li>
   <li><a href="kubectl과etcd">참고자료-kubectl과 etcd </a></li>
+  <li><a href="gitops">참고자료-GitOps </a></li>
 </ul>
