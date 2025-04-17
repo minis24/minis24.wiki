@@ -106,6 +106,7 @@
       <li><a href="./2단계_7_4" >7.4 API 서비스 구성 및 개발(PPT)</a></li>
       <li><a href="./2단계_7_4_1장으로" >7.4 API 서비스 구성 및 개발(PPT1장)</a></li>
       <li><a href="./2단계_7_5" >7.5 OpenAPI 표준화 및 개발(PPT) </a></li>
+      <li><a href="./2단계_7_5_1장으로" >7.5 OpenAPI 표준화 및 개발(PPT1장) </a></li>
       <li><a href="./2단계_7_6" >7.6 API 부하 분산 관리 및 모니터링(PPT) </a></li>
       <li><a href="./2단계_7_7" >7.7 Service Mesh 기반 API 트래픽 관리 개발(PPT)</a></li>
     </ul>
