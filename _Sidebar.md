@@ -92,7 +92,7 @@
 <details open>
   <summary>🎞️ 2.OIDC 인증체계 </summary>
     <ul>
-      <li><a href="./1단계_개요" >1단계 장표별 내용구성 초안</a></li>
+      <li><a href="./OIDC인증체계_초안" >1단계 장표별 내용구성 초안</a></li>
     </ul>
 </details>
 <details open>
