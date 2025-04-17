@@ -123,4 +123,5 @@
   <li><a href="DKS_컴포넌트설명">참고자료-DKS컴포넌트 분석 </a></li>
   <li><a href="kubectl과etcd">참고자료-kubectl과 etcd </a></li>
   <li><a href="gitops">참고자료-GitOps </a></li>
+  <li><a href="쿠버네티스APIServer">참고자료-k8s API Server </a></li>
 </ul>
