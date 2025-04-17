@@ -90,6 +90,12 @@
 
 <h1>제안서 작성 진행</h1>
 <details open>
+  <summary>🎞️ 2.OIDC 인증체계 </summary>
+    <ul>
+      <li><a href="./1단계_개요" >1단계 장표별 내용구성 초안</a></li>
+    </ul>
+</details>
+<details open>
   <summary>🎞️ Backend API Gateway </summary>
     <ul>
       <li><a href="./1단계_개요" >1단계 장표별 내용구성 초안</a></li>
