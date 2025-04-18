@@ -90,7 +90,7 @@
 
 <h1>제안서 작성 진행</h1>
 <details open>
-  <summary>🎞️(2025.05)삼성전자 DS 클라우드 </summary>
+  <summary>🎞️(2025.05)백엔드 클라우드 API  </summary>
     <ul>
       <li>
          <details>
