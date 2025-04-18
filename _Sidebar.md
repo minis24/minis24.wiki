@@ -90,6 +90,14 @@
 
 <h1>제안서 작성 진행</h1>
 <details open>
+  <summary>🎞️(2025.05)삼성전자 DS 클라우드 </summary>
+    <ul>
+      <li><a href="./OIDC인증체계_초안" >1단계 장표별 내용구성 초안</a></li>
+    </ul>
+</details>
+
+
+<details open>
   <summary>🎞️ 2.OIDC 인증체계 </summary>
     <ul>
       <li><a href="./OIDC인증체계_초안" >1단계 장표별 내용구성 초안</a></li>
