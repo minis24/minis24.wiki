@@ -6,17 +6,19 @@
 
 ## 1. PSS (Pod Security Standards)
 
-Kubernetes의 공식적인 Pod 보안 기준으로, Pod가 클러스터에서 어떤 보안 조건을 만족해야 하는지 정의한 표준입니다.
+Kubernetes의 공식적인 Pod 보안 기준으로, Pod가 클러스터에서 어떤 보안 조건을 만족해야 하는지 정의한 표준입니다. 이 기준은 직접 적용되지 않으며, PSA(Pod Security Admission) 또는 Kyverno, OPA와 같은 정책 엔진을 통해 구현됩니다.
+
+### 적용 대상 및 적용 방식
+- **적용 대상**: Kubernetes에서 생성되는 모든 **Pod** 객체
+- **적용 방식**: PSA 또는 외부 정책 엔진을 통해 적용되며, Pod의 spec 필드에 설정된 컨테이너, 볼륨, 보안 설정 등을 검사
 
 ### 보안 수준 (Profile)
 
-| 레벨       | 설명                                                     |
-|------------|----------------------------------------------------------|
-| privileged | 거의 모든 보안 제한이 해제된 상태 (테스트 환경 권장)      |
-| baseline   | 기본적인 보안 설정이 적용된 상태 (개발 환경 적합)         |
-| restricted | 가장 강력한 보안 설정이 적용된 상태 (운영 환경 권장)      |
-
-PSS 자체는 실행 기능이 없으며, PSA 또는 외부 정책 엔진(OPA, Kyverno 등)을 통해 구현됩니다.
+| 레벨       | 설명                                                                                  |
+|------------|-----------------------------------------------------------------------------------------|
+| privileged | 거의 모든 보안 제한이 해제된 상태 (테스트 환경 권장). 예: hostPath, hostNetwork 사용 허용 등 |
+| baseline   | 기본적인 보안 설정이 적용된 상태 (개발 환경 적합). 예: privileged 컨테이너는 금지됨         |
+| restricted | 가장 강력한 보안 설정이 적용된 상태 (운영 환경 권장). 예: 모든 컨테이너에 seccomp, runAsNonRoot 요구 |
 
 ---
 
@@ -24,9 +26,13 @@ PSS 자체는 실행 기능이 없으며, PSA 또는 외부 정책 엔진(OPA, K
 
 PSS를 네임스페이스 수준에서 적용하는 Kubernetes 내장 기능입니다. Kubernetes v1.25부터 기본 활성화되어 PodSecurityPolicy(PSP)를 대체합니다.
 
+### 적용 대상 및 적용 방식
+- **적용 대상**: Pod 및 Pod을 생성하는 모든 리소스 (e.g. Deployment, StatefulSet 등)
+- **적용 위치**: Kubernetes API Server의 **Admission Controller** 단계에서 평가됨
+- **적용 단위**: 네임스페이스 (Namespace 단위로 보안 수준 라벨 설정)
+
 ### PSA 작동 방식
-- Kubernetes API Server의 **Admission Controller**로 동작
-- Pod 또는 Pod을 생성하는 리소스(Deployment 등)에 대해 정책을 평가함
+- 사용자가 리소스를 생성하거나 수정할 때, 해당 네임스페이스에 적용된 PSS 정책을 기준으로 Admission Controller가 허용 여부를 판단
 
 ### 라벨 기반 정책 적용
 
@@ -171,3 +177,4 @@ spec:
 
 > 작성자: 장관(Minister)  
 > 문서 생성일: 2025-04-18
+
