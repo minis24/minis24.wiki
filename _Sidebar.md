@@ -103,6 +103,7 @@
       <li><a href="./2단계_7_2" >7.2 Istio Gateway 구성</a></li>
       <li><a href="./2단계_7_2_PPT요약" >7.2 Istio Gateway 구성(PPT)</a></li>
       <li><a href="./2단계_7_3" >7.3 API 서비스 Gateway 구성(PPT)</a></li>
+      <li><a href="./2단계_7_3_1장으로" >7.3 API 서비스 Gateway 구성(PPT1장)</a></li>
       <li><a href="./2단계_7_4" >7.4 API 서비스 구성 및 개발(PPT)</a></li>
       <li><a href="./2단계_7_4_1장으로" >7.4 API 서비스 구성 및 개발(PPT1장)</a></li>
       <li><a href="./2단계_7_5" >7.5 OpenAPI 표준화 및 개발(PPT) </a></li>
