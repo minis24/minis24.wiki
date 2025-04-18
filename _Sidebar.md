@@ -93,7 +93,7 @@
   <summary>🎞️(2025.05)삼성전자 DS 클라우드 </summary>
     <ul>
       <li>
-         <details open>
+         <details>
             <summary>🎞️ 2.OIDC 인증체계 </summary>
             <ul>
                <li><a href="./OIDC인증체계_초안" >1단계 장표별 내용구성 초안</a></li>
@@ -101,7 +101,7 @@
          </details>
       </li>
       <li>
-         <details open>
+         <details>
            <summary>🎞️ 7.Backend API Gateway </summary>
              <ul>
                 <li><a href="./1단계_개요" >1단계 장표별 내용구성 초안</a></li>
@@ -125,7 +125,7 @@
 
 
 
-<details>
+<details open>
   <summary>🎞️ 용어정리</summary>
     <ul>
       <li><a href="tsm개요" >⏰ TSM 개요 </a></li>
