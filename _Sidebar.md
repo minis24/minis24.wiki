@@ -57,6 +57,7 @@
       <li><details open>
             <summary>🎞️ Spring Cloud Gateway 구성 </summary>
             <ul>
+               <li><a href="./스프링클라우드게이트웨이_유레카서버" > Eureka 서버 설치 가이드 </a></li>
                <li><a href="./스프링클라우드게이트웨이_라우팅정책" > 라우팅 정책 구성 가이드 </a></li>
                <li><a href="./스프링클라우드게이트웨이_설정" > Spring Cloud Gateway 설정 가이드 </a></li>
                <li><a href="./스프링클라우드게이트웨이_라우팅상세" > 라우팅 상세설정 가이드 </a></li>
