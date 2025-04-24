@@ -58,6 +58,7 @@
             <summary>🎞️ Spring Cloud Gateway 구성 </summary>
             <ul>
                <li><a href="./스프링클라우드게이트웨이_라우팅정책" > 라우팅 정책 구성 가이드 </a></li>
+               <li><a href="./스프링클라우드게이트웨이_리액티브기반설정" > Reactive 기반 설정 가이드 </a></li>
             </ul>
       </li> 
     </ul>
