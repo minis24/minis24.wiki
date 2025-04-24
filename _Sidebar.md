@@ -48,13 +48,18 @@
     <ul>
       <li><a href="./스프링시큐리티설정" >스프링 시큐리티 설정 가이드 </a></li>
       <li><a href="./스프링필터가이드" >스프링부트 필터 사용 가이드 </a></li>
-      <li><a href="./스프링클라우드게이트웨이_라우팅정책" >Spring Cloud Gateway - 라우팅 정책 구성 가이드 </a></li>
       <li><a href="./스프링부트jasypt" >스프링부트 설정암호화(Jasypt)가이드 </a></li>
       <li><a href="./데이터소스설정" >DataSource 및 myBatis 설정 가이드 </a></li>
       <li><a href="./예외처리방법" >예외처리(Exception Handling)가이드 </a></li>
       <li><a href="./swagger가이드" >Swagger 설정 및 사용 가이드 </a></li>
       <li><a href="./타임리프가이드" >Thymeleafe 설정 및 개발 가이드 </a></li>
-      <li> <a href="./로그백설정" >Logback 설정 가이드 </a> </li>   
+      <li> <a href="./로그백설정" >Logback 설정 가이드 </a> </li>  
+      <li><details open>
+            <summary>🎞️ Spring Cloud Gateway 구성 </summary>
+            <ul>
+               <li><a href="./스프링클라우드게이트웨이_라우팅정책" >Spring Cloud Gateway - 라우팅 정책 구성 가이드 </a></li>
+            </ul>
+      </li> 
     </ul>
 </details>
 
