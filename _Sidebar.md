@@ -62,6 +62,7 @@
                <li><a href="./스프링클라우드게이트웨이_@EnableEureka" > @EnableEurekaServer 동작 가이드 </a></li>
                <li><a href="./스프링클라우드게이트웨이_라우팅정책" > Spring Cloud Gateway 구성 가이드 </a></li>
                <li><a href="./스프링클라우드게이트웨이_설정" > Spring Cloud Gateway 설정 가이드 </a></li>
+                <li><a href="./스프링클라우드게이트웨이_https등록" > Eureka 클라이언트 HTTPS 로 등록</a></li>
                <li><a href="./스프링클라우드게이트웨이_등록실패시처리" > Eureka 클라이언트 등록 실패 문제 해결 </a></li>
                <li><a href="./스프링클라우드게이트웨이_인증설정" > Eureka 클라이언트 인증 추가 가이드 </a></li>
                <li><a href="./스프링클라우드게이트웨이_IpKeyResolver" >Gateway - IpKeyResolver 설정 가이드 </a></li>
