@@ -24,6 +24,11 @@ Spring Boot 3.4.1 버전과 최신 Spring Cloud BOM을 기반으로, 마이크�
    - Rate Limiting(속도 제한)
    - IP Key Resolver 적용
 
+- **Eureka Server**는 반드시 **`spring.servlet.type=SERVLET`** 방식으로 설정합니다.
+- **Gateway Server**는 반드시 **`spring.main.web-application-type=REACTIVE`** 방식으로 설정합니다.
+- 이 설정은 **서비스 등록 및 라우팅 정상 동작**을 위해 필수입니다.
+
+
 ## 1.4 주요 설정 요약
 - **Maven BOM 설정**
   ```xml
