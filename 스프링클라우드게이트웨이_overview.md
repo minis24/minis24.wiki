@@ -78,6 +78,28 @@ Spring Boot 3.4.1 버전과 최신 Spring Cloud BOM을 기반으로, 마이크�
               - Path=/example/**
   ```
 
+
+- **Eureka Server (SERVLET 기반) 예시**
+   ```yaml
+   spring:
+     application:
+       name: eureka-server
+    main:
+       web-application-type: servlet
+   ```
+
+
+
+- **Gateway Server (REACTIVE 기반) 예시**
+   ```yaml
+   spring:
+     application:
+       name: gateway-server
+     main:
+       web-application-type: reactive
+   ```
+
+
 ---
 
 ## 문서 구성 예고
