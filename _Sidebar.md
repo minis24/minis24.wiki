@@ -57,7 +57,7 @@
       <li><details open>
             <summary>🎞️ Spring Cloud Gateway 구성 </summary>
             <ul>
-               <li><a href="./스프링클라우드게이트웨이_overview" > sss</a></li>
+               <li><a href="./스프링클라우드게이트웨이_overview" > 클라우드 게이트웨이 구축 개요</a></li>
                <li><a href="./스프링클라우드게이트웨이_버전" > Spring Cloud BOM 설정</a></li>
                <li><a href="./스프링클라우드게이트웨이_유레카서버" > Eureka 서버 설치 가이드 </a></li>
                <li><a href="./스프링클라우드게이트웨이_@EnableEureka" > @EnableEurekaServer 동작 가이드 </a></li>
