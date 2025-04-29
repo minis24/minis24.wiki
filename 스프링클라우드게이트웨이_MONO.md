@@ -57,7 +57,35 @@ bodyMono.subscribe(dataBuffer -> {
 
 ---
 
-## 6. 추가 참고
+## 6. Mono.just(buffer)
+```java
+DataBuffer buffer = ...;
+Mono<DataBuffer> mono = Mono.just(buffer);
+```
+- `Mono.just(buffer)`는 이미 메모리에 존재하는 `DataBuffer` 객체를 비동기적으로 래핑하여 발행합니다.
+- 즉시 발행되고 완료되는 `Mono`를 생성합니다.
 
+### ✅ 특징
+| 항목 | 설명 |
+|------|------|
+| 반환 타입 | `Mono<DataBuffer>` |
+| 데이터 개수 | 정확히 1개 |
+| 사용 목적 | 이미 존재하는 값 또는 결과를 비동기 흐름에 태울 때 |
+| 주의사항 | `null`은 허용하지 않음 (예외 발생) |
+
+### 예시 사용
+```java
+Mono<DataBuffer> bodyMono = Mono.just(buffer);
+bodyMono.flatMap(data -> {
+    // 처리 로직
+    return Mono.empty();
+});
+```
+
+> 💡 데이터가 0개일 가능성이 있다면 `Mono.justOrEmpty(buffer)`를 고려하세요.
+
+## 7. 추가 참고
 - `Mono<DataBuffer>`를 사용하면 메모리를 아낄 수 있지만, 본문이 여러 조각으로 나눠질 수 있는 경우에는 주의해야 합니다.
 - 대용량 파일 업로드, 스트리밍 처리 같은 경우는 `Flux<DataBuffer>`를 그대로 사용해야 합니다.
+
+
