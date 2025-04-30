@@ -73,6 +73,7 @@
                <li><a href="./스프링클라우드게이트웨이_FLUX" >Flux, Reactive Streams Publisher, HTTP Body Chunk </a></li>
                <li><a href="./스프링클라우드게이트웨이_MONO" >Mono란? </a></li>
                <li><a href="./스프링클라우드게이트웨이_웹필터_로깅" >Spring Cloud Gateway WebFilter 구현 가이드 </a></li>
+               <li><a href="./스프링클라우드게이트웨이_웹필터_MDC" >WebFlux 환경에서 Reactor Context 기반 MDC 연동 가이드 </a></li>
             </ul>
       </li> 
     </ul>
