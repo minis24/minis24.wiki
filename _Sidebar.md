@@ -44,6 +44,10 @@
 
 <h1>📱마이크로서버 개발 가이드</h1>
 <details open>
+  <summary>💻 로컬개발환경 구축 가이드 </summary>
+</details>
+
+<details open>
   <summary>🎞️ 공통 개발가이드 </summary>
     <ul>
       <li><a href="./스프링시큐리티설정" >스프링 시큐리티 설정 가이드 </a></li>
