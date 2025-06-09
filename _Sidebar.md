@@ -54,28 +54,6 @@
       <li><a href="./swagger가이드" >Swagger 설정 및 사용 가이드 </a></li>
       <li><a href="./타임리프가이드" >Thymeleafe 설정 및 개발 가이드 </a></li>
       <li> <a href="./로그백설정" >Logback 설정 가이드 </a> </li>  
-      <li><details open>
-            <summary>🎞️ Spring Cloud Gateway 구성 </summary>
-            <ul>
-               <li><a href="./스프링클라우드게이트웨이_overview" > Spring Cloud Gateway 구축 개요</a></li>
-               <li><a href="./스프링클라우드게이트웨이_eureka서버" > Eureka서버 구축 및 설정 가이드 </a></li>
-               <li><a href="./스프링클라우드게이트웨이_버전" > Spring Cloud BOM 설정</a></li>
-               <li><a href="./스프링클라우드게이트웨이_유레카서버" > Eureka 서버 설치 가이드 </a></li>
-               <li><a href="./스프링클라우드게이트웨이_@EnableEureka" > @EnableEurekaServer 동작 가이드 </a></li>
-               <li><a href="./스프링클라우드게이트웨이_라우팅정책" > Spring Cloud Gateway 구성 가이드 </a></li>
-               <li><a href="./스프링클라우드게이트웨이_설정" > Spring Cloud Gateway 설정 가이드 </a></li>
-               <li><a href="./스프링클라우드게이트웨이_https등록" > Eureka 클라이언트 HTTPS 로 등록</a></li>
-               <li><a href="./스프링클라우드게이트웨이_등록실패시처리" > Eureka 클라이언트 등록 실패 문제 해결 </a></li>
-               <li><a href="./스프링클라우드게이트웨이_인증설정" > Eureka 클라이언트 인증 추가 가이드 </a></li>
-               <li><a href="./스프링클라우드게이트웨이_IpKeyResolver" >Gateway - IpKeyResolver 설정 가이드 </a></li>
-               <li><a href="./스프링클라우드게이트웨이_라우팅상세" > 라우팅 상세설정 가이드 </a></li>
-               <li><a href="./스프링클라우드게이트웨이_리액티브기반설정" > Reactive 기반 설정 가이드 </a></li>
-               <li><a href="./스프링클라우드게이트웨이_FLUX" >Flux, Reactive Streams Publisher, HTTP Body Chunk </a></li>
-               <li><a href="./스프링클라우드게이트웨이_MONO" >Mono란? </a></li>
-               <li><a href="./스프링클라우드게이트웨이_웹필터_로깅" >Spring Cloud Gateway WebFilter 구현 가이드 </a></li>
-               <li><a href="./스프링클라우드게이트웨이_웹필터_MDC" >WebFlux 환경에서 Reactor Context 기반 MDC 연동 가이드 </a></li>
-            </ul>
-      </li> 
     </ul>
 </details>
 
@@ -109,6 +87,30 @@
 </details>
 <ul>
 </ul>
+
+
+
+<h1> 🧪 Spring Cloud Gateway </h1>
+<ul>
+               <li><a href="./스프링클라우드게이트웨이_overview" > Spring Cloud Gateway 구축 개요</a></li>
+               <li><a href="./스프링클라우드게이트웨이_eureka서버" > Eureka서버 구축 및 설정 가이드 </a></li>
+               <li><a href="./스프링클라우드게이트웨이_버전" > Spring Cloud BOM 설정</a></li>
+               <li><a href="./스프링클라우드게이트웨이_유레카서버" > Eureka 서버 설치 가이드 </a></li>
+               <li><a href="./스프링클라우드게이트웨이_@EnableEureka" > @EnableEurekaServer 동작 가이드 </a></li>
+               <li><a href="./스프링클라우드게이트웨이_라우팅정책" > Spring Cloud Gateway 구성 가이드 </a></li>
+               <li><a href="./스프링클라우드게이트웨이_설정" > Spring Cloud Gateway 설정 가이드 </a></li>
+               <li><a href="./스프링클라우드게이트웨이_https등록" > Eureka 클라이언트 HTTPS 로 등록</a></li>
+               <li><a href="./스프링클라우드게이트웨이_등록실패시처리" > Eureka 클라이언트 등록 실패 문제 해결 </a></li>
+               <li><a href="./스프링클라우드게이트웨이_인증설정" > Eureka 클라이언트 인증 추가 가이드 </a></li>
+               <li><a href="./스프링클라우드게이트웨이_IpKeyResolver" >Gateway - IpKeyResolver 설정 가이드 </a></li>
+               <li><a href="./스프링클라우드게이트웨이_라우팅상세" > 라우팅 상세설정 가이드 </a></li>
+               <li><a href="./스프링클라우드게이트웨이_리액티브기반설정" > Reactive 기반 설정 가이드 </a></li>
+               <li><a href="./스프링클라우드게이트웨이_FLUX" >Flux, Reactive Streams Publisher, HTTP Body Chunk </a></li>
+               <li><a href="./스프링클라우드게이트웨이_MONO" >Mono란? </a></li>
+               <li><a href="./스프링클라우드게이트웨이_웹필터_로깅" >Spring Cloud Gateway WebFilter 구현 가이드 </a></li>
+               <li><a href="./스프링클라우드게이트웨이_웹필터_MDC" >WebFlux 환경에서 Reactor Context 기반 MDC 연동 가이드 </a></li>
+            </ul>
+
 
 
 <h1> 📥 모듈 개발 가이드 </h1>
