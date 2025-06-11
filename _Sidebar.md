@@ -126,10 +126,10 @@
        <details open>
            <summary>🎓 [SEP-TSM] 주요 구성요소 </summary>
            <ul>
-               <li><a href="./용어정리-SDM">[SEP-TSM]:SDM</a></li>
-               <li><a href="./용어정리-DMSR">[SEP-TSM]:DMSR</a></li>     
-               <li><a href="./용어정리-SEI">S[SEP-TSM]:EI</a></li>   
-               <li><a href="./용어정리-AP">[SEP-TSM]:AP</a></li>             
+               <li><a href="./용어정리-SDM">SDM</a></li>
+               <li><a href="./용어정리-DMSR">DMSR</a></li>     
+               <li><a href="./용어정리-SEI">SEI</a></li>   
+               <li><a href="./용어정리-AP">AP</a></li>             
            </ul>
        </details>
    </li>
