@@ -61,3 +61,12 @@ TSM(Trusted Service Manager)이나 다른 관리 주체가 SE의 애플리케이
 - **기업 보안 정책**: 기업이 직원 기기에 원격으로 정책 배포 및 앱 제어.
 
 ---
+
+
+## 🔐 SE 내부 보안 도메인 유형 정리
+
+| SD 유형 | 소유자 | 역할 | 예제 |
+|--------|--------|------|------|
+| **APSD**<br>(Application Provider Security Domain) | 애플리케이션 제공자<br>(VISA, 교통카드, 인증 서비스 제공업체) | SE 내에서 특정 애플리케이션을 설치, 관리 | 모바일 결제, 교통카드, 전자 신분증 |
+| **DMSD**<br>(Device Manufacturer Security Domain) | 디바이스 제조사<br>(삼성, 애플, IoT 제조사) | SE의 초기 설정 및 기본 보안 정책 관리 | 스마트폰 SE 초기 설정, eSIM 사전 설치, IoT 보안 |
+| **AMSD**<br>(Application Management Security Domain) | 서비스 관리자<br>(TSM, 이동통신사, 금융 기관) | SE 내 애플리케이션의 원격 배포, 업데이트, 삭제 | 원격 결제 앱 업데이트, eSIM 프로파일 관리 |
