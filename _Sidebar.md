@@ -120,7 +120,8 @@
 
 <h1>🔐 TSM 구축</h1>
 <ul>
-   <li><a href="tsm개요" >TSM 개요 </a></li>
+   <li><a href=".tsm개요" >TSM 개요 </a></li>
+   <li><a href="tsm개요" >키관리시스템구성 및 관련용어 정리 </a></li>
 </ul>
 
 
