@@ -1,3 +1,6 @@
+<kbd><img width="800" src="https://github.com/user-attachments/assets/2dbdd987-eecd-4ef9-9528-8ead4e49da65" style="border: 1px solid black;" /></kbd>
+
+
 # SEI (Secure Element Issuer) - 보안 요소 발급자
 
 **SEI (Secure Element Issuer)**는 보안 요소(SE)를 발급하고 관리하는 주체로,  
