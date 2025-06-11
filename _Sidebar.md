@@ -127,7 +127,8 @@
            <summary>🎞️ 키관리시스템 구성도의 주요 용어정리  </summary>
            <ul>
                <li><a href="./용어정리-SDM">SDM</a></li>
-               <li><a href="./용어정리-DMSR">DMSR</a></li>           
+               <li><a href="./용어정리-DMSR">DMSR</a></li>     
+               <li><a href="./용어정리-SEI">SEI</a></li>           
            </ul>
        </details>
    </li>
