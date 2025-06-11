@@ -124,10 +124,10 @@
    <li><a href="./키관리시스템구성" >키관리시스템 구성도 </a></li>
    <li>
        <details open>
-           <summary>🎞️ 키관리시스템 주요 용어정리  </summary>
+           <summary>🎞️ 키관리시스템 구성도의 주요 용어정리  </summary>
            <ul>
-               <li><a href="./용어정리-SDM">용어정리 - SDM</a></li>
-               <li><a href="./용어정리-DMSR">용어정리 - DMSR</a></li>           
+               <li><a href="./용어정리-SDM">SDM(Security Domain Management)</a></li>
+               <li><a href="./용어정리-DMSR">DMSR(Device & Mobile Subscription Registrar)</a></li>           
            </ul>
        </details>
    </li>
