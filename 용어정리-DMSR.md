@@ -1,3 +1,5 @@
+<kbd><img width="800" src="https://github.com/user-attachments/assets/2dbdd987-eecd-4ef9-9528-8ead4e49da65" style="border: 1px solid black;" /></kbd>
+
 # DMSR (Device & Mobile Subscription Registrar)
 
 **DMSR**은 디바이스와 모바일 가입자 정보를 관리 및 등록하는 역할을 하는 기관 또는 시스템을 의미합니다.  
