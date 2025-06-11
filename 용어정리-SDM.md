@@ -1,4 +1,5 @@
-<kbd><img width="800" src="https://github.com/user-attachments/assets/2dbdd987-eecd-4ef9-9528-8ead4e49da65" style="border: 1px solid black;" /></kbd>
+
+<kbd><img width="800" src="https://github.com/user-attachments/assets/dcaa8783-e3e0-4f08-845e-013b2c6332e7" style="border: 1px solid black;" /></kbd>
 
 # SDM(Security Domain Management) 구조와 역할
 
