@@ -126,13 +126,13 @@
        <details open>
            <summary>🎞️ 키관리시스템 구성도의 주요 용어정리  </summary>
            <ul>
-               <li><a href="./용어정리-SDM">SDM(Security Domain Management)</a></li>
-               <li><a href="./용어정리-DMSR">DMSR(Device & Mobile Subscription Registrar)</a></li>           
+               <li><a href="./용어정리-SDM">SDM</a></li>
+               <li><a href="./용어정리-DMSR">DMSR</a></li>           
            </ul>
        </details>
    </li>
-   <li><a href="./용어정리-SDM">용어정리 - SDM</a></li>
-   <li><a href="./용어정리-DMSR">용어정리 - DMSR</a></li>
+   <li><a href="./용어정리-">작성중..1</a></li>
+   <li><a href="./용어정리-">작성중..2</a></li>
 </ul>
 
 
