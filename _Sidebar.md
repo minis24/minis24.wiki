@@ -118,7 +118,7 @@
 
 
 
-<h1>🔐 TSM(TrustedServiceM) </h1>
+<h1>🔐 TSM(Trusted Service Manager) </h1>
 <ul>
    <li><a href="tsm개요" >TSM 개요 </a></li>
 </ul>
