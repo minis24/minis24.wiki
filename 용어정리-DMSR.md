@@ -48,3 +48,12 @@
 - 정부 기관은 공무원용 보안 디바이스(eSIM 기반 스마트폰)의 네트워크 접속 보호 수단으로 DMSR을 활용함.
 
 ---
+
+## 3. DMSR과 관련된 주요 개념 비교
+
+| 개념 | 설명 | 주요 기능 |
+|------|------|-----------|
+| **DMSR**<br>(Device & Mobile Subscription Registrar) | 디바이스 및 모바일 가입자 등록 및 관리 | eSIM 프로파일 관리, 네트워크 인증, 보안 정책 적용 |
+| **SM-DP+**<br>(Subscription Manager - Data Preparation Plus) | eSIM 프로파일을 원격으로 다운로드 및 관리 | 이동통신사가 eSIM 프로파일을 제공하고 배포 |
+| **SM-DS**<br>(Subscription Manager - Discovery Server) | 사용자의 eSIM이 자동으로 프로파일을 검색하고 다운로드할 수 있도록 지원 | eSIM을 개통할 때 적절한 이동통신사 서버를 찾아 연결 |
+| **HSS**<br>(Home Subscriber Server) | 4G/5G 네트워크에서 가입자 정보를 관리하는 데이터베이스 | SIM 카드 및 eSIM의 가입자 인증 수행 |
