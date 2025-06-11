@@ -1,3 +1,6 @@
+<kbd><img width="800" src="https://github.com/user-attachments/assets/dcaa8783-e3e0-4f08-845e-013b2c6332e7" style="border: 1px solid black;" /></kbd>
+
+
 # AP (Application Provider) - 애플리케이션 제공자 역할
 
 **AP(Application Provider)**는 SEP-TSM 내에서 보안 요소(SE)에 설치되는 애플리케이션의 발급, 관리, 인증 등을 담당하는 주체입니다.  
