@@ -123,6 +123,7 @@
    <li><a href="./tsm개요" >TSM 개요 </a></li>
    <li><a href="./키관리시스템구성" >키관리시스템 구성도 </a></li>
    <li><a href="./용어정리-SDM">용어정리 - SDM</a></li>
+   <li><a href="./용어정리-DMSR">용어정리 - DMSR</a></li>
 </ul>
 
 
