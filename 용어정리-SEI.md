@@ -63,3 +63,13 @@ SEI가 올바르게 작동하지 않으면, 다음과 같은 보안 문제가 �
 - IoT 디바이스의 보안 강화를 위해 SE 내부의 인증 키를 SEI가 발급하고 관리함.
 
 ---
+
+
+## 4. SEI와 관련된 개념 비교
+
+| 개념 | 설명 | 주요 기능 |
+|------|------|-----------|
+| **SEI**<br>(Secure Element Issuer) | 보안 요소(SE)를 발급하고 관리하는 주체 | SE 초기화, 보안 도메인 관리, 인증서 발급 |
+| **TSM**<br>(Trusted Service Manager) | SE 기반 애플리케이션을 원격으로 배포 및 업데이트하는 관리자 | 모바일 결제, 교통카드, eSIM 원격 프로비저닝 |
+| **DMSR**<br>(Device & Mobile Subscription Registrar) | eSIM 및 모바일 가입자 정보를 관리하는 기관 | eSIM 프로파일 등록 및 네트워크 인증 |
+| **SM-DP+**<br>(Subscription Manager - Data Preparation Plus) | 이동통신사가 eSIM 프로파일을 원격 배포하는 시스템 | eSIM 가입자 프로파일 다운로드 및 설정 |
