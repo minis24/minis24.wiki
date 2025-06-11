@@ -15,23 +15,23 @@
          <details open>
             <summary>💾 로컬개발환경 세팅 순서</summary>
             <ul>
-               <li> <a href="./git포크" >📌 (1) Git 포크(Fork) 및 협업 절차 </a> </li>
-               <li> <a href="./git소스내려받기" >📥 (2) MicroServer 소스코드 수신 절차 </a> </li>
-               <li> <a href="./jvm설치하기" >🔧 (3) JVM(Adoptium) 설치가이드 </a> </li>
-               <li> <a href="./STS설치하기" >🛠️ (4) STS 설치 및 설정 가이드 </a> </li>
-               <li> <a href="./프로젝트import" >⏰ (5) 프로젝트 import 하기 </a> </li>
-               <li> <a href="./maven설정" >☕️ (6) Maven 설정 가이드 </a> </li>
-               <li> <a href="./롬복설정" >⚙️ (7) Lombok 설정 가이드  </a> </li>
-               <li> <a href="./maven플러그인" >⚙️ (8) Maven 플러그인 설정 가이드  </a> </li>
+               <li> <a href="./git포크" >(1) Git 포크(Fork) 및 협업 절차 </a> </li>
+               <li> <a href="./git소스내려받기" >(2) MicroServer 소스코드 수신 절차 </a> </li>
+               <li> <a href="./jvm설치하기" >(3) JVM(Adoptium) 설치가이드 </a> </li>
+               <li> <a href="./STS설치하기" >(4) STS 설치 및 설정 가이드 </a> </li>
+               <li> <a href="./프로젝트import" >(5) 프로젝트 import 하기 </a> </li>
+               <li> <a href="./maven설정" >(6) Maven 설정 가이드 </a> </li>
+               <li> <a href="./롬복설정" >(7) Lombok 설정 가이드  </a> </li>
+               <li> <a href="./maven플러그인" >(8) Maven 플러그인 설정 가이드  </a> </li>
                <li>
                   <details open>
                      <summary>(참고)vscode 설정 가이드 </summary>
                      <ul>
-                        <li> <a href="./vscode 자바개발환경" >✅ Maven & Lombok 설정 가이드  </a> </li>
-                        <li> <a href="./vscode설정" >⚙️ Java 프로젝트 실행 설정 가이드  </a> </li>
-                        <li> <a href="./vscode메이븐가이드" >⚙️ Maven 설정 가이드  </a> </li>
-                        <li> <a href="./vscode단축키" >⚙️ 커스텀 키 바인딩 설정 가이드  </a> </li>
-                        <li> <a href="./vscodePreviewMode" >⚙️ VSCode Preview Mode </a> </li>
+                        <li> <a href="./vscode 자바개발환경" >Maven & Lombok 설정 가이드  </a> </li>
+                        <li> <a href="./vscode설정" >Java 프로젝트 실행 설정 가이드  </a> </li>
+                        <li> <a href="./vscode메이븐가이드" >Maven 설정 가이드  </a> </li>
+                        <li> <a href="./vscode단축키" >커스텀 키 바인딩 설정 가이드  </a> </li>
+                        <li> <a href="./vscodePreviewMode" >VSCode Preview Mode </a> </li>
                      </ul>
                   </details>
                </li>
@@ -39,8 +39,8 @@
                   <details open>
                      <summary>💾 프로젝트 기동 준비하기 </summary>
                      <ul>
-                        <li> <a href="./VM변수설정" >☕️ (1) VM변수설정(실행기 정보) </a> </li>
-                        <li> <a href="./어플리케이션기동" >☕️ (4)어플리케이션 기동하기</a> </li>
+                        <li> <a href="./VM변수설정" >(1) VM변수설정(실행기 정보) </a> </li>
+                        <li> <a href="./어플리케이션기동" >(4)어플리케이션 기동하기</a> </li>
                      </ul>
                   </details>
                </li>
