@@ -79,7 +79,7 @@
 
 
 <h1>📱데브옵스 구축 가이드</h1>
-<details>
+<details open>
    <summary>🎞️ 깃 설치 </summary>
    <ul>
       <li><a href="gitea설치하기" >깃(gitea) 설치가이드  </a></li>
