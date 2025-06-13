@@ -16,24 +16,71 @@ cd ~/gitea
 ## ✅ 2. `docker-compose.yml` 작성
 
 ```yaml
-version: "3"
+version: "3.8"
+
+networks:
+  gitea:
+    external: false
 
 services:
-  server:
-    image: gitea/gitea:1.21.11
+  gitea:
+    image: gitea/gitea:latest
     container_name: gitea
     environment:
+      # 👉 DB 연결 정보 (.env에서 불러옵니다)
+      - DB_TYPE=postgres
+      - DB_HOST=db:5432
+      - DB_NAME=gitea
+      - DB_USER=gitea
+      - DB_PASS=${GITEA_DB_PASS}
+
+      # 👉 UID/GID 설정 (Amazon Linux의 ec2-user: UID 1000, GID 1000)
       - USER_UID=1000
       - USER_GID=1000
-      - GITEA__server__ROOT_URL=http://<EC2_PUBLIC_IP>:3000/
+
+      # 👉 Gitea 웹 URL 설정 (EC2 Public IP 또는 도메인으로 교체)
+      - GITEA__server__ROOT_URL=http://${GITEA_HOST}
+
+      # 👉 SSH 설정
+      - GITEA__ssh__PORT=22                    # Gitea 내부 SSH 서비스 포트
+      - GITEA__ssh__LISTEN_PORT=22             # 컨테이너 내부 포트
+      - GITEA__ssh__DOMAIN=${GITEA_HOST}       # SSH URL용 도메인/IP
+      - GITEA__ssh__START_SSH_SERVER=true
+
+      # 👉 Gitea Actions 활성화
+      - GITEA__actions__ENABLED=true
+      - GITEA__actions__LOG_STORAGE_TYPE=file
+      - GITEA__actions__LOG_FILE_PATH=/data/gitea/log/actions_log
+
+      # 👉 Large File Storage (옵션)
+      - GITEA__repository__LFS_START_SERVER=true
+
     restart: always
     ports:
-      - "3000:3000"   # Web UI
-      - "2222:22"     # SSH access to repositories
+      - "80:3000"     # HTTP 접속
+      - "2222:22"     # SSH 접속 (외부 → 컨테이너)
+
     volumes:
-      - ./gitea:/data
-      - /etc/timezone:/etc/timezone:ro
-      - /etc/localtime:/etc/localtime:ro
+      - /srv/gitea:/data  # 데이터 저장소 (영속성 유지)
+
+    networks:
+      - gitea
+
+  db:
+    image: postgres:15
+    container_name: gitea-db
+    environment:
+      - POSTGRES_USER=gitea
+      - POSTGRES_PASSWORD=${GITEA_DB_PASS}
+      - POSTGRES_DB=gitea
+
+    restart: always
+
+    volumes:
+      - /srv/gitea-db:/var/lib/postgresql/data
+
+    networks:
+      - gitea
 ```
 
 > 🔁 `<EC2_PUBLIC_IP>` 부분은 실제 퍼블릭 IP로 바꿔주세요.  
