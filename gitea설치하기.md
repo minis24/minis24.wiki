@@ -57,7 +57,7 @@ services:
 
     restart: always
     ports:
-      - "80:3000"     # HTTP 접속
+      - "3000:3000"     # HTTP 접속(http://<호스트IP주소>:3000/)
       - "2222:22"     # SSH 접속 (외부 → 컨테이너)
 
     volumes:
