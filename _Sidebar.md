@@ -193,5 +193,6 @@
    <summary>🎞️여행 임시</summary>
    <ul>
       <li><a href="./전주_변산반도" > 전주 + 변산반도 (전북권) </a></li>
+      <li><a href="./완도힐링여행" > 완도 힐링 여행 </a></li>
    </ul>
 </details>
