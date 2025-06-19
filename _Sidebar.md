@@ -188,3 +188,10 @@
       <li><a href="./proposal-work/2025-05-k8s-api/쿠버네티스APIServer">참고자료-k8s API Server </a></li>
    </ul>
 </details>
+
+<details open>
+   <summary>🎞️여행 임시</summary>
+   <ul>
+      <li><a href="./전주_변산반도" > 전주 + 변산반도 (전북권) </a></li>
+   </ul>
+</details>
