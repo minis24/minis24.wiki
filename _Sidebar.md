@@ -93,7 +93,7 @@
     <summary>📲 스프링 웹플럭스 </summary>
      <ul>
          <li><a href="./spring-webflux-요청흐름">Spring WebFlux의 요청 처리 흐름</a></li>
-         <li><a href="./spring-webflux-httpHandlerToWebHandler">HttpHandler에서 WebHandler로의 흐름 가이드</a></li>         
+         <li><a href="./spring-webflux-httpHandlerToWebHandler">HttpHandler에서 WebHandler 흐름 가이드</a></li>         
      </ul>
 </details>
 <details open>
