@@ -1,80 +1,180 @@
+# DispatcherHandler 처리 흐름 가이드
 
-# Spring WebFlux DispatcherHandler 이해 가이드
-
-이 문서는 초급 개발자가 Spring WebFlux의 핵심 구성 요소 중 하나인 `DispatcherHandler`를 쉽게 이해할 수 있도록 설명합니다.
+Spring WebFlux의 핵심 컴포넌트인 `DispatcherHandler`의 동작 방식에 대해 초급 개발자도 이해할 수 있도록 단계별로 설명한 가이드입니다.
 
 ---
 
 ## 1. DispatcherHandler란?
 
-- `DispatcherHandler`는 Spring WebFlux에서 **Front Controller** 역할을 수행하는 클래스입니다.
-- Spring MVC의 `DispatcherServlet`과 같은 역할을 하며, **요청을 중앙에서 받아 적절한 컴포넌트에 분배**합니다.
-- `WebHandler` 인터페이스를 구현한 클래스이며, WebFlux에서 요청을 처리하는 **핵심 진입점**입니다.
+`DispatcherHandler`는 Spring WebFlux에서 모든 HTTP 요청을 처리하는 **중앙 컨트롤러(Front Controller)** 역할을 합니다.
+
+- Spring MVC의 `DispatcherServlet`과 유사한 역할을 합니다.
+- `WebHandler` 인터페이스의 구현체로, WebFlux의 핵심 처리 흐름을 담당합니다.
+
+## 2. DispatcherHandler 주요 책임
+
+1. ApplicationContext에서 다음 빈을 탐색하여 초기화합니다:
+   - `HandlerMapping`
+   - `HandlerAdapter`
+   - `HandlerResultHandler`
+2. 요청을 받아 적절한 핸들러를 찾고(`HandlerMapping`),
+3. 핸들러를 실행하고(`HandlerAdapter`),
+4. 결과를 응답으로 처리합니다(`HandlerResultHandler`).
 
 ---
 
-## 2. DispatcherHandler의 초기화 과정
+## 3. DispatcherHandler 주요 코드 분석
 
-`DispatcherHandler`는 Spring Bean으로 등록되며, 초기화 시 다음과 같은 컴포넌트를 검색합니다.
+### 3.1 클래스 선언부
 
-- `HandlerMapping`: 요청을 어떤 핸들러가 처리할지 결정하는 매핑 정보
-- `HandlerAdapter`: 핸들러를 실제로 실행시켜주는 컴포넌트
-- `HandlerResultHandler`: 핸들러가 리턴한 결과를 클라이언트 응답으로 변환
-
-> 이 과정은 `initStrategies(ApplicationContext)` 메서드를 통해 수행됩니다.
-
----
-
-## 3. 요청 처리 흐름 (handle 메서드 기준)
-
-### 단계별 흐름 설명
-
-1. **요청 수신 (`handle` 메서드 호출)**  
-   `ServerWebExchange` 객체를 받아 요청 처리를 시작합니다.
-
-2. **Handler 조회 (`getHandler()` 호출)**  
-   등록된 `HandlerMapping` 목록을 Flux로 순회하면서, 가장 먼저 매핑되는 핸들러를 찾습니다.
-
-3. **핸들러 실행 (`invokeHandler()` 호출)**  
-   찾은 핸들러를 실행 가능한 `HandlerAdapter`를 통해 비동기 방식으로 호출합니다.
-
-4. **결과 처리 (`handleResult()` 호출)**  
-   핸들러에서 반환된 결과(`HandlerResult`)를 `HandlerResultHandler`가 처리하여 최종적으로 응답을 생성합니다.
-
----
-
-## 4. 실제 코드 흐름 요약
-
-- `DispatcherHandler`는 `ApplicationContext`를 통해 각종 핸들러 목록을 자동으로 로딩합니다.
-- `handle()` → `getHandler()` → `invokeHandler()` → `handleResult()` 순서대로 요청을 처리합니다.
-- 모든 과정은 `Mono` 또는 `Flux`를 이용한 **리액티브 방식**으로 처리됩니다.
-
----
-
-## 5. 추가 참고
-
-- `DispatcherHandler`는 **즉시 결과를 반환하지 않고**, `Mono<HandlerResult>`와 같은 **리액티브 시퀀스**를 반환합니다.
-- 이는 실제 데이터가 바로 처리되는 것이 아닌, **지연 실행(Deferred Execution)** 된다는 점에 유의해야 합니다.
-
----
-
-## 6. 도식 요약
-
-```
-Client Request
-      ↓
-[HttpHandler]
-      ↓
-[WebFilter Chain]
-      ↓
-[DispatcherHandler]
-    ├─ getHandler()        ← HandlerMapping 목록에서 조회
-    ├─ invokeHandler()     ← HandlerAdapter를 통해 실행
-    └─ handleResult()      ← HandlerResultHandler를 통해 응답 생성
-      ↓
-Client Response
+```java
+public class DispatcherHandler implements WebHandler, PreFlightRequestHandler, ApplicationContextAware {
+    @Nullable private List<HandlerMapping> handlerMappings;
+    @Nullable private List<HandlerAdapter> handlerAdapters;
+    @Nullable private List<HandlerResultHandler> resultHandlers;
 ```
 
+- `WebHandler`: WebFlux의 요청 처리 인터페이스
+- `ApplicationContextAware`: Spring 컨텍스트를 전달받기 위해 구현
+
+### 3.2 setApplicationContext()
+
+```java
+@Override
+public void setApplicationContext(ApplicationContext applicationContext) {
+    initStrategies(applicationContext);
+}
+```
+
+- 스프링 컨텍스트가 주입되면 내부 전략(핸들러들)을 초기화합니다.
+
 ---
 
-이 문서를 통해 `DispatcherHandler`의 역할과 요청 흐름을 충분히 이해하고, WebFlux 기반의 요청 처리 방식을 효과적으로 활용할 수 있기를 바랍니다.
+## 4. DispatcherHandler 내부 흐름 단계별 설명
+
+### 4.1 전략 초기화 단계 (initStrategies)
+
+```java
+protected void initStrategies(ApplicationContext context) {
+    Map<String, HandlerMapping> mappingBeans = BeanFactoryUtils.beansOfTypeIncludingAncestors(
+        context, HandlerMapping.class, true, false);
+    this.handlerMappings = Collections.unmodifiableList(new ArrayList<>(mappingBeans.values()));
+    AnnotationAwareOrderComparator.sort(this.handlerMappings);
+
+    Map<String, HandlerAdapter> adapterBeans = BeanFactoryUtils.beansOfTypeIncludingAncestors(
+        context, HandlerAdapter.class, true, false);
+    this.handlerAdapters = new ArrayList<>(adapterBeans.values());
+    AnnotationAwareOrderComparator.sort(this.handlerAdapters);
+
+    Map<String, HandlerResultHandler> resultBeans = BeanFactoryUtils.beansOfTypeIncludingAncestors(
+        context, HandlerResultHandler.class, true, false);
+    this.resultHandlers = new ArrayList<>(resultBeans.values());
+    AnnotationAwareOrderComparator.sort(this.resultHandlers);
+}
+```
+
+- `ApplicationContext`에서 필요한 전략 객체들을 찾아 필드에 설정합니다.
+
+### 4.2 요청 처리 시작 (handle)
+
+```java
+@Override
+public Mono<Void> handle(ServerWebExchange exchange) {
+    if (this.handlerMappings == null) return createNotFoundError();
+    return Flux.fromIterable(this.handlerMappings)
+        .concatMap(mapping -> mapping.getHandler(exchange))
+        .switchIfEmpty(createNotFoundError())
+        .flatMap(handler -> handleRequestWith(exchange, handler))
+        .onErrorResume(ex -> handleResultMono(exchange, Mono.error(ex)))
+        .flatMap(result -> handleResult(exchange, result, "Handler " + result.getHandler()));
+}
+```
+
+- 등록된 `HandlerMapping` 중에서 요청에 매핑되는 핸들러를 찾고,
+- 해당 핸들러로 요청을 처리한 뒤,
+- 그 결과를 응답으로 변환합니다.
+
+### 4.3 핸들러 실행 (handleRequestWith)
+
+```java
+private Mono<Void> handleRequestWith(ServerWebExchange exchange, Object handler) {
+    if (this.handlerAdapters != null) {
+        for (HandlerAdapter adapter : this.handlerAdapters) {
+            if (adapter.supports(handler)) {
+                Mono<HandlerResult> resultMono = adapter.handle(exchange, handler);
+                return handleResultMono(exchange, resultMono);
+            }
+        }
+    }
+    return Mono.error(new IllegalStateException("No HandlerAdapter: " + handler));
+}
+```
+
+- 핸들러에 맞는 `HandlerAdapter`를 찾아 실행합니다.
+
+### 4.4 핸들러 결과 처리 (handleResultMono)
+
+```java
+private Mono<Void> handleResultMono(ServerWebExchange exchange, Mono<HandlerResult> resultMono) {
+    if (this.handlerAdapters != null) {
+        for (HandlerAdapter adapter : this.handlerAdapters) {
+            if (adapter instanceof DispatchExceptionHandler) {
+                resultMono = resultMono.onErrorResume(ex -> ((DispatchExceptionHandler) adapter)
+                    .handleError(exchange, ex));
+            }
+        }
+    }
+    return resultMono.flatMap(result -> handleResult(exchange, result, "Handler " + result.getHandler()));
+}
+```
+
+### 4.5 결과를 최종 응답으로 변환 (handleResult)
+
+```java
+private Mono<Void> handleResult(ServerWebExchange exchange, HandlerResult handlerResult, String description) {
+    if (this.resultHandlers != null) {
+        for (HandlerResultHandler resultHandler : this.resultHandlers) {
+            if (resultHandler.supports(handlerResult)) {
+                return resultHandler.handleResult(exchange, handlerResult).checkpoint(description);
+            }
+        }
+    }
+    return Mono.error(new IllegalStateException("No HandlerResultHandler for " + handlerResult.getReturnValue()));
+}
+```
+
+- 핸들러의 반환 결과를 `HandlerResultHandler`를 통해 응답으로 변환합니다.
+
+---
+
+## 5. 전체 흐름 요약 (도식적으로)
+
+```
+HTTP 요청
+   ↓
+HttpHandler (Netty 등에서 전달)
+   ↓
+HttpWebHandlerAdapter
+   ↓
+FilteringWebHandler (WebFilter 실행)
+   ↓
+DispatcherHandler
+   ① HandlerMapping에서 Handler 찾기
+   ② HandlerAdapter로 Handler 실행
+   ③ HandlerResultHandler로 결과 렌더링
+   ↓
+HTTP 응답
+```
+
+---
+
+## 6. 마무리 정리
+
+- DispatcherHandler는 WebFlux의 Front Controller입니다.
+- 요청 → 핸들러 찾기 → 실행 → 결과 응답의 전체 플로우를 조율합니다.
+- WebFlux 구조를 이해하려면 DispatcherHandler의 역할을 파악하는 것이 핵심입니다.
+
+---
+
+> 📌 관련된 필터 체인이나 HttpWebHandlerAdapter 등의 흐름도 함께 다루면 WebFlux 전반 흐름 이해에 큰 도움이 됩니다.
+
