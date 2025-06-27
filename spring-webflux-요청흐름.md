@@ -14,6 +14,7 @@ Netty, Undertow, Tomcat 등의 서버 위에서 동작하며 `Mono`, `Flux`와 �
 이 가이드는 Spring WebFlux의 요청 처리 흐름을 이해하고, 각 컴포넌트가 어떤 역할을 하는지 설명합니다.
 
 ---
+<kbd><img width="500" src="https://github.com/user-attachments/assets/0d66bea6-d7b8-4f05-a101-a15661c7adab" style="border: 1px solid black;" /></kbd>
 
 ## 📈 전체 요청 흐름 요약
 
