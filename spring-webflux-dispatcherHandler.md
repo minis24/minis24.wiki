@@ -52,7 +52,18 @@ public void setApplicationContext(ApplicationContext applicationContext) {
 
 ## 4. DispatcherHandler 내부 흐름 단계별 설명
 
-### 4.1 전략 초기화 단계 (initStrategies)
+### 4.1 전략 초기화 단계 (initStrategies)   
+Spring WebFlux의 `DispatcherHandler`는 요청을 처리하기 위해 다양한 전략(Strategy) 객체를 사용합니다.  
+`initStrategies(ApplicationContext context)` 메서드는 이러한 전략 컴포넌트들을 **Spring ApplicationContext**에서 초기화하는 역할을 합니다.
+
+#### 📌 메서드 시그니처
+
+```java
+protected void initStrategies(ApplicationContext context)
+```
+
+- Spring의 `ApplicationContext`에서 필요한 전략 컴포넌트(빈)를 찾아 등록합니다.
+
 
 ```java
 protected void initStrategies(ApplicationContext context) {
@@ -73,7 +84,63 @@ protected void initStrategies(ApplicationContext context) {
 }
 ```
 
-- `ApplicationContext`에서 필요한 전략 객체들을 찾아 필드에 설정합니다.
+#### 1️⃣ HandlerMapping Bean 초기화
+
+```java
+Map<String, HandlerMapping> mappingBeans = BeanFactoryUtils.beansOfTypeIncludingAncestors(
+    context, HandlerMapping.class, true, false);
+this.handlerMappings = Collections.unmodifiableList(new ArrayList<>(mappingBeans.values()));
+AnnotationAwareOrderComparator.sort(this.handlerMappings);
+```
+
+- **HandlerMapping**: 클라이언트 요청 URL과 핸들러(Controller 메서드 등)를 매핑하는 역할.
+- `beansOfTypeIncludingAncestors`: 조상 컨텍스트까지 포함해 `HandlerMapping` 타입의 모든 Bean을 검색.
+- `unmodifiableList`: 리스트를 불변으로 만들어 외부 수정 방지.
+- `AnnotationAwareOrderComparator.sort`: @Order 애노테이션 순서에 따라 정렬.
+
+
+
+#### 2️⃣ HandlerAdapter Bean 초기화
+
+```java
+Map<String, HandlerAdapter> adapterBeans = BeanFactoryUtils.beansOfTypeIncludingAncestors(
+    context, HandlerAdapter.class, true, false);
+this.handlerAdapters = new ArrayList<>(adapterBeans.values());
+AnnotationAwareOrderComparator.sort(this.handlerAdapters);
+```
+
+- **HandlerAdapter**: 실제 핸들러를 어떻게 실행할지 정의하는 어댑터.
+  - 예: 어노테이션 기반 컨트롤러, 함수형 라우터 등 각 핸들러 유형에 따라 다름.
+- 마찬가지로 리스트 수집 후 정렬.
+
+
+
+#### 3️⃣ HandlerResultHandler Bean 초기화
+
+```java
+Map<String, HandlerResultHandler> resultBeans = BeanFactoryUtils.beansOfTypeIncludingAncestors(
+    context, HandlerResultHandler.class, true, false);
+this.resultHandlers = new ArrayList<>(resultBeans.values());
+AnnotationAwareOrderComparator.sort(this.resultHandlers);
+```
+
+- **HandlerResultHandler**: 핸들러가 반환한 결과(`HandlerResult`)를 최종 HTTP 응답으로 렌더링하는 컴포넌트.
+  - 예: @ResponseBody, ServerResponse 등을 처리.
+
+
+
+#### ✅ 요약 정리
+
+| 전략 컴포넌트       | 역할 설명 |
+|-------------------|-----------|
+| `HandlerMapping`        | 요청 URL → 핸들러 매핑 |
+| `HandlerAdapter`        | 핸들러 실행 방법 결정 (어댑터 역할) |
+| `HandlerResultHandler`  | 핸들러 실행 결과 → 응답 변환 |
+
+이 세 전략은 DispatcherHandler가 실행될 때 `ApplicationContext`에서 자동으로 검색되어 사용됩니다.
+
+
+
 
 ### 4.2 요청 처리 시작 (handle)
 
