@@ -9,7 +9,7 @@ Spring WebFlux는 리액티브 프로그래밍 모델을 기반으로 하는 논
 ## 📌 개요
 
 Spring WebFlux는 클라이언트 요청을 비동기적으로 처리하는 리액티브 웹 프레임워크입니다.  
-Netty, Undertow, Tomcat 등의 서버 위에서 동작하며 `Mono`, `Flux`와 같은 Reactor 타입을 통해 데이터를 스트리밍 방식으로 처리합니다.
+Netty, Undertow 서버 위에서 동작하며 `Mono`, `Flux`와 같은 Reactor 타입을 통해 데이터를 스트리밍 방식으로 처리합니다.
 
 이 가이드는 Spring WebFlux의 요청 처리 흐름을 이해하고, 각 컴포넌트가 어떤 역할을 하는지 설명합니다.
 
