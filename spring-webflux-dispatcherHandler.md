@@ -142,7 +142,13 @@ AnnotationAwareOrderComparator.sort(this.resultHandlers);
 
 
 
-### 4.2 요청 처리 시작 (handle)
+### 4.2 `handle(ServerWebExchange exchange)` 메서드의 내부 동작   
+이 메서드는 Spring WebFlux 요청 처리의 **첫 진입점이자 중심 흐름**입니다.  
+전체 WebFlux 구조의 핵심으로, 이후 WebFilter, HandlerAdapter, HandlerResultHandler 등과 연결되는 관문 역할을 합니다.
+
+- 등록된 `HandlerMapping` 중에서 요청에 매핑되는 핸들러를 찾고,
+- 해당 핸들러로 요청을 처리한 뒤,
+- 그 결과를 응답으로 변환합니다.
 
 ```java
 @Override
@@ -162,9 +168,111 @@ public Mono<Void> handle(ServerWebExchange exchange) {
 }
 ```
 
-- 등록된 `HandlerMapping` 중에서 요청에 매핑되는 핸들러를 찾고,
-- 해당 핸들러로 요청을 처리한 뒤,
-- 그 결과를 응답으로 변환합니다.
+
+#### 📌 메서드 시그니처
+
+```java
+@Override
+public Mono<Void> handle(ServerWebExchange exchange)
+```
+
+- `ServerWebExchange`: HTTP 요청과 응답 정보를 포함하는 고수준 추상 객체
+- 반환 타입은 `Mono<Void>`로, 리액티브 방식의 비동기 처리 결과를 나타냅니다.
+
+
+
+#### 1️⃣ HandlerMapping이 없는 경우
+
+```java
+if (this.handlerMappings == null) {
+    return createNotFoundError();
+}
+```
+
+- DispatcherHandler가 초기화되지 않아 핸들러 목록이 비어있는 경우
+- 이 경우 404 또는 예외 응답을 반환합니다.
+
+
+#### 2️⃣ CORS Preflight 요청 처리
+
+```java
+if (CorsUtils.isPreFlightRequest(exchange.getRequest())) {
+    return handlePreFlight(exchange);
+}
+```
+
+- `OPTIONS` 요청으로 들어온 CORS 프리플라이트 요청인지 검사
+- 실제 핸들러를 실행하지 않고, 사전 CORS 응답을 돌려줍니다.
+
+
+
+
+#### 3️⃣ Handler 찾기
+
+```java
+return Flux.fromIterable(this.handlerMappings)
+    .concatMap(mapping -> mapping.getHandler(exchange))
+    .next()
+```
+
+- 등록된 `HandlerMapping` 빈을 순서대로 순회하면서 요청에 해당하는 핸들러를 찾습니다.
+- `concatMap`은 순차 실행을 보장합니다.
+- `.next()`는 가장 먼저 매칭된 하나의 핸들러만 선택합니다.
+
+
+#### 4️⃣ 핸들러가 없으면 404 반환
+
+```java
+.switchIfEmpty(createNotFoundError())
+```
+
+- 등록된 핸들러가 없을 경우 404 Not Found 응답을 생성합니다.
+
+
+
+#### 5️⃣ 오류 처리
+
+```java
+.onErrorResume(ex -> handleResultMono(exchange, Mono.error(ex)))
+```
+
+- 위의 흐름 중 예외가 발생하면, 예외를 핸들러 결과로 래핑하여 처리합니다.
+- 내부적으로 `HandlerResultHandler`를 통해 예외도 응답으로 변환될 수 있도록 합니다.
+
+
+#### 6️⃣ 핸들러 실행
+
+```java
+.flatMap(handler -> handleRequestWith(exchange, handler));
+```
+
+- 찾은 핸들러를 `handleRequestWith()` 메서드에 넘겨 실행합니다.
+- 여기서 핸들러에 맞는 `HandlerAdapter`를 통해 실제 비즈니스 로직이 실행됩니다.
+
+
+
+#### ✅ 전체 처리 흐름 요약
+
+```
+Client Request
+     ↓
+DispatcherHandler.handle()
+ ┌────────────┬──────────────────────────────────────┐
+ │ 단계       │ 설명                                 │
+ ├────────────┼──────────────────────────────────────┤
+ │ ① init 검사 │ handlerMappings 존재 확인            │
+ │ ② CORS     │ 프리플라이트 요청이면 별도 처리       │
+ │ ③ 매핑 탐색│ handlerMapping.getHandler() 순회     │
+ │ ④ 없으면 404│ switchIfEmpty                       │
+ │ ⑤ 오류 처리│ onErrorResume → handleResultMono()   │
+ │ ⑥ 핸들러 실행│ handleRequestWith(handler)           │
+ └────────────┴──────────────────────────────────────┘
+```
+
+
+
+
+
 
 ### 4.3 핸들러 실행 (handleRequestWith)
 
