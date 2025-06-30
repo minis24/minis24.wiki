@@ -147,13 +147,18 @@ AnnotationAwareOrderComparator.sort(this.resultHandlers);
 ```java
 @Override
 public Mono<Void> handle(ServerWebExchange exchange) {
-    if (this.handlerMappings == null) return createNotFoundError();
-    return Flux.fromIterable(this.handlerMappings)
-        .concatMap(mapping -> mapping.getHandler(exchange))
-        .switchIfEmpty(createNotFoundError())
-        .flatMap(handler -> handleRequestWith(exchange, handler))
-        .onErrorResume(ex -> handleResultMono(exchange, Mono.error(ex)))
-        .flatMap(result -> handleResult(exchange, result, "Handler " + result.getHandler()));
+	if (this.handlerMappings == null) {
+		return createNotFoundError();
+	}
+	if (CorsUtils.isPreFlightRequest(exchange.getRequest())) {
+		return handlePreFlight(exchange);
+	}
+	return Flux.fromIterable(this.handlerMappings)
+			.concatMap(mapping -> mapping.getHandler(exchange))
+			.next()
+			.switchIfEmpty(createNotFoundError())
+			.onErrorResume(ex -> handleResultMono(exchange, Mono.error(ex)))
+			.flatMap(handler -> handleRequestWith(exchange, handler));
 }
 ```
 
