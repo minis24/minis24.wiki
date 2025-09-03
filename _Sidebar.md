@@ -15,7 +15,7 @@
          <details open>
             <summary>💾 로컬개발환경 세팅 순서</summary>
             <ul>
-               <li> <a href="./microserver-guide/local-env/git포크" >(1) Git 포크(Fork) 및 협업 절차 </a> </li>
+               <li> <a href="./git포크" >(1) Git 포크(Fork) 및 협업 절차 </a> </li>
                <li> <a href="./microserver-guide/local-env/git소스내려받기" >(2) MicroServer 소스코드 수신 절차 </a> </li>
                <li> <a href="./microserver-guide/local-env/jvm설치하기" >(3) JVM(Adoptium) 설치가이드 </a> </li>
                <li> <a href="./microserver-guide/local-env/STS설치하기" >(4) STS 설치 및 설정 가이드 </a> </li>
