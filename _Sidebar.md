@@ -132,77 +132,7 @@
 
 
 
-<h1>🔐 TSM 구축</h1>
-<ul>
-   <li><a href="./tsm개요" >TSM 개요 </a></li>
-   <li><a href="./키관리시스템구성" >키관리시스템 구성도 </a></li>
-   <li>
-       <details open>
-           <summary>🎓 [SEP-TSM] 주요 구성요소 </summary>
-           <ul>
-               <li><a href="./용어정리-SDM">SDM</a></li>
-               <li><a href="./용어정리-DMSR">DMSR</a></li>     
-               <li><a href="./용어정리-SEI">SEI</a></li>   
-               <li><a href="./용어정리-AP">AP</a></li>             
-           </ul>
-       </details>
-   </li>
-   <li><a href="./용어정리-">작성중..1</a></li>
-   <li><a href="./용어정리-">작성중..2</a></li>
-</ul>
 
-
-<h1>제안서 작성 진행</h1>
-<details open>
-   <summary>🎞️(2025.05)백엔드 클라우드 API  </summary>
-   <ul>
-      <li>
-         <details>
-            <summary>🎞️ 2.OIDC 인증체계 </summary>
-            <ul>
-               <li><a href="./OIDC인증체계_초안" >1단계 장표별 내용구성 초안</a></li>
-            </ul>
-         </details>
-      </li>
-      <li>
-         <details>
-            <summary>🎞️ 7.Backend API Gateway </summary>
-            <ul>
-               <li><a href="./1단계_개요" >1단계 장표별 내용구성 초안</a></li>
-               <li><a href="./2단계_7_1" >7.1 Kubernetes Platform API 서비스 표준</a></li>
-               <li><a href="./2단계_7_2" >7.2 Istio Gateway 구성</a></li>
-               <li><a href="./2단계_7_2_PPT요약" >7.2 Istio Gateway 구성(PPT)</a></li>
-               <li><a href="./2단계_7_3" >7.3 API 서비스 Gateway 구성(PPT)</a></li>
-               <li><a href="./2단계_7_3_1장으로" >7.3 API 서비스 Gateway 구성(PPT1장)</a></li>
-               <li><a href="./2단계_7_4" >7.4 API 서비스 구성 및 개발(PPT)</a></li>
-               <li><a href="./2단계_7_4_1장으로" >7.4 API 서비스 구성 및 개발(PPT1장)</a></li>
-               <li><a href="./2단계_7_5" >7.5 OpenAPI 표준화 및 개발(PPT) </a></li>
-               <li><a href="./2단계_7_5_1장으로" >7.5 OpenAPI 표준화 및 개발(PPT1장) </a></li>
-               <li><a href="./2단계_7_6" >7.6 API 부하 분산 관리 및 모니터링(PPT) </a></li>
-               <li><a href="./2단계_7_7" >7.7 Service Mesh 기반 API 트래픽 관리 개발(PPT)</a></li>
-            </ul>
-         </details>
-      </li>
-   </ul>
-</details>
-<details open>
-   <summary>🎞️ 용어정리</summary>
-   <ul>
-      <li><a href="./현재상황정리" > ASIS현황 분석 </a></li>
-      <li><a href="./쿠버네티스Admission Webhook" >쿠버네티스 Admission Webhook </a></li>
-      <li><a href="./OIDC도입개요" >OIDC 도입 개요 </a></li>
-      <li><a href="./유저인증Federation" >Federation (페더레이션) 가이드 </a></li>
-      <li><a href="./Kubernetes정책관리도구" >Kubernetes 정책 관리 도구 </a></li>
-      <li><a href="./Kubernetes보안정책" >k8s보안정책(PSS&PSA) </a></li>
-      <li><a href="./Kubernetes보안정책적용가이드" >k8s보안정책 적용 가이드 </a></li>
-      <li><a href="./스프링클라우드게이트웨이" >스프링 클라우드 게이트웨이 </a></li>
-      <li><a href="./삼성전자AD계정" >삼성전자 AD 계정 안내 </a></li>
-      <li><a href="./DKS_컴포넌트설명">참고자료-DKS컴포넌트 분석 </a></li>
-      <li><a href="./kubectl과etcd">참고자료-kubectl과 etcd </a></li>
-      <li><a href="./gitops">참고자료-GitOps </a></li>
-      <li><a href="./쿠버네티스APIServer">참고자료-k8s API Server </a></li>
-   </ul>
-</details>
 
 <details open>
    <summary>🎞️여행 임시</summary>
