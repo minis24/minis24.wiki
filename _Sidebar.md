@@ -131,6 +131,10 @@
 </ul>
 
 
+<h1> 📷 자료정라ㅣ </h1>
+<ul>
+   <li><a href="./Auth_Design_v1.0" >비대면채널통합인증구현방안 </a></li>
+</ul>
 
 
 <details open>
