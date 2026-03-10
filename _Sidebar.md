@@ -135,6 +135,9 @@
 <ul>
    <li><a href="./Auth_Design_v1.0" >비대면채널통합인증구현방안 </a></li>
    <li><a href="./Auth_Design_v1.1" >비대면채널통합인증구현방안1 </a></li>
+   <li><a href="./Auth_Design_v1.2" >비대면채널통합인증구현방안2(제미나이) </a></li>
+   <li><a href="./Auth_Design_v1.3" >비대면채널통합인증구현방안3 </a></li>
+   <li><a href="./Auth_Design_v1.4" >비대면채널통합인증구현방안4 </a></li>
 </ul>
 
 
