@@ -134,6 +134,7 @@
 <h1> 📜 자료정리 </h1>
 <ul>
    <li><a href="./Auth_Design_v1.0" >비대면채널통합인증구현방안 </a></li>
+   <li><a href="./Auth_Design_v1.1" >비대면채널통합인증구현방안1 </a></li>
 </ul>
 
 
