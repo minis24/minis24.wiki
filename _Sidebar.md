@@ -81,7 +81,7 @@
 </details>
 
 
-<h1>📱데브옵스 구축 가이드</h1>
+<h3>📱데브옵스 구축 가이드</h1>
 <details open>
    <summary>🎞️ 깃 설치 </summary>
    <ul>
@@ -91,7 +91,7 @@
 
 
 
-<h1> 🧪 Spring Cloud Gateway </h1>
+<h3> 🧪 Spring Cloud Gateway </h1>
 <details open>
     <summary>📲 스프링 웹플럭스 </summary>
      <ul>
@@ -125,13 +125,23 @@
 
 
 
-<h1> 📷 모듈 개발 </h1>
+<h3> 📷 모듈 개발 </h1>
 <ul>
    <li><a href="./01_webclient" >웹클라이언트 개발 가이드 </a></li>
 </ul>
 
 
-<h1> 📜 자료정리 </h1>
+<h3>💻IBK 디지털뱅킹 리빌딩 1단계</h1>
+<details open>
+   <summary>📝 제안서 작성단계 </summary>
+   <ul>
+      <li><a href="./asis_menutree_ib" >🧾 개인 i-One뱅크 앱 메뉴구조 </a></li>
+   </ul>
+</details>
+
+
+
+<h3> 📜 자료정리 </h1>
 <ul>
    <li><a href="./Auth_Design_v1.0" >비대면채널통합인증구현방안 </a></li>
    <li><a href="./Auth_Design_v1.1" >비대면채널통합인증구현방안1 </a></li>
