@@ -133,7 +133,7 @@
 
 <h3>💻IBK 디지털뱅킹 리빌딩 1단계</h1>
 <details open>
-   <summary>📝 제안서 작성단계 </summary>
+   <summary>📝 분석자료 </summary>
    <ul>
       <li><a href="./asis_menutree_ib" >🧾 개인 i-One뱅크 앱 메뉴구조 </a></li>
    </ul>
