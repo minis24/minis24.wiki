@@ -136,6 +136,7 @@
    <summary>📝 분석자료 </summary>
    <ul>
       <li><a href="./asis_menutree_ib" >🧾 개인 i-One뱅크 앱 메뉴구조 </a></li>
+      <li><a href="./k8s_architecture_ai_project" >🧾 클러스터 구조 설계 </a></li>
       <li><a href="./Service_Architecture_Design" >🧾 서비스구성(안) </a></li>
    </ul>
 </details>
