@@ -140,6 +140,7 @@
       <li><a href="./k8s_architecture_with_ingress_gateway" >🧾 클러스터 구조 설계(2) </a></li>
       <li><a href="./k8s_ingress_gateway_flow" >🧾 Ingress-Gateway 호출 흐름(1) </a></li>
       <li><a href="./k8s_ingress_gateway_flow_detailed" >🧾 Ingress-Gateway 호출 흐름(2) </a></li>
+      <li><a href="./kubernetes_node_labeling_guide" >🧾 노드 레이블 </a></li>
       <li><a href="./Service_Architecture_Design" >🧾 서비스구성(안) </a></li>
    </ul>
 </details>
