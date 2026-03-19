@@ -132,23 +132,43 @@
 
 
 <h3>💻IBK 디지털뱅킹 리빌딩 1단계</h3>
-<details open>
-   <summary>📝 분석자료 </summary>
-   <ul>
-      <li><a href="./asis_menutree_ib" >🧾 개인 i-One뱅크 앱 메뉴구조 </a></li>
-      <li><a href="./k8s_cluster_design_options" >🧾 클러스터 단일/분리 (안) </a></li>
-      <li><a href="./k8s_architecture_ai_project" >🧾 클러스터 구조 설계(1) </a></li>
-      <li><a href="./k8s_architecture_with_ingress_gateway" >🧾 클러스터 구조 설계(2) </a></li>
-      <li><a href="./k8s_ingress_gateway_flow" >🧾 Ingress-Gateway 호출 흐름(1) </a></li>
-      <li><a href="./k8s_ingress_gateway_flow_detailed" >🧾 Ingress-Gateway 호출 흐름(2) </a></li>
-      <li><a href="./ingress_vs_gateway_full" >🧾 Ingress vs API Gateway 상세 설명(1) </a></li>
-      <li><a href="./ingress_gateway_full_with_lb" >🧾 Ingress vs API Gateway 상세 설명(2) </a></li>
-      <li><a href="./kubernetes_node_labeling_guide" >🧾 노드 레이블 </a></li>
-      <li><a href="./internal_integration_architecture" >🧾 내부연계API 및 SDK 구성 </a></li>
-      <li><a href="./Service_Architecture_Design" >🧾 서비스구성(안) </a></li>
-      <li><a href="./common-business-ui-api-guide" >🧾 공통 업무 UI + API 설계</a></li>
-   </ul>
-</details>
+<ul>
+  <li>
+    <details open>
+     <summary>📝 분석자료 </summary>
+     <ul>
+        <li><a href="./asis_menutree_ib" >🧾 개인 i-One뱅크 앱 메뉴구조 </a></li>
+        <li><a href="./k8s_cluster_design_options" >🧾 클러스터 단일/분리 (안) </a></li>
+        <li><a href="./k8s_architecture_ai_project" >🧾 클러스터 구조 설계(1) </a></li>
+        <li><a href="./k8s_architecture_with_ingress_gateway" >🧾 클러스터 구조 설계(2) </a></li>
+        <li><a href="./k8s_ingress_gateway_flow" >🧾 Ingress-Gateway 호출 흐름(1) </a></li>
+        <li><a href="./k8s_ingress_gateway_flow_detailed" >🧾 Ingress-Gateway 호출 흐름(2) </a></li>
+        <li><a href="./ingress_vs_gateway_full" >🧾 Ingress vs API Gateway 상세 설명(1) </a></li>
+        <li><a href="./ingress_gateway_full_with_lb" >🧾 Ingress vs API Gateway 상세 설명(2) </a></li>
+        <li><a href="./kubernetes_node_labeling_guide" >🧾 노드 레이블 </a></li>
+        <li><a href="./internal_integration_architecture" >🧾 내부연계API 및 SDK 구성 </a></li>
+        <li><a href="./Service_Architecture_Design" >🧾 서비스구성(안) </a></li>
+        <li><a href="./common-business-ui-api-guide" >🧾 공통 업무 UI + API 설계</a></li>
+     </ul>
+    </details>
+  </li>
+  <li>
+    <details open>
+     <summary>📝 글로벌 뱅킹앱</summary>
+     <ul>
+        <li>    
+          <details open>
+            <summary>📝 요건 분석</summary>
+              <ul>
+                <li><a href="./IBK_requirements_full_list" >🧾 기능 요건 목록</a></li>
+              </ul>
+           </details>
+        </li>
+     </ul>
+    </details>
+  </li>
+</ul>
+
 
 
 
