@@ -144,6 +144,7 @@
       <li><a href="./kubernetes_node_labeling_guide" >🧾 노드 레이블 </a></li>
       <li><a href="./internal_integration_architecture" >🧾 내부연계API 및 SDK 구성 </a></li>
       <li><a href="./Service_Architecture_Design" >🧾 서비스구성(안) </a></li>
+      <li><a href="./common-business-ui-api-guide" >🧾 공통업무 UI 제공 방안</a></li>
    </ul>
 </details>
 
