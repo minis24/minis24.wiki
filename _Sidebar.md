@@ -161,6 +161,7 @@
             <summary>📝 요건 분석</summary>
               <ul>
                 <li><a href="./IBK_requirements_full_list" >🧾 기능 요건 목록</a></li>
+                <li><a href="./ibk_manpower_plan_review" >🧾 인력투입계획 검토 보고서</a></li>
               </ul>
            </details>
         </li>
