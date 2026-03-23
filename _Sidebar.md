@@ -26,7 +26,7 @@
 </ul>
 </details>
 
-<details>
+<details open>
 <summary><h4 style="display:inline;">1.1.3 (참고) vscode 설정 가이드</h4></summary>
 <ul>
 <li><a href="./vscode 자바개발환경">1.1.3.1 Maven &amp; Lombok 설정 가이드</a></li>
@@ -37,7 +37,7 @@
 </ul>
 </details>
 
-<details>
+<details open>
 <summary><h4 style="display:inline;">1.1.4 프로젝트 기동 준비하기</h4></summary>
 <ul>
 <li><a href="./VM변수설정">1.1.4.1 VM변수설정(실행기 정보)</a></li>
@@ -46,7 +46,7 @@
 </details>
 </details>
 
-<details>
+<details open>
 <summary><h3 style="display:inline;">1.2 공통 개발가이드</h3></summary>
 <ul>
 <li><a href="./스프링시큐리티설정">1.2.1 스프링 시큐리티 설정 가이드</a></li>
@@ -60,7 +60,7 @@
 </ul>
 </details>
 
-<details>
+<details open>
 <summary><h3 style="display:inline;">1.3 업무팀 개발가이드</h3></summary>
 <ul>
 <li><a href="./전문송신">1.3.1 MicroServer 전문 송수신 프로세스</a></li>
@@ -68,7 +68,7 @@
 </ul>
 </details>
 
-<details>
+<details open>
 <summary><h3 style="display:inline;">1.4 어드민 개발가이드</h3></summary>
 <ul>
 <li><a href="./전문필드순서변경">1.4.1 전문의 필드순서 변경프로세스</a></li>
@@ -121,7 +121,7 @@
 </details>
 </details>
 
-<details>
+<details open>
 <summary><h3 style="display:inline;">2.3 모듈 개발</h3></summary>
 <ul>
 <li><a href="./01_webclient">2.3.1 웹클라이언트 개발 가이드</a></li>
