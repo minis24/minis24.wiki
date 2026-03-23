@@ -121,8 +121,17 @@
 </details>
 </details>
 
+
 <details open>
-<summary><h3 style="display:inline;">2.3 모듈 개발</h3></summary>
+<summary><h3 style="display:inline;">2.3 인증 / 보안 아키텍처</h3></summary>
+<ul>
+<li><a href="./pki_pkcs_summary">2.3.1 전자서명 및 인증서 구조 (PKCS & X.509)</a></li>
+</ul>
+</details>
+
+
+<details open>
+<summary><h3 style="display:inline;">2.4 모듈 개발</h3></summary>
 <ul>
 <li><a href="./01_webclient">2.3.1 웹클라이언트 개발 가이드</a></li>
 </ul>
