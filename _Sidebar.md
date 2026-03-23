@@ -1,8 +1,9 @@
-<!-- GitHub Wiki Menu (Full Structured Version H1/H3/H4) -->
+<!-- GitHub Wiki Menu (Collapsible H1/H3/H4 Version) -->
 
 <h1>🟦 개발 가이드</h1>
 
-<h3>📱 마이크로서버 개발 가이드</h3>
+<details open>
+<summary><h3 style="display:inline;">📱 마이크로서버 개발 가이드</h3></summary>
 
 <h4>💻 로컬개발환경 구축 가이드</h4>
 <ul>
@@ -35,8 +36,10 @@
 <li><a href="./VM변수설정">(1) VM변수설정(실행기 정보)</a></li>
 <li><a href="./어플리케이션기동">(4) 어플리케이션 기동하기</a></li>
 </ul>
+</details>
 
-<h3>🎞️ 공통 개발가이드</h3>
+<details>
+<summary><h3 style="display:inline;">🎞️ 공통 개발가이드</h3></summary>
 <ul>
 <li><a href="./스프링시큐리티설정">스프링 시큐리티 설정 가이드</a></li>
 <li><a href="./스프링필터가이드">스프링부트 필터 사용 가이드</a></li>
@@ -47,22 +50,28 @@
 <li><a href="./타임리프가이드">Thymeleafe 설정 및 개발 가이드</a></li>
 <li><a href="./로그백설정">Logback 설정 가이드</a></li>
 </ul>
+</details>
 
-<h3>💻 업무팀 개발가이드</h3>
+<details>
+<summary><h3 style="display:inline;">💻 업무팀 개발가이드</h3></summary>
 <ul>
 <li><a href="./전문송신">MicroServer 전문 송수신 프로세스</a></li>
 <li><a href="./Controller개발가이드">백엔드 API Controller 개발 가이드</a></li>
 </ul>
+</details>
 
-<h3>🎞️ 어드민 개발가이드</h3>
+<details>
+<summary><h3 style="display:inline;">🎞️ 어드민 개발가이드</h3></summary>
 <ul>
 <li><a href="./전문필드순서변경">전문의 필드순서 변경프로세스</a></li>
 <li><a href="./메뉴구조맵">메뉴구조맵 개발 가이드</a></li>
 </ul>
+</details>
 
 <h1>🟩 아키텍처 & 기술</h1>
 
-<h3>🧪 Spring Cloud Gateway</h3>
+<details open>
+<summary><h3 style="display:inline;">🧪 Spring Cloud Gateway</h3></summary>
 
 <h4>📲 스프링 웹플럭스</h4>
 <ul>
@@ -91,21 +100,27 @@
 <li><a href="./스프링클라우드게이트웨이_웹필터_로깅">Spring Cloud Gateway WebFilter 구현 가이드</a></li>
 <li><a href="./스프링클라우드게이트웨이_웹필터_MDC">WebFlux 환경에서 Reactor Context 기반 MDC 연동 가이드</a></li>
 </ul>
+</details>
 
-<h3>🟦 모듈 개발</h3>
+<details>
+<summary><h3 style="display:inline;">🟦 모듈 개발</h3></summary>
 <ul>
 <li><a href="./01_webclient">웹클라이언트 개발 가이드</a></li>
 </ul>
+</details>
 
-<h3>🟨 DevOps / 인프라</h3>
+<details>
+<summary><h3 style="display:inline;">🟨 DevOps / 인프라</h3></summary>
 <h4>📱 데브옵스 구축 가이드</h4>
 <ul>
 <li><a href="./gitea설치하기">깃(gitea) 설치가이드</a></li>
 </ul>
+</details>
 
 <h1>🟥 프로젝트</h1>
 
-<h3>💻 IBK 디지털뱅킹 리빌딩 1단계</h3>
+<details open>
+<summary><h3 style="display:inline;">💻 IBK 디지털뱅킹 리빌딩 1단계</h3></summary>
 
 <h4>📝 분석자료</h4>
 <ul>
@@ -129,8 +144,12 @@
 <li><a href="./IBK_requirements_full_list">🧾 기능 요건 목록</a></li>
 <li><a href="./ibk_manpower_plan_review">🧾 인력투입계획 검토 보고서</a></li>
 </ul>
+</details>
 
 <h1>🟪 자료정리</h1>
+
+<details open>
+<summary><h3 style="display:inline;">📜 자료정리</h3></summary>
 <ul>
 <li><a href="./Auth_Design_v1.0">비대면채널통합인증구현방안</a></li>
 <li><a href="./Auth_Design_v1.1">비대면채널통합인증구현방안1</a></li>
@@ -138,10 +157,15 @@
 <li><a href="./Auth_Design_v1.3">비대면채널통합인증구현방안3</a></li>
 <li><a href="./Auth_Design_v1.4">비대면채널통합인증구현방안4</a></li>
 </ul>
+</details>
 
 <h1>⚪ 기타</h1>
+
+<details open>
+<summary><h3 style="display:inline;">🎞️ 여행 임시</h3></summary>
 <ul>
 <li><a href="./전주_변산반도">전주 + 변산반도 (전북권)</a></li>
 <li><a href="./완도힐링여행">완도 힐링 여행</a></li>
 <li><a href="./전주_완도">전주(1박)경유 완도여행</a></li>
 </ul>
+</details>
