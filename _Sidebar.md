@@ -126,6 +126,7 @@
 <summary><h3 style="display:inline;">2.3 인증 / 보안 아키텍처</h3></summary>
 <ul>
 <li><a href="./pki_pkcs_summary">2.3.1 전자서명 및 인증서 구조 (PKCS & X.509)</a></li>
+<li><a href="./pki_pkcs_summary2">2.3.1 전자서명 및 인증서 구조 (PKCS & X.509)2</a></li>
 </ul>
 </details>
 
