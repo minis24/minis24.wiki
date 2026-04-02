@@ -159,6 +159,7 @@
 <li><a href="./internal_integration_architecture">3.1.1.10 내부연계API 및 SDK 구성</a></li>
 <li><a href="./Service_Architecture_Design">3.1.1.11 서비스구성(안)</a></li>
 <li><a href="./common-business-ui-api-guide">3.1.1.12 공통 업무 UI + API 설계</a></li>
+<li><a href="./push_service_common_platform">3.1.1.13 푸시 서비스를 공통플랫폼으로 표준화</a></li>
 </ul>
 </details>
 
