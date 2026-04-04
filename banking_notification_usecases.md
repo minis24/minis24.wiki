@@ -1,29 +1,29 @@
-# Notification & Alert Use Cases (Banking Channels)
+# 은행 통지/알림 유형 정의
 
-## 1. Customer Notifications (Retail / Corporate)
+## 1. 대고객 통지/알림
 
-| Category | Trigger | Target | Channel | Details |
-|----------|--------|--------|---------|---------|
-| Transaction Alerts | Deposit / Withdrawal / Transfer / Payment | Retail / Corporate Customers | Push / KakaoTalk / SMS | Transaction details, card approval/cancellation |
-| Authentication & Security | Login, Authentication, Digital Signature | Retail / Corporate Customers | Push / SMS | Login alert, authentication success, suspicious login detection |
-| Account & Product | Account open/close, product subscription/maturity | Retail / Corporate Customers | Push / KakaoTalk / SMS | Account creation, deposit maturity, subscription completion |
-| Loan & Credit | Loan execution, repayment, maturity | Retail / Corporate Customers | KakaoTalk / SMS | Loan execution notice, repayment schedule, maturity alert |
-| Card & Payment | Card approval, limit exceeded, abnormal transaction | Retail / Corporate Customers | Push / SMS | Approval/cancellation, fraud detection alerts |
-| FX / Overseas | FX transaction, overseas payment | Retail / Corporate Customers | Push / SMS | FX completion, overseas transaction alert |
-| Marketing / Promotion | Campaign, benefits, targeted offers | Target Customers | Push / KakaoTalk | Event notifications, personalized offers |
-| Service Request | Inquiry, application processing | Retail / Corporate Customers | Push / SMS | Request received/completed notifications |
+| 알림유형 | 발송트리거 | 발송 대상자 | 채널 | 상세 내용 |
+|----------|------------|------------|------|----------|
+| 입출금/거래 알림 | 입금/출금/이체/결제 발생 | 개인/기업 고객 | Push / 카카오톡 / SMS | 입출금 내역, 카드 승인/취소, 거래 완료 알림 |
+| 전자금융/인증 알림 | 로그인, 인증, 전자서명 수행 | 개인/기업 고객 | Push / SMS | 로그인 알림, 인증 완료, 이상 로그인 감지 |
+| 상품/계좌 관리 알림 | 계좌 개설/해지, 상품 가입/해지 | 개인/기업 고객 | Push / 카카오톡 / SMS | 계좌 개설 완료, 예적금 가입/만기 안내 |
+| 대출/여신 알림 | 대출 실행/상환/만기 도래 | 개인/기업 고객 | 카카오톡 / SMS | 대출 실행 안내, 상환 일정, 만기 안내 |
+| 카드/결제 알림 | 카드 승인/한도 초과/이상 거래 | 개인/기업 고객 | Push / SMS | 승인/취소 알림, 이상거래 탐지 알림 |
+| 외환/해외거래 알림 | 환전, 해외결제 발생 | 개인/기업 고객 | Push / SMS | 환전 완료, 해외 승인 알림 |
+| 마케팅/이벤트 알림 | 이벤트, 혜택 제공 | 대상 고객 | Push / 카카오톡 | 이벤트 안내, 혜택, 맞춤 상품 추천 |
+| 고객 요청/처리 알림 | 민원, 상담, 신청 처리 | 개인/기업 고객 | Push / SMS | 처리 결과, 접수/완료 알림 |
 
 ---
 
-## 2. Operations / Incident Notifications
+## 2. 관리 / 장애 알림
 
-| Category | Trigger | Target | Channel | Details |
-|----------|--------|--------|---------|---------|
-| System Failure | System down, critical error | Operators / Engineers | SMS / Messenger / Portal | Service outage, urgent response required |
-| Fraud Detection | Abnormal transaction detected | Security Team / Operators | SMS / Messenger | Suspicious activity alerts |
-| Batch / Integration Failure | Batch job failure, API/EAI error | Operators | SMS / Messenger / Portal | Batch failure, integration error |
-| Channel Failure | Mobile/Web banking issues | Operators | SMS / Messenger | Channel outage or degradation |
-| Performance Alert | CPU/Memory/TPS threshold exceeded | Operators | Messenger / Portal | High load, traffic spike |
-| Security Event | Unauthorized access, permission change | Security Team | SMS / Messenger | Intrusion attempts, access anomalies |
-| Operation Event | Deployment, configuration change | Operators | Portal / Messenger | Deployment result, config change logs |
-| Emergency Notice | Urgent announcement required | Internal Users | Messenger / Portal | Critical notice, service-wide announcement |
+| 알림유형 | 발송트리거 | 발송 대상자 | 채널 | 상세 내용 |
+|----------|------------|------------|------|----------|
+| 시스템 장애 알림 | 시스템 다운, 오류 발생 | 운영자 / 담당자 | SMS / 메신저 / 포탈 | 서비스 장애 발생, 긴급 대응 요청 |
+| 거래 이상 탐지 알림 | 이상 거래, Fraud 탐지 | 운영자 / 보안 담당자 | SMS / 메신저 | 이상거래 발생, 계정 이상 징후 |
+| 배치/연계 오류 알림 | 배치 실패, 연계 실패 | 운영자 | SMS / 메신저 / 포탈 | 배치 실패, 외부 연계 오류 |
+| 채널 장애 알림 | 모바일/인터넷뱅킹 장애 | 운영자 | SMS / 메신저 | 채널 서비스 중단/지연 |
+| 성능/임계치 초과 알림 | CPU, 메모리, TPS 임계 초과 | 운영자 | 메신저 / 포탈 | 시스템 부하, 트래픽 급증 |
+| 보안 이벤트 알림 | 비정상 접근, 권한 이상 | 보안 담당자 | SMS / 메신저 | 침입 시도, 권한 변경 감지 |
+| 운영 이벤트 알림 | 배포, 설정 변경 | 운영자 | 포탈 / 메신저 | 배포 완료, 설정 변경 이력 |
+| 비상/공지 알림 | 긴급 공지 필요 | 내부 사용자 | 메신저 / 포탈 | 긴급 공지, 서비스 안내 |
