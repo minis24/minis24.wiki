@@ -163,6 +163,7 @@
 <li><a href="./banking_notification_usecases">3.1.1.14 통지/알림 대상 업무</a></li>
 <li><a href="./dp_global-app_strategy">3.1.1.15 디지털플랫폼_글로벌뱅크앱_전략</a></li>
 <li><a href="./global_banking_ai_multilingual_test_strategy">3.1.1.16 글로벌뱅킹앱 다국어 검증 개요</a></li>
+<li><a href="./preliminary_qa_technical_questions">3.1.1.17 사전질의/답변</a></li>
 </ul>
 </details>
 
