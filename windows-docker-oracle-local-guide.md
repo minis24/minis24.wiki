@@ -262,6 +262,17 @@ docker run -d `
   --name oracle-free `
   -p 1521:1521 `
   -e ORACLE_PASSWORD=Oracle1234 `
+  -e ORACLE_DATABASE=ORACLE_QRY_DB `
+  -v oracle-data:/opt/oracle/oradata `
+  gvenzl/oracle-free:23-slim
+```   
+
+
+```powershell
+docker run -d `
+  --name oracle-free `
+  -p 1521:1521 `
+  -e ORACLE_PASSWORD=Oracle1234 `
   -v oracle-data:/opt/oracle/oradata `
   gvenzl/oracle-free:23-slim
 ```
