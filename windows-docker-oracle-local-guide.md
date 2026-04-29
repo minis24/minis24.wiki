@@ -324,6 +324,67 @@ docker logs -f oracle-free
 DATABASE IS READY TO USE!
 ```
 
+```
+CONTAINER: starting up...
+CONTAINER: first database startup, initializing...
+CONTAINER: uncompressing database data files, please wait...
+CONTAINER: done uncompressing database data files, duration: 2 seconds.
+CONTAINER: starting up Oracle Database...
+
+LSNRCTL for Linux: Version 23.26.1.0.0 - Production on 29-APR-2026 05:09:14
+
+Copyright (c) 1991, 2026, Oracle.  All rights reserved.
+
+Starting /opt/oracle/product/26ai/dbhomeFree/bin/tnslsnr: please wait...
+
+TNSLSNR for Linux: Version 23.26.1.0.0 - Production
+System parameter file is /opt/oracle/product/26ai/dbhomeFree/network/admin/listener.ora
+Log messages written to /opt/oracle/diag/tnslsnr/22c5385c4ca1/listener/alert/log.xml
+Listening on: (DESCRIPTION=(ADDRESS=(PROTOCOL=ipc)(KEY=EXTPROC_FOR_FREE)))
+Listening on: (DESCRIPTION=(ADDRESS=(PROTOCOL=tcp)(HOST=22c5385c4ca1)(PORT=1521)))
+
+Connecting to (DESCRIPTION=(ADDRESS=(PROTOCOL=IPC)(KEY=EXTPROC_FOR_FREE)))
+STATUS of the LISTENER
+------------------------
+Alias                     LISTENER
+Version                   TNSLSNR for Linux: Version 23.26.1.0.0 - Production
+Start Date                29-APR-2026 05:09:14
+Uptime                    0 days 0 hr. 0 min. 0 sec
+Trace Level               off
+Security                  ON: Local OS Authentication
+SNMP                      OFF
+Default Service           FREE
+Listener Parameter File   /opt/oracle/product/26ai/dbhomeFree/network/admin/listener.ora
+Listener Log File         /opt/oracle/diag/tnslsnr/22c5385c4ca1/listener/alert/log.xml
+Listening Endpoints Summary...
+  (DESCRIPTION=(ADDRESS=(PROTOCOL=ipc)(KEY=EXTPROC_FOR_FREE)))
+  (DESCRIPTION=(ADDRESS=(PROTOCOL=tcp)(HOST=22c5385c4ca1)(PORT=1521)))
+The listener supports no services
+The command completed successfully
+ORACLE instance started.
+
+Total System Global Area 1603375136 bytes
+Fixed Size                  5009440 bytes
+Variable Size             587202560 bytes
+Database Buffers         1006632960 bytes
+Redo Buffers                4530176 bytes
+Database mounted.
+Database opened.
+
+CONTAINER: Resetting SYS and SYSTEM passwords.
+
+User altered.
+
+
+User altered.
+
+
+#########################
+DATABASE IS READY TO USE!
+#########################
+```
+
+
 ---
 
 ## 8. Oracle 접속 정보
