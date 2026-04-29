@@ -286,11 +286,13 @@ docker run -d `
 | `--name oracle-free` | 컨테이너 이름 지정 |
 | `-p 1521:1521` | Windows PC의 1521 포트를 컨테이너의 1521 포트와 연결 |
 | `-e ORACLE_PASSWORD=Oracle1234` | SYS, SYSTEM 관리자 계정 초기 비밀번호 설정 |
+| `-e ORACLE_DATABASE=ORACLE_QRY_DB` | CDB=FREE, PDB=ORACLE_QRY_DB,Service Name =ORACLE_QRY_DB |
 | `-v oracle-data:/opt/oracle/oradata` | Oracle 데이터 파일을 Docker Volume에 저장 |
 | `gvenzl/oracle-free:23-slim` | 사용할 Oracle 이미지 |
 
 `ORACLE_PASSWORD`는 최초 컨테이너 초기화 시 반드시 필요하다.  
-이 값은 Oracle의 `SYS`, `SYSTEM` 계정 비밀번호로 사용된다.
+이 값은 Oracle의 `SYS`, `SYSTEM` 계정 비밀번호로 사용된다.   
+-e ORACLE_DATABASE를 설정하면 디폴트 FREEPDB1 -> ORACLE_QRY_DB 로 변경된다
 
 > 참고: gvenzl/oracle-free Docker Hub 문서  
 > https://hub.docker.com/r/gvenzl/oracle-free
