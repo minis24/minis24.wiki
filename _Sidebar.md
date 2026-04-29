@@ -57,6 +57,7 @@
 <li><a href="./swagger가이드">1.2.6 Swagger 설정 및 사용 가이드</a></li>
 <li><a href="./타임리프가이드">1.2.7 Thymeleafe 설정 및 개발 가이드</a></li>
 <li><a href="./로그백설정">1.2.8 Logback 설정 가이드</a></li>
+<li><a href="./windows-docker-oracle-local-guide">1.2.9 오라클 DB 설치 가이드 </a></li>
 </ul>
 </details>
 
