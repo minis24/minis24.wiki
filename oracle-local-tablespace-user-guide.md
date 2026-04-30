@@ -314,7 +314,7 @@ Windows Docker 환경에서 Oracle Free를 사용하는 경우에는 아래 부�
 | 기존 | 변경 권장 |
 |---|---|
 | `/opt/oracle/oradata/XE/` | `/opt/oracle/oradata/FREE/FREEPDB1/` |
-| `dfpcen_dev.DBF` | `dfpcen_dev01.dbf` |
+| `qry_dev.DBF` | `qry_dev01.dbf` |
 | `BLOCKSIZE 8K` | 생략 가능 |
 | `FLASHBACK ON` | 생략 가능 |
 
@@ -329,7 +329,7 @@ Windows Docker 환경에서 Oracle Free를 사용하는 경우에는 아래 부�
 ```sql
 SELECT tablespace_name, status, contents
 FROM dba_tablespaces
-WHERE tablespace_name = 'DFPCEN_DEV';
+WHERE tablespace_name = 'QRY_DEV';
 ```
 
 결과 예시:
@@ -337,7 +337,7 @@ WHERE tablespace_name = 'DFPCEN_DEV';
 ```text
 TABLESPACE_NAME   STATUS   CONTENTS
 ----------------  -------  ---------
-DFPCEN_DEV        ONLINE   PERMANENT
+QRY_DEV        ONLINE   PERMANENT
 ```
 
 데이터파일도 함께 확인합니다.
@@ -345,7 +345,7 @@ DFPCEN_DEV        ONLINE   PERMANENT
 ```sql
 SELECT tablespace_name, file_name, bytes / 1024 / 1024 AS size_mb, autoextensible
 FROM dba_data_files
-WHERE tablespace_name = 'DFPCEN_DEV';
+WHERE tablespace_name = 'QRY_DEV';
 ```
 
 결과 예시:
