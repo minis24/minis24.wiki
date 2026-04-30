@@ -528,7 +528,7 @@ WHERE username = 'QRY_DEV_01';
 ### 14.2 SQLPlus 접속 예시
 
 ```bash
-sqlplus QRY_DEV_01/qwer1234!@localhost:1521/FREEPDB1
+sqlplus QRY_DEV_01/qwer1234@localhost:1521/FREEPDB1
 ```
 
 ---
