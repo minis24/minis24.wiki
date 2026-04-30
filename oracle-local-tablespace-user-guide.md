@@ -384,6 +384,9 @@ QUOTA UNLIMITED ON QRY_DEV;
 
 > 비밀번호는 개발환경 기준 예시입니다. 실제 프로젝트에서는 보안 기준에 맞게 별도 관리해야 합니다.
 
+<kbd><img width="300" src="https://github.com/user-attachments/assets/dd62b01c-293d-4efe-95e0-092650760b36" /></kbd> 
+
+
 ---
 
 ### 11.2 SQL 항목별 설명
