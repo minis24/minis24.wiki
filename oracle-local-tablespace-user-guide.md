@@ -162,14 +162,18 @@ GUI 툴에서 접속할 경우 일반적으로 아래 정보를 사용합니다.
 
 ```sql
 SHOW PDBS;
-```
+```   
+<kbd><img width="300" src="https://github.com/user-attachments/assets/45473c2f-165a-4fd6-9179-1b58c537b80c" /></kbd>   
 
 또는 아래 SQL을 실행합니다.
 
 ```sql
 SELECT name, open_mode
 FROM v$pdbs;
-```
+```   
+<kbd><img width="300" src="https://github.com/user-attachments/assets/baade977-302b-40d3-83b5-5b69f09b56dc" /></kbd>  
+
+
 
 실행 결과 예시:
 
@@ -194,11 +198,15 @@ FREEPDB1   READ WRITE
 ALTER SESSION SET CONTAINER = FREEPDB1;
 ```
 
-현재 접속한 컨테이너가 변경되었는지 확인합니다.
+현재 접속한 컨테이너가 변경되었는지 확인합니다.   
+
 
 ```sql
 SHOW CON_NAME;
-```
+```   
+<kbd><img width="300" src="https://github.com/user-attachments/assets/064980ed-bcb3-479c-b991-617d28cad983" /></kbd>   
+<kbd><img width="300" src="https://github.com/user-attachments/assets/a15754d2-5247-4c8b-8adf-b35f4481bee9" /></kbd>   
+
 
 결과 예시:
 
@@ -251,11 +259,11 @@ FROM dba_data_files;
 
 ### 9.1 기본 생성 SQL
 
-아래 예시는 `DFPCEN_DEV`라는 테이블스페이스를 생성하는 SQL입니다.
+아래 예시는 `QRY_DEV`라는 테이블스페이스를 생성하는 SQL입니다.
 
 ```sql
-CREATE TABLESPACE DFPCEN_DEV
-DATAFILE '/opt/oracle/oradata/FREE/FREEPDB1/dfpcen_dev01.dbf'
+CREATE TABLESPACE QRY_DEV
+DATAFILE '/opt/oracle/oradata/FREE/FREEPDB1/qry_dev01.dbf'
 SIZE 1024M
 AUTOEXTEND ON
 NEXT 1024M
@@ -272,7 +280,7 @@ SEGMENT SPACE MANAGEMENT AUTO;
 
 | 항목 | 설명 |
 |---|---|
-| `CREATE TABLESPACE DFPCEN_DEV` | `DFPCEN_DEV`라는 이름의 테이블스페이스 생성 |
+| `CREATE TABLESPACE QRY_DEV` | `QRY_DEV`라는 이름의 테이블스페이스 생성 |
 | `DATAFILE` | 실제 데이터가 저장될 DBF 파일 경로 지정 |
 | `SIZE 1024M` | 최초 데이터파일 크기를 1GB로 설정 |
 | `AUTOEXTEND ON` | 공간이 부족할 경우 자동 확장 허용 |
@@ -290,8 +298,8 @@ SEGMENT SPACE MANAGEMENT AUTO;
 기존에 Mac에서 사용했던 SQL 예시는 다음과 같았습니다.
 
 ```sql
-CREATE TABLESPACE DFPCEN_DEV
-DATAFILE '/opt/oracle/oradata/XE/dfpcen_dev.DBF'
+CREATE TABLESPACE QRY_DEV
+DATAFILE '/opt/oracle/oradata/XE/qry_dev.DBF'
 SIZE 1024M AUTOEXTEND ON NEXT 1024M MAXSIZE UNLIMITED
 LOGGING
 PERMANENT
