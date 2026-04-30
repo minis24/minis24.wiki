@@ -25,6 +25,7 @@
 <li><a href="./maven플러그인">1.1.2.8 Maven 플러그인 설정 가이드</a></li>
 <li><a href="./windows-docker-oracle-local-guide">1.1.2.9 오라클 DB 설치 가이드 </a></li>
 <li><a href="./oracle-local-tablespace-user-guide">1.1.2.10 오라클 로컬DB 테이블스페이스 및 사용자 생성 </a></li>
+<li><a href="./oracle_table_insert_scripts">1.1.2.11 오라클 로컬DB 테이블 생성 스크립트 </a></li>
 </ul>
 </details>
 
