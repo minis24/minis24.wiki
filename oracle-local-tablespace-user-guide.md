@@ -70,7 +70,7 @@ FREEPDB1
 사용자 계정 → 테이블 생성 → 테이블 데이터는 테이블스페이스에 저장
 ```
 
-예를 들어 `DFPCEN_DEV`라는 개발용 테이블스페이스를 만들고, `DFPCEN_DEV_USER`라는 사용자의 기본 테이블스페이스로 지정하면 해당 사용자가 생성하는 테이블은 기본적으로 `DFPCEN_DEV`에 저장됩니다.
+예를 들어 `QRY_DEV`라는 개발용 테이블스페이스를 만들고, `QRY_DEV_USER`라는 사용자의 기본 테이블스페이스로 지정하면 해당 사용자가 생성하는 테이블은 기본적으로 `QRY_DEV`에 저장됩니다.
 
 ---
 
@@ -81,10 +81,10 @@ Oracle에서는 사용자를 생성하면 동일한 이름의 스키마가 함�
 예를 들어 아래와 같이 사용자를 만들면,
 
 ```sql
-CREATE USER DFPCEN IDENTIFIED BY password;
+CREATE USER QRY_DEV_USER IDENTIFIED BY password;
 ```
 
-`DFPCEN`이라는 사용자와 `DFPCEN` 스키마가 만들어집니다.
+`QRY_DEV_USER`이라는 사용자와 `QRY_DEV_USER` 스키마가 만들어집니다.
 
 즉, Oracle에서는 보통 다음을 거의 같은 의미로 사용합니다.
 
