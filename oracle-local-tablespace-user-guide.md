@@ -410,12 +410,12 @@ QUOTA UNLIMITED ON QRY_DEV;
 개발용 로컬 환경에서는 아래 권한을 부여하면 일반적인 테이블, 뷰, 시퀀스, 프로시저 생성이 가능합니다.
 
 ```sql
-GRANT CREATE SESSION TO DFPCEN;
-GRANT CREATE TABLE TO DFPCEN;
-GRANT CREATE VIEW TO DFPCEN;
-GRANT CREATE SEQUENCE TO DFPCEN;
-GRANT CREATE PROCEDURE TO DFPCEN;
-GRANT CREATE TRIGGER TO DFPCEN;
+GRANT CREATE SESSION TO QRY_DEV_01;
+GRANT CREATE TABLE TO QRY_DEV_01;
+GRANT CREATE VIEW TO QRY_DEV_01;
+GRANT CREATE SEQUENCE TO QRY_DEV_01;
+GRANT CREATE PROCEDURE TO QRY_DEV_01;
+GRANT CREATE TRIGGER TO QRY_DEV_01;
 ```
 
 ---
@@ -425,7 +425,7 @@ GRANT CREATE TRIGGER TO DFPCEN;
 로컬 개발환경에서는 아래와 같이 `CONNECT`, `RESOURCE` 롤을 부여하는 경우도 많습니다.
 
 ```sql
-GRANT CONNECT, RESOURCE TO DFPCEN;
+GRANT CONNECT, RESOURCE TO QRY_DEV_01;
 ```
 
 다만 운영환경에서는 필요한 최소 권한만 부여하는 것이 원칙입니다.
@@ -437,26 +437,26 @@ GRANT CONNECT, RESOURCE TO DFPCEN;
 로컬 개발 테스트 목적이라면 아래 정도로 구성할 수 있습니다.
 
 ```sql
-GRANT CREATE SESSION TO DFPCEN;
-GRANT CREATE TABLE TO DFPCEN;
-GRANT CREATE VIEW TO DFPCEN;
-GRANT CREATE SEQUENCE TO DFPCEN;
-GRANT CREATE PROCEDURE TO DFPCEN;
-GRANT CREATE TRIGGER TO DFPCEN;
-GRANT CREATE SYNONYM TO DFPCEN;
-GRANT CREATE TYPE TO DFPCEN;
+GRANT CREATE SESSION TO QRY_DEV_01;
+GRANT CREATE TABLE TO QRY_DEV_01;
+GRANT CREATE VIEW TO QRY_DEV_01;
+GRANT CREATE SEQUENCE TO QRY_DEV_01;
+GRANT CREATE PROCEDURE TO QRY_DEV_01;
+GRANT CREATE TRIGGER TO QRY_DEV_01;
+GRANT CREATE SYNONYM TO QRY_DEV_01;
+GRANT CREATE TYPE TO QRY_DEV_01;
 ```
 
 필요 시 아래 권한도 추가할 수 있습니다.
 
 ```sql
-GRANT UNLIMITED TABLESPACE TO DFPCEN;
+GRANT UNLIMITED TABLESPACE TO QRY_DEV_01;
 ```
 
 하지만 이미 사용자 생성 시 아래 옵션을 지정했다면,
 
 ```sql
-QUOTA UNLIMITED ON DFPCEN_DEV
+QUOTA UNLIMITED ON QRY_DEV_01
 ```
 
 반드시 `UNLIMITED TABLESPACE` 권한을 추가로 줄 필요는 없습니다.
@@ -470,7 +470,7 @@ QUOTA UNLIMITED ON DFPCEN_DEV
 ```sql
 SELECT username, account_status, default_tablespace, temporary_tablespace
 FROM dba_users
-WHERE username = 'DFPCEN';
+WHERE username = 'QRY_DEV_01';
 ```
 
 결과 예시:
@@ -478,7 +478,7 @@ WHERE username = 'DFPCEN';
 ```text
 USERNAME   ACCOUNT_STATUS   DEFAULT_TABLESPACE   TEMPORARY_TABLESPACE
 ---------  ---------------  ------------------   --------------------
-DFPCEN     OPEN             DFPCEN_DEV           TEMP
+QRY_DEV_01     OPEN             QRY_DEV           TEMP
 ```
 
 사용자에게 부여된 권한을 확인합니다.
@@ -486,7 +486,7 @@ DFPCEN     OPEN             DFPCEN_DEV           TEMP
 ```sql
 SELECT *
 FROM dba_sys_privs
-WHERE grantee = 'DFPCEN';
+WHERE grantee = 'QRY_DEV_01';
 ```
 
 롤 권한을 확인합니다.
@@ -494,7 +494,7 @@ WHERE grantee = 'DFPCEN';
 ```sql
 SELECT *
 FROM dba_role_privs
-WHERE grantee = 'DFPCEN';
+WHERE grantee = 'QRY_DEV_01';
 ```
 
 테이블스페이스 사용 권한을 확인합니다.
@@ -502,7 +502,7 @@ WHERE grantee = 'DFPCEN';
 ```sql
 SELECT username, tablespace_name, max_bytes
 FROM dba_ts_quotas
-WHERE username = 'DFPCEN';
+WHERE username = 'QRY_DEV_01';
 ```
 
 ---
@@ -518,8 +518,8 @@ WHERE username = 'DFPCEN';
 | Host | localhost |
 | Port | 1521 |
 | Service Name | FREEPDB1 |
-| Username | DFPCEN |
-| Password | Dfpcen1234! |
+| Username | QRY_DEV_01|
+| Password | qwer1234 |
 
 > 주의: `FREE`가 아니라 `FREEPDB1`로 접속해야 사용자가 생성된 PDB에 정상 접속됩니다.
 
@@ -528,7 +528,7 @@ WHERE username = 'DFPCEN';
 ### 14.2 SQLPlus 접속 예시
 
 ```bash
-sqlplus DFPCEN/Dfpcen1234!@localhost:1521/FREEPDB1
+sqlplus QRY_DEV_01/qwer1234!@localhost:1521/FREEPDB1
 ```
 
 ---
@@ -538,8 +538,8 @@ sqlplus DFPCEN/Dfpcen1234!@localhost:1521/FREEPDB1
 | 항목 | 값 |
 |---|---|
 | Connection Name | local-dfpcen |
-| Username | DFPCEN |
-| Password | Dfpcen1234! |
+| Username | QRY_DEV_01|
+| Password | qwer1234 |
 | Hostname | localhost |
 | Port | 1521 |
 | Service name | FREEPDB1 |
