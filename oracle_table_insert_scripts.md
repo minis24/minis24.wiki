@@ -273,6 +273,61 @@ INSERT INTO TM_RELAY_MESSAGE (MSG_ID, MSG_NAME, MSG_DESC, USE_YN, REQ_HEADER_GRO
 
 
 
+-----------------------------------------------------------------
+-- READ RECEIVE 리스너 TASK가 수신한 전문의 MSG LENGTH 필드 정보
+-----------------------------------------------------------------
+CREATE TABLE TM_GW_RCV_MSG_META 
+(
+  SERVICE_ID           VARCHAR2(20) NOT NULL,
+  LENGTH_FIELD_OFFSET  VARCHAR2(20),
+  LENGTH_FIELD_LEN     VARCHAR2(2),
+  LAST_CHK_STR         VARCHAR2(20),
+  LAST_CHK_LEN         VARCHAR2(2),
+  MSG_ID_OFFSET        VARCHAR2(20),
+  MSG_ID_LEN           VARCHAR2(2),
+  FRST_REGISTER_ID     VARCHAR2(20),
+  FRST_REGIST_PNTTM    DATE,
+  LAST_UPDUSR_ID       VARCHAR2(20),
+  LAST_UPDT_PNTTM      DATE,
+  CONSTRAINT TM_GW_MSG_INFO_PK PRIMARY KEY (SERVICE_ID)
+  ENABLE
+);
+
+-----------------------------------------------------------------
+-- 테이블 설명
+-----------------------------------------------------------------
+COMMENT ON TABLE TM_GW_RCV_MSG_META 
+IS 'READ RECEIVE 리스너 TASK가 수신한 전문의 MSG LENGTH 필드의 정보를 저장';
+
+-----------------------------------------------------------------
+-- 컬럼 설명
+-----------------------------------------------------------------
+COMMENT ON COLUMN TM_GW_RCV_MSG_META.SERVICE_ID 
+IS 'MSG를 수신하는 서비스의 식별자. TM_GW_TASK_INFO의 외래키';
+
+COMMENT ON COLUMN TM_GW_RCV_MSG_META.LENGTH_FIELD_OFFSET 
+IS '수신데이타의 길이를 지시하는 필드 위치';
+
+COMMENT ON COLUMN TM_GW_RCV_MSG_META.LENGTH_FIELD_LEN 
+IS '수신데이타의 길이를 지시하는 필드의 길이';
+
+COMMENT ON COLUMN TM_GW_RCV_MSG_META.LAST_CHK_STR 
+IS '수신데이타의 마지막을 검사하는 문자열';
+
+COMMENT ON COLUMN TM_GW_RCV_MSG_META.LAST_CHK_LEN 
+IS '수신데이타의 마지막을 검사하는 문자열의 길이';
+
+COMMENT ON COLUMN TM_GW_RCV_MSG_META.MSG_ID_OFFSET 
+IS '수신데이타의 전문식별자를 지시하는 필드의 위치';
+
+COMMENT ON COLUMN TM_GW_RCV_MSG_META.MSG_ID_LEN 
+IS '수신데이타의 전문식별자를 지시하는 필드의 길이';
+
+
+
+
+
+
 -- ADMIN.TM_FIELD_GROUP definition
 
 CREATE TABLE "TM_FIELD_GROUP" 
