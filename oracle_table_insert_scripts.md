@@ -228,7 +228,7 @@ INSERT INTO TM_SVC_TASK_INFO (SEQ, SERVICE_ID, SERVICE_PORT, SERVICE_IP, USE_YN,
 
 - **원본 파일**: `전문관리.sql`
 - **설명**: 전문/필드/매핑 관련 테이블 생성 및 초기 데이터 등록
-- **생성 테이블**: `TM_RELAY_MESSAGE`, `TM_FIELD_GROUP`, `TM_FIELD`, `TR_FIELD_MAPPING`
+- **생성 테이블**: `TM_RELAY_MESSAGE`, `TM_GW_RCV_MSG_META`, `TM_FIELD_GROUP`, `TM_FIELD`, `TR_FIELD_MAPPING`
 - **INSERT 건수**: 78건
 
 ```sql
