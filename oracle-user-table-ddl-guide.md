@@ -436,8 +436,3 @@ $2a$10$DYY/j3cXXq.QloNGhuUY6eWkGBIlPY7DEh/9RaSog.OrINbn24BVi
 
 ---
 
-# 6. 권장 파일명
-
-```text
-USER_ROLE_TABLE_CREATE_GUIDE.md
-```
