@@ -563,12 +563,3 @@ TR_BBS_ATCH_FILE.ATCH_FILE_ID
         ↓
 TM_BBS_ATCH_FILE.ATCH_FILE_ID
 ```
----
-
-# 6. 권장 파일명
-
-GitHub에 업로드하는 경우 아래 파일명을 권장합니다.
-
-```text
-BBS_TABLE_CREATE_GUIDE.md
-```
