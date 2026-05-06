@@ -20,6 +20,9 @@
 | 게시판 마스터 | TM_BBS_MASTER | 게시판명, 게시판 유형, 댓글 가능 여부, 첨부 가능 여부 등 게시판 설정 관리 |
 | 게시판 템플릿 | TM_BBS_TEMPLATE | 게시판 화면 템플릿 경로 및 템플릿 유형 관리 |
 | 게시판 사용 관리 | TM_BBS_USE | 게시판 사용 대상 및 사용 여부 관리 |
+| 게시물-첨부파일 매핑 | TR_BBS_ATCH_FILE | 게시판, 게시글, 첨부파일 간의 연결 관계 관리 |
+
+---
 
 ---
 
@@ -181,6 +184,33 @@
 | FRST_REGISTER_ID | VARCHAR2(20) | 최초등록자 아이디 |
 | LAST_UPDT_PNTTM | DATE | 최종수정시점 |
 | LAST_UPDUSR_ID | VARCHAR2(20) | 최종수정자 아이디 |
+
+
+## 2.7 게시물-첨부파일 매핑 테이블
+
+| 항목 | 내용 |
+|---|---|
+| 테이블명 | TR_BBS_ATCH_FILE |
+| 설명 | 게시판, 게시글, 첨부파일 간의 매핑 관계를 관리하는 테이블 |
+| 주요 역할 | 게시글과 첨부파일을 연결하는 관계 정보 관리 |
+
+### 주요 컬럼
+
+| 컬럼명 | 타입 | 설명 |
+|---|---|---|
+| SEQ | VARCHAR2(20) | 일련번호 |
+| BBS_ID | VARCHAR2(20) | 게시판 일련번호 |
+| NTT_ID | VARCHAR2(20) | 게시글 일련번호 |
+| ATCH_FILE_ID | VARCHAR2(20) | 첨부파일 일련번호 |
+| FRST_REGIST_PNTTM | DATE | 최초등록시점 |
+| FRST_REGISTER_ID | VARCHAR2(20) | 최초등록자 아이디 |
+| LAST_UPDT_PNTTM | DATE | 최종수정시점 |
+| LAST_IPDUST_ID | VARCHAR2(20) | 최종수정자 아이디 |
+
+> 참고: `LAST_IPDUST_ID` 컬럼명은 오타 가능성이 있어 보입니다.  
+> 기존 공통 컬럼 규칙이 `LAST_UPDUSR_ID`라면 변경 여부를 검토하는 것이 좋습니다.
+
+
 
 ---
 
@@ -419,7 +449,8 @@ WHERE TABLE_NAME IN (
     'TM_BBS_CONTENT',
     'TM_BBS_MASTER',
     'TM_BBS_TEMPLATE',
-    'TM_BBS_USE'
+    'TM_BBS_USE',   
+    'TR_BBS_ATCH_FILE'
 )
 ORDER BY TABLE_NAME;
 ```
@@ -437,7 +468,8 @@ WHERE TABLE_NAME IN (
     'TM_BBS_CONTENT',
     'TM_BBS_MASTER',
     'TM_BBS_TEMPLATE',
-    'TM_BBS_USE'
+    'TM_BBS_USE',
+    'TR_BBS_ATCH_FILE'
 )
 ORDER BY TABLE_NAME, COLUMN_NAME;
 ```
@@ -510,6 +542,27 @@ TM_BBS_CONTENT.NTT_CN
 | TM_BBS | 게시물 기본 정보 및 요약 정보 관리 |
 | TM_BBS_CONTENT | 대용량 게시물 본문 내용 관리 |
 
+
+
+## 5.5 TR_BBS_ATCH_FILE 추가 목적
+
+`TR_BBS_ATCH_FILE` 테이블은 게시글과 첨부파일 간의 관계를 관리하기 위한 매핑 테이블입니다.
+
+기존 `TM_BBS` 테이블에도 `ATCH_FILE_ID` 컬럼이 존재하지만, 별도 매핑 테이블을 두면 게시글과 첨부파일의 관계를 더 유연하게 관리할 수 있습니다.
+
+예를 들어 하나의 게시글에 여러 첨부파일을 연결하거나, 첨부파일 관계 정보를 별도로 관리해야 하는 경우 활용할 수 있습니다.
+
+## 5.6 첨부파일 연결 구조
+
+```text
+TM_BBS.NTT_ID
+        ↓
+TR_BBS_ATCH_FILE.NTT_ID
+        ↓
+TR_BBS_ATCH_FILE.ATCH_FILE_ID
+        ↓
+TM_BBS_ATCH_FILE.ATCH_FILE_ID
+```
 ---
 
 # 6. 권장 파일명
