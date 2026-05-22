@@ -170,6 +170,7 @@
 <li><a href="./global_banking_ai_multilingual_test_strategy">3.1.1.16 글로벌뱅킹앱 다국어 검증 개요</a></li>
 <li><a href="./preliminary_qa_technical_questions">3.1.1.17 사전질의/답변</a></li>
 <li><a href="./bank-aiops-data-ingestion-guide">3.1.1.18 은행시스템별 데이터 수집솔루션</a></li>
+<li><a href="./kosaf_api_hub_consulting">3.1.1.19 API 허브(API Hub) 구축 및 대외기관 연계 고려사항</a></li>
 </ul>
 </details>
 
