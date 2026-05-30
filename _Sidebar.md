@@ -171,6 +171,7 @@
 <li><a href="./preliminary_qa_technical_questions">3.1.1.17 사전질의/답변</a></li>
 <li><a href="./bank-aiops-data-ingestion-guide">3.1.1.18 은행시스템별 데이터 수집솔루션</a></li>
 <li><a href="./kosaf_api_hub_consulting">3.1.1.19 API 허브(API Hub) 구축 및 대외기관 연계 고려사항</a></li>
+<li><a href="./ai_data_platform_local_llm_study_plan">3.1.1.20 AI Data Platform & Local LLM Study Roadmap</a></li>
 </ul>
 </details>
 
