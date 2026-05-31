@@ -147,6 +147,14 @@
 <h1>3. 프로젝트</h1>
 
 <details open>
+  <summary><h3 style="display:inline;">3.1 KDB 산업은행 Paperless</h3></summary>
+  <ul>
+    <li><a href="./KDB_Paperless_AA_Architecture_Analysis">3.1.1 AA(Application Architect) 관점 아키텍처 분석</a></li>
+  </ul>
+</details>
+
+
+<details close>
 <summary><h3 style="display:inline;">3.1 IBK 디지털뱅킹 리빌딩 1단계</h3></summary>
 
 <details open>
