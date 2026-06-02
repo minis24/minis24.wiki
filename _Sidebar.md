@@ -150,6 +150,7 @@
   <summary><h3 style="display:inline;">3.1 KDB 산업은행 Paperless</h3></summary>
   <ul>
     <li><a href="./KDB_Paperless_AA_Architecture_Analysis">3.1.1 AA(Application Architect) 관점 아키텍처 분석</a></li>
+    <li><a href="./kdb_paperless_edm_ia">3.1.2 KDB Paperless 전자문서관리시스템 메뉴구조(IA) 제안</a></li>
   </ul>
 </details>
 
