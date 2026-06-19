@@ -146,13 +146,6 @@
 
 <h1>3. 프로젝트</h1>
 
-<details open>
-  <summary><h3 style="display:inline;">3.1 KDB 산업은행 Paperless</h3></summary>
-  <ul>
-    <li><a href="./KDB_Paperless_AA_Architecture_Analysis">3.1.1 AA(Application Architect) 관점 아키텍처 분석</a></li>
-    <li><a href="./kdb_paperless_edm_ia">3.1.2 KDB Paperless 전자문서관리시스템 메뉴구조(IA) 제안</a></li>
-  </ul>
-</details>
 
 
 <details close>
@@ -183,6 +176,22 @@
 <li><a href="./ai_data_platform_local_llm_study_plan">3.1.1.20 AI Data Platform & Local LLM Study Roadmap</a></li>
 <li><a href="./MacMini_AI_LAB_Guide">3.1.1.21 Mac Mini 기반 AI LAB 구축 가이드</a></li>
 </ul>
+</details>
+
+<details close >
+  <summary><h3 style="display:inline;">3.2 KDB 산업은행 Paperless</h3></summary>
+  <ul>
+    <li><a href="./KDB_Paperless_AA_Architecture_Analysis">3.2.1 AA(Application Architect) 관점 아키텍처 분석</a></li>
+    <li><a href="./kdb_paperless_edm_ia">3.3.2 KDB Paperless 전자문서관리시스템 메뉴구조(IA) 제안</a></li>
+  </ul>
+</details>
+
+
+<details open>
+  <summary><h3 style="display:inline;">3.3 MG 계정계 최신화 구축</h3></summary>
+  <ul>
+    <li><a href="./mg_electronic_banking_required_materials">3.3.1 전자금융 업무 사전 요청 자료 </a></li>
+  </ul>
 </details>
 
 <details open>
