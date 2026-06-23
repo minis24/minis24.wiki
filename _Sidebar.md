@@ -202,6 +202,7 @@
 <li><a href="./IBK_requirements_full_list">3.1.2.1.1 기능 요건 목록</a></li>
 <li><a href="./ibk_manpower_plan_review">3.1.2.1.2 인력투입계획 검토 보고서</a></li>
 <li><a href="./id_verification_common_service">제안서) 모바일/실물 신분증 통합 진위확인 공통서비스 프로세스</a></li>
+<li><a href="./executive_interview_2026">김장관이사 면담 자료</a></li>
 </ul>
 </details>
 </details>
