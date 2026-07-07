@@ -149,7 +149,7 @@
 
 <h1>3. 프로젝트</h1>
 
-<details open>
+<details close>
 <summary><h3 style="display:inline;">3.1 IBK 디지털뱅킹 리빌딩 1단계</h3></summary>
 <ul>
 <li><a href="./asis_menutree_ib">3.1.1.1 개인 i-One뱅크 앱 메뉴구조</a></li>
@@ -193,8 +193,10 @@
   </ul>
 </details>
 
+
+
 <details close>
-<summary><h4 style="display:inline;">3.1.2 글로벌 뱅킹앱</h4></summary>
+<summary><h3 style="display:inline;">3.1.2 글로벌 뱅킹앱</h4></summary>
 <ul>
 <li><a href="./IBK_requirements_full_list">3.1.2.1.1 기능 요건 목록</a></li>
 <li><a href="./ibk_manpower_plan_review">3.1.2.1.2 인력투입계획 검토 보고서</a></li>
@@ -205,6 +207,14 @@
 </ul>
 </details>
 
+
+<details close>
+<summary><h3 style="display:inline;">3.4 메리츠캐피탈 렌터카본부 온라인견적</h3></summary>
+<ul>
+<li><a href="./meritz_rentcar_partner_portal_analysis">3.4.1 메리츠캐피탈 렌터카 제휴처광장 업무 분석 정리</a></li>
+
+</ul>
+</details>
 
 <h1>4. 자료정리</h1>
 
