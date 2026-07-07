@@ -151,9 +151,6 @@
 
 <details open>
 <summary><h3 style="display:inline;">3.1 IBK 디지털뱅킹 리빌딩 1단계</h3></summary>
-
-<details close>
-<summary><h4 style="display:inline;">3.1.1 분석자료</h4></summary>
 <ul>
 <li><a href="./asis_menutree_ib">3.1.1.1 개인 i-One뱅크 앱 메뉴구조</a></li>
 <li><a href="./k8s_cluster_design_options">3.1.1.2 클러스터 단일/분리(안)</a></li>
@@ -178,7 +175,6 @@
 <li><a href="./MacMini_AI_LAB_Guide">3.1.1.21 Mac Mini 기반 AI LAB 구축 가이드</a></li>
 </ul>
 </details>
-</details>
 
 
 <details close >
@@ -190,17 +186,15 @@
 </details>
 
 
-<details open>
+<details close>
   <summary><h3 style="display:inline;">3.3 MG 계정계 최신화 구축</h3></summary>
   <ul>
     <li><a href="./mg_electronic_banking_required_materials">3.3.1 전자금융 업무 사전 요청 자료 </a></li>
   </ul>
 </details>
 
-<details open>
+<details close>
 <summary><h4 style="display:inline;">3.1.2 글로벌 뱅킹앱</h4></summary>
-<details open>
-<summary><h5 style="display:inline;">3.1.2.1 요건 분석</h5></summary>
 <ul>
 <li><a href="./IBK_requirements_full_list">3.1.2.1.1 기능 요건 목록</a></li>
 <li><a href="./ibk_manpower_plan_review">3.1.2.1.2 인력투입계획 검토 보고서</a></li>
@@ -210,8 +204,7 @@
 <li><a href="./executive_interview_core_summary_kimjangkwan">김장관이사 면담 자료(요약2)</a></li>
 </ul>
 </details>
-</details>
-</details>
+
 
 <h1>4. 자료정리</h1>
 
