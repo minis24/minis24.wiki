@@ -196,7 +196,7 @@
 
 
 <details close>
-<summary><h3 style="display:inline;">3.1.2 글로벌 뱅킹앱</h4></summary>
+<summary><h3 style="display:inline;">3.1.2 글로벌 뱅킹앱</h3></summary>
 <ul>
 <li><a href="./IBK_requirements_full_list">3.1.2.1.1 기능 요건 목록</a></li>
 <li><a href="./ibk_manpower_plan_review">3.1.2.1.2 인력투입계획 검토 보고서</a></li>
