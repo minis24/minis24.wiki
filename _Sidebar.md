@@ -213,8 +213,8 @@
 <li><a href="./meritz_rentcar_partner_portal_analysis">3.4.1 메리츠캐피탈 렌터카 제휴처광장 업무 분석 정리</a></li>
 <li><a href="./meritz_rentcar_partner_portal_screen_list">3.4.2 예상 화면 목록</a></li>
 <li><a href="./meritz_rentcar_partner_portal_process">3.4.3 업무프로세스 구성도</a></li>
-<li><a href="./">3.4.4 화면구성도</a></li>
-<li><a href="./">3.4.5 시스템아키텍쳐</a></li>
+<li><a href="./meritz_rentcar_partner_portal_ia">3.4.4 화면구성도IA</a></li>
+<li><a href="./meritz_rentcar_partner_portal_architecture">3.4.5 시스템아키텍쳐</a></li>
 </ul>
 </details>
 
