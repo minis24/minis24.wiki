@@ -144,14 +144,15 @@
 </ul>
 </details>
 
+
+
+
 <h1>3. 프로젝트</h1>
 
-
-
-<details close>
+<details open>
 <summary><h3 style="display:inline;">3.1 IBK 디지털뱅킹 리빌딩 1단계</h3></summary>
 
-<details open>
+<details close>
 <summary><h4 style="display:inline;">3.1.1 분석자료</h4></summary>
 <ul>
 <li><a href="./asis_menutree_ib">3.1.1.1 개인 i-One뱅크 앱 메뉴구조</a></li>
@@ -177,6 +178,8 @@
 <li><a href="./MacMini_AI_LAB_Guide">3.1.1.21 Mac Mini 기반 AI LAB 구축 가이드</a></li>
 </ul>
 </details>
+</details>
+
 
 <details close >
   <summary><h3 style="display:inline;">3.2 KDB 산업은행 Paperless</h3></summary>
