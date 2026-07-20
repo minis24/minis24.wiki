@@ -215,6 +215,7 @@
 <li><a href="./meritz_rentcar_partner_portal_process">3.4.3 업무프로세스 구성도</a></li>
 <li><a href="./meritz_rentcar_partner_portal_ia">3.4.4 화면구성도IA</a></li>
 <li><a href="./meritz_rentcar_partner_portal_architecture">3.4.5 시스템아키텍쳐</a></li>
+<li><a href="./web-access-channel-detection">3.4.6 기술검토-웹 접속 채널 판별</a></li>
 </ul>
 </details>
 
