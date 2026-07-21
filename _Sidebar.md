@@ -232,6 +232,7 @@
 <li><a href="./Auth_Design_v1.2">4.1.3 비대면채널통합인증구현방안2(제미나이)</a></li>
 <li><a href="./Auth_Design_v1.3">4.1.4 비대면채널통합인증구현방안3</a></li>
 <li><a href="./Auth_Design_v1.4">4.1.5 비대면채널통합인증구현방안4</a></li>
+<li><a href="./Auth_Design_v1.4">4.1.5 비대면채널통합인증구현방안4</a></li>
 </ul>
 </details>
 
@@ -243,5 +244,6 @@
 <li><a href="./전주_변산반도">5.1.1 전주 + 변산반도 (전북권)</a></li>
 <li><a href="./완도힐링여행">5.1.2 완도 힐링 여행</a></li>
 <li><a href="./전주_완도">5.1.3 전주(1박) 경유 완도여행</a></li>
+<li><a href="./si_project_business_management_guide">5.1.4 사업관리의 하는일</a></li>
 </ul>
 </details>
