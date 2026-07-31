@@ -245,6 +245,6 @@
 <li><a href="./완도힐링여행">5.1.2 완도 힐링 여행</a></li>
 <li><a href="./전주_완도">5.1.3 전주(1박) 경유 완도여행</a></li>
 <li><a href="./si_project_business_management_guide">5.1.4 사업관리의 하는일</a></li>
-<li><a href="./gungpyeonghang_date_course_2026-08-01">5.1.5 궁평항 코스</a></li>
+<li><a href="./gungpyeonghang_date_course">5.1.5 궁평항 코스</a></li>
 </ul>
 </details>
