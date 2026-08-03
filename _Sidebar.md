@@ -208,7 +208,7 @@
 </details>
 
 <details>
-<summary><h3 style="display:inline;">3.4 메리츠캐피탈 렌터카본부 온라인견적</h3></summary>
+<summary><h3 style="display:inline;">3.4 메리츠캐피탈</h3></summary>
 <ul>
 <li><a href="./meritz_rentcar_partner_portal_analysis">3.4.1 메리츠캐피탈 렌터카 제휴처광장 업무 분석 정리</a></li>
 <li><a href="./meritz_rentcar_partner_portal_screen_list">3.4.2 예상 화면 목록</a></li>
