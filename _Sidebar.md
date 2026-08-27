@@ -249,5 +249,6 @@
 <li><a href="./lg_notebook_purchase_comparison_2026-08-27">5.1.6 LG노트북 비교</a></li>
 <li><a href="./asus_laptop_comparison_guide_2026-08-27">5.1.7 ASUS노트북 비교</a></li>
 <li><a href="./16inch_32gb_high_resolution_lg_asus_comparison_2026-08-27">5.1.8 LG-ASUS노트북 비교</a></li>
+<li><a href="./lg_gram_used_laptop_2025_2026_guide">5.1.9 LG 그램 중고 노트북 정리</a></li>
 </ul>
 </details>
