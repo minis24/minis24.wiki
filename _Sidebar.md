@@ -247,5 +247,6 @@
 <li><a href="./si_project_business_management_guide">5.1.4 사업관리의 하는일</a></li>
 
 <li><a href="./lg_notebook_purchase_comparison_2026-08-27">5.1.6 LG노트북 비교</a></li>
+<li><a href="./asus_laptop_comparison_guide_2026-08-27">5.1.7 ASUS노트북 비교</a></li>
 </ul>
 </details>
